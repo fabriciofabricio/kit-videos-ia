@@ -110,7 +110,7 @@ Cortes pedidos depois (ex.: "do 1:17 até o fim") = cortar no **início exato do
 
 ## 7b. MOVIMENTO e retenção (ia6e3: o usuário achou o esquete "muito parado, só os dois conversando na cadeira")
 Versão aprovada para seguir: `ia6e3/` → `entregas/2026-11-26_faciality-mesma-idade-esquete3_v2.mp4` (68,7 s, 22 planos).
-Exemplos no kit: `ferramentas/definir_planos_movimento_exemplo.py` e `definir_imagens_movimento_exemplo.py`.
+No kit, esse é o modelo padrão de todo projeto realista: `ferramentas/definir_imagens.py` e `ferramentas/definir_planos.py` (o diálogo parado antigo fica em `*_dialogo_parado_ia6.py`).
 | Regra | Como |
 |---|---|
 | **Corte a cada ~3 s** (v1 tinha planos de 4-7 s no mesmo enquadramento) | Fala longa = 2 planos; alterne diálogo e cobertura. |

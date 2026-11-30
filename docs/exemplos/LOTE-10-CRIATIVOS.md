@@ -46,7 +46,7 @@ Saldo no início: Colab 128,31 un. · ChatGPT 1000 img · ElevenLabs 1.099.241 c
 - Ajustes no kit dos crNN: empacotar.py fala DIRETO PARA A CÂMERA quando o "quem" diz "camera" (sem "facing the camera");
   cr03/cr08: planos `motor: "wan"` vão como cenas Wan 2.2 (imagem gravada no zip com o id da cena); cr03 tem HUD de jogo no montar.py;
   cr04: lip-sync com `audio/voz_lipsync.wav` (stem da voz do Suno), prompt de CANTO, montagem com a música estéreo (`audio/voz.wav`),
-  tempos de `ferramentas/tempos_suno.py` (palavras_suno.txt; download Suno gasto: 1 crédito + stems 10 créditos).
+  tempos de `ferramentas/tempos_suno.py --total <s>` (vem em todo projeto) (palavras_suno.txt; download Suno gasto: 1 crédito + stems 10 créditos).
 - Depois do bocas.py: `python lote/ajustar_rostos.py crNN` (falantes/ouvintes pela posição do "quem"). Rodar de novo após cada definir.py.
 - Entrega: `python lote/entregar.py crNN` (legenda do post em lote/posts.py).
 
