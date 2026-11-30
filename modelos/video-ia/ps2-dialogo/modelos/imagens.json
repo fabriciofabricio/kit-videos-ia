@@ -1,0 +1,61 @@
+{
+ "_como_usar": "python <projeto>/ferramentas/lote_imagens.py -> lote-imagens.json; depois python chatgpt/chatgpt.py lote <projeto>/lote-imagens.json --so R1,R2 (fichas primeiro, parar para o usuário aprovar) e depois os planos. Exemplo real = ia5.",
+ "estilo_cena": "RENDER STYLE (most important): a screenshot of a PlayStation 2-era (2001-2005) IN-ENGINE GAME CUTSCENE, exactly the same game look as the attached character sheets. EVERYTHING is low-poly: characters, hair, clothes, furniture, props, buildings and street, with visibly faceted angular silhouettes (round objects like glasses, bottles, chairs and fries built from few polygons); LOW-RESOLUTION, slightly blurry, stretched hand-painted textures on every surface (tiles, walls, floor, cobblestones look like repeated low-res texture tiles); hair as solid sculpted chunks with flat alpha-card strands; flat painted skin with baked shading; simple vertex/baked lighting, hard simple shadows, no ambient occlusion, no global illumination; the sky and far background are a flat painted backdrop with a little distance fog; slight jagged aliasing, soft 480i console look, slightly washed early-2000s colors. It must look like a real PS2 game cutscene frame, NOT modern CGI, NOT a modern life-simulation game, NOT photorealistic.\nCharacters must look exactly like their attached character sheets (same face, hair, skin, clothes). Only the people described are in the image, nobody else. Keep faces in the upper two thirds of the frame. No text, no letters, no logos, no readable signs, no watermark. Vertical 9:16.",
+ "estilo_ficha": "a PlayStation 2-era (2001-2005) IN-ENGINE GAME CUTSCENE character model, like a sixth-generation console game. Clearly LOW-POLYGON geometry with visibly faceted, angular silhouettes (jaw, cheeks, nose, ears, shoulders, fingers built from few polygons); LOW-RESOLUTION, slightly blurry hand-painted textures stretched over the model; skin is a flat painted texture with baked-in shading, no pores, no subsurface scattering; HAIR is a solid sculpted chunk with a few flat alpha-card strands and a painted texture, not individual hairs; clothes are simple low-poly shapes with painted-on folds and seams; eyes are flat painted textures, slightly dead-eyed game-model stare; simple vertex/baked lighting, hard simple shadows, no ambient occlusion, no global illumination; slight jagged aliasing on the edges, soft 480i console output look, slightly washed early-2000s colors. It must look like a real screenshot from a PS2 game cutscene, NOT modern CGI, NOT a Pixar style, NOT a modern life-simulation game, NOT photorealistic.",
+ "folha_ficha": "CHARACTER REFERENCE SHEET: waist-up, facing the camera, centered, plain light-grey background. No text, no letters, no logos, no watermark. Vertical 9:16.",
+ "personagens": {
+  "G": {
+   "ficha": "R1",
+   "desc": "GABRIEL (navy-blue sweater)"
+  },
+  "P": {
+   "ficha": "R3",
+   "desc": "PEDRO with his NEW blond wavy haircut, now wearing a navy-blue sweater identical to Gabriel's (not the plaid shirt)"
+  },
+  "E": {
+   "ficha": "R4",
+   "desc": "EDUARDA (long straight jet-black hair with blunt bangs, black top)"
+  }
+ },
+ "cenarios": {
+  "BARB": {
+   "ref": "V04",
+   "desc_ref": "the SAME barbershop (keep the place, colors and light identical)",
+   "texto": "SETTING: a small old-school BRAZILIAN neighborhood barbershop: white and light-green ceramic wall tiles halfway up the walls, vintage red barber chairs, a big mirror, a wall fan, a wooden shelf with bottles and combs, a rolled-up metal shop door open to a sunny Brazilian street with a Portuguese-stone sidewalk, warm late-afternoon sunbeams."
+  },
+  "BAR": {
+   "ref": "V05",
+   "desc_ref": "the SAME corner bar and table (keep the place, colors and light identical)",
+   "texto": "SETTING: a BRAZILIAN corner bar ('boteco de esquina') at sunset: yellow plastic tables and chairs on the sidewalk under the bar's awning, white wall tiles and a counter with a glass display of fried snacks inside, warm string lights, a cobblestone street corner, a warm orange sunset sky. On the table: a portion of french fries in a small metal tray, glass soda bottles and glasses with straws (no labels)."
+  }
+ },
+ "fichas": [
+  {
+   "codigo": "R1",
+   "anexos": [
+    "referencia/rosto_gabriel.png"
+   ],
+   "texto": "Character GABRIEL, 25, based on the attached face photo: very sharp chiseled jawline, thick straight eyebrows, grey-green eyes, medium messy wavy dark-brown hair with strands on the forehead, calm confident half-smile, plain navy-blue sweater."
+  }
+ ],
+ "planos": [
+  {
+   "codigo": "N24",
+   "quem": [
+    "P",
+    "E"
+   ],
+   "cenario": "BAR",
+   "texto": "Pedro stands up beside the yellow plastic table in the navy-blue sweater, one finger raised as if saying watch this, confident; Eduarda sits at the table looking up at him, skeptical."
+  },
+  {
+   "codigo": "N37",
+   "quem": [
+    "E",
+    "P"
+   ],
+   "cenario": "BAR",
+   "texto": "Over-the-shoulder close-up from behind PEDRO: the back of Pedro's blond wavy head and his navy-blue sweater shoulder fill the left foreground, slightly out of focus. Eduarda sits across the yellow plastic table looking straight at PEDRO, chin on her hand, teasing knowing smile, talking to him."
+  }
+ ]
+}

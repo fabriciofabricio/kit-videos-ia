@@ -1,0 +1,50 @@
+# ---------- SEGREDOS (nunca no git) ----------
+.env
+**/.env
+*cookies*.json
+contas.json
+hf_token.txt
+
+# ---------- projetos de vídeo (cada pessoa tem os seus) ----------
+/ia[0-9]*/
+/cr[0-9]*/
+/lote-*/
+/entregas/
+automatico/*/
+!automatico/caso-modelo/
+!automatico/guia/
+dialogo/elenco/*/
+!dialogo/elenco/LEIA-ME.md
+
+# ---------- marcas: só o modelo vai junto ----------
+marcas/*/
+!marcas/_modelo/
+
+# ---------- fotos de pessoas reais ----------
+**/fotos-*/
+
+# ---------- dados baixados / gerados ----------
+referencias/*/
+modelos/mediapipe/
+elevenlabs/amostras/*.mp3
+elevenlabs/amostras/pronuncia/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.out
+
+# ---------- mídia ----------
+*.mp4
+*.mov
+*.webm
+*.wav
+!sfx-biblioteca/*.wav
+*.mp3
+*.zip
+*.npy
+*.npz
+
+# ---------- fontes da Microsoft (copiadas do Windows pelo doutor.py; não redistribuir) ----------
+segoeui.ttf
+arialbd.ttf

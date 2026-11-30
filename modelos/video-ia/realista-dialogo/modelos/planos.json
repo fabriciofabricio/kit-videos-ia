@@ -1,0 +1,453 @@
+{
+ "_como_ler": {
+  "tipo": "fala = alguém fala (InfiniteTalk); reacao = ninguém fala, plano curto de reação (InfiniteTalk com silêncio, precisa 'dur'); acao = sem fala (Veo/Wan, precisa 'dur' e 'movimento'); cod = imagem parada com zoom (evitar: treme; prefira acao)",
+  "fala": "número da fala no roteiro.json (1 = primeira). 'palavras': [ini, fim] divide uma fala longa entre planos (índices de palavra; null = até o fim)",
+  "quem": "quem fala, em inglês, como aparece na imagem (vai no prompt do InfiniteTalk)",
+  "ouvintes": "índices (bocas.json, da esquerda p/ direita) de quem aparece e NÃO fala -> modo dois falantes; 'falantes' força quem fala (ignora detecções falsas: mão, ventilador); 'rostos_extra' = rosto que o MediaPipe não achou [cx,cy,rx,ry]",
+  "acao": "'movimento' = prompt; 'camera' troca o 'Static camera.' (ex.: push-in lento); 'ini_clip' = começa o clipe em N s; 'ultimo' = imagem final (Wan 2.2 primeiro/último quadro no Colab, o clipe é acelerado para caber em 'dur')",
+  "montagem": "deixas da trilha, efeitos e cartela (ver montar.py MONTAGEM_PADRAO)",
+  "audio_extra": "estilo da trilha e efeitos (ver audio_extra.py PADRAO)"
+ },
+ "montagem": {
+  "cartela": null,
+  "legenda": "caixa",
+  "fps": 24,
+  "cor_quente": [],
+  "trilha": {
+   "arquivo": "trilha.mp3",
+   "volume": 0.09,
+   "entra": "E01",
+   "lenta": null,
+   "para": null,
+   "volta": null
+  },
+  "efeitos": [
+   {
+    "arquivo": "sfx_whoosh.mp3",
+    "plano": "E02",
+    "desloc": -0.08,
+    "volume": 0.22
+   },
+   {
+    "arquivo": "sfx_whoosh.mp3",
+    "plano": "E07",
+    "desloc": -0.08,
+    "volume": 0.22
+   },
+   {
+    "arquivo": "sfx_whoosh.mp3",
+    "plano": "E12",
+    "desloc": -0.08,
+    "volume": 0.22
+   },
+   {
+    "arquivo": "sfx_whoosh.mp3",
+    "plano": "E13",
+    "desloc": -0.08,
+    "volume": 0.22
+   },
+   {
+    "arquivo": "sfx_whoosh.mp3",
+    "plano": "E16",
+    "desloc": -0.08,
+    "volume": 0.22
+   },
+   {
+    "arquivo": "sfx_sting.mp3",
+    "plano": "cartela",
+    "desloc": 0.0,
+    "volume": 0.4
+   }
+  ],
+  "ambiente": [
+   {
+    "arquivo": "amb_academia.mp3",
+    "de": "E01",
+    "ate": "E01",
+    "volume": 0.18
+   },
+   {
+    "arquivo": "amb_academia.mp3",
+    "de": "E06",
+    "ate": "E06",
+    "volume": 0.18
+   },
+   {
+    "arquivo": "amb_academia.mp3",
+    "de": "E08",
+    "ate": "E11",
+    "volume": 0.18
+   },
+   {
+    "arquivo": "amb_academia.mp3",
+    "de": "E15",
+    "ate": "E15",
+    "volume": 0.18
+   },
+   {
+    "arquivo": "amb_academia.mp3",
+    "de": "E18",
+    "ate": "E22",
+    "volume": 0.18
+   }
+  ]
+ },
+ "audio_extra": {
+  "trilha": [
+   "instrumental",
+   "modern upbeat motivational commercial",
+   "light hip-hop groove",
+   "warm acoustic guitar",
+   "soft punchy drums",
+   "positive and confident",
+   "100 bpm"
+  ],
+  "trilha_evitar": [
+   "vocals",
+   "singing",
+   "lyrics",
+   "dark",
+   "aggressive",
+   "EDM drop",
+   "sad"
+  ],
+  "trilha_ms": 75000,
+  "efeitos": {
+   "amb_academia": [
+    "Ambience of a jiu-jitsu gym training area: bodies hitting the mats, gi fabric rustling, light breathing, distant muffled instructions, no clear words, steady, loopable",
+    22
+   ],
+   "sfx_whoosh": [
+    "Short soft whoosh transition",
+    0.6
+   ],
+   "sfx_sting": [
+    "Short bright positive logo sting, soft chime and pop",
+    1.5
+   ]
+  }
+ },
+ "planos": [
+  {
+   "id": "E01",
+   "img": "A01",
+   "tipo": "fala",
+   "fala": 1,
+   "quem": "the silver-haired man in the black long-sleeve shirt on the left",
+   "calados": "the man in the olive-green t-shirt on the right",
+   "acao": "Both men keep walking slowly toward the camera side by side; the speaker gestures with his right hand as he talks.",
+   "camera": "smooth steady backward tracking shot (dolly out), keeping both men framed as they walk.",
+   "ouvintes": [
+    1
+   ],
+   "falantes": [
+    0
+   ],
+   "take": 1,
+   "take_motivo": "fala virando para o Paulo, andando"
+  },
+  {
+   "id": "E02",
+   "img": "B01",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 2,
+   "movimento": "The man takes selfies of his own face from different angles: he slowly turns his head from facing the phone to show his left profile, then turns back and shows his right profile, adjusting the phone in his hand.",
+   "camera": "slow push-in.",
+   "palavras": [
+    0,
+    null
+   ]
+  },
+  {
+   "id": "E03",
+   "img": "B02",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 3,
+   "movimento": "The man looks at his phone screen with growing interest, his thumb scrolls slowly, he tilts his head; the phone stays steady and its screen stays a flat green rectangle.",
+   "camera": "very slow push-in toward the phone.",
+   "tela": "analise",
+   "palavras": [
+    0,
+    null
+   ],
+   "take": 1,
+   "take_motivo": "no t2 o polegar cobre a tela do app"
+  },
+  {
+   "id": "E04",
+   "img": "B03",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 4,
+   "movimento": "He glides the jade stone slowly along his cheekbone two times, then opens his eyes and touches his jaw with his fingertips, quietly satisfied.",
+   "camera": "slow push-in.",
+   "palavras": [
+    0,
+    null
+   ]
+  },
+  {
+   "id": "E05",
+   "img": "B04",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 5,
+   "movimento": "The friend shakes Paulo gently by the shoulders, laughing silently in disbelief and pointing at his face; Paulo smiles and shrugs, a little embarrassed. Closed-mouth smiles, nobody talks.",
+   "camera": "slight natural handheld movement.",
+   "palavras": [
+    0,
+    null
+   ]
+  },
+  {
+   "id": "E06",
+   "img": "A02",
+   "tipo": "fala",
+   "fala": 6,
+   "quem": "the man in the olive-green t-shirt facing the camera",
+   "acao": "He gestures with one open hand as he asks, hopeful.",
+   "camera": "slow push-in."
+  },
+  {
+   "id": "E07",
+   "img": "B05",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 7,
+   "movimento": "Paulo walks his daughter slowly down the aisle toward the camera, proud and confident; guests turn their heads to look at him, impressed; flower petals drift in the air.",
+   "camera": "slow backward tracking shot, gentle slow motion.",
+   "palavras": [
+    0,
+    null
+   ]
+  },
+  {
+   "id": "E08",
+   "img": "A03",
+   "tipo": "fala",
+   "fala": 8,
+   "quem": "the man in the olive-green t-shirt sitting on the bench",
+   "acao": "He rubs his hands together nervously as he talks.",
+   "camera": "slow push-in.",
+   "take": 2,
+   "take_motivo": "melhor sincronia"
+  },
+  {
+   "id": "E09",
+   "img": "A04",
+   "tipo": "fala",
+   "fala": 9,
+   "quem": "the silver-haired man in the black long-sleeve shirt",
+   "camera": "slow push-in toward his face.",
+   "palavras": [
+    0,
+    6
+   ]
+  },
+  {
+   "id": "E10",
+   "img": "A05",
+   "tipo": "fala",
+   "fala": 9,
+   "quem": "the silver-haired man in the black long-sleeve shirt walking",
+   "acao": "He keeps walking slowly from right to left along the edge of the mat, turning his head to the left as he talks.",
+   "camera": "smooth lateral tracking shot following him.",
+   "palavras": [
+    6,
+    null
+   ],
+   "take": 1,
+   "take_motivo": "andando, sem defeito"
+  },
+  {
+   "id": "E11",
+   "img": "A06",
+   "tipo": "fala",
+   "fala": 10,
+   "quem": "the silver-haired man in the black long-sleeve shirt",
+   "acao": "He taps his temple with his index finger on the key words.",
+   "camera": "slow push-in.",
+   "palavras": [
+    0,
+    6
+   ],
+   "take": 1,
+   "take_motivo": "no t2 um estranho aparece na borda"
+  },
+  {
+   "id": "E12",
+   "img": "B06",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 10,
+   "movimento": "His hands pull the new white belt tight into a knot, then he lifts his head and looks straight ahead, determined.",
+   "camera": "slow tilt up from the knot to his face.",
+   "palavras": [
+    6,
+    null
+   ]
+  },
+  {
+   "id": "E13",
+   "img": "B07",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 11,
+   "movimento": "The laser device glides slowly across the cheek, its thin red light pulsing.",
+   "camera": "slow push-in.",
+   "palavras": [
+    0,
+    null
+   ]
+  },
+  {
+   "id": "E14",
+   "img": "B08",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 12,
+   "movimento": "A gloved finger flicks the syringe; the tiny drop at the needle tip trembles and falls.",
+   "camera": "static macro shot.",
+   "palavras": [
+    0,
+    null
+   ]
+  },
+  {
+   "id": "E15",
+   "img": "A07",
+   "tipo": "fala",
+   "fala": 13,
+   "quem": "the silver-haired man in the black long-sleeve shirt on the left",
+   "calados": "the man in the olive-green t-shirt on the right",
+   "acao": "He gives Paulo's shoulder a friendly squeeze as he talks.",
+   "camera": "slow push-in.",
+   "palavras": [
+    0,
+    14
+   ],
+   "ouvintes": [
+    1
+   ],
+   "falantes": [
+    0
+   ],
+   "take": 3,
+   "take_motivo": "melhor sincronia, olha o Paulo"
+  },
+  {
+   "id": "E16",
+   "img": "B09",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 13,
+   "movimento": "He splashes water on his face twice, then straightens up with his eyes closed, fresh, water dripping.",
+   "camera": "slight slow push-in.",
+   "palavras": [
+    14,
+    null
+   ]
+  },
+  {
+   "id": "E17",
+   "img": "B10",
+   "tipo": "acao",
+   "motor": "ltx",
+   "fala": 14,
+   "movimento": "Coffee pours into the cup with rising steam; in the background the man reaches for the cup, smiling.",
+   "camera": "static shot, shallow focus.",
+   "palavras": [
+    0,
+    null
+   ]
+  },
+  {
+   "id": "E18",
+   "img": "A08",
+   "tipo": "fala",
+   "fala": 15,
+   "quem": "the man in the olive-green t-shirt",
+   "camera": "subtle natural handheld movement.",
+   "falantes": [
+    1
+   ]
+  },
+  {
+   "id": "E19",
+   "img": "A09",
+   "tipo": "fala",
+   "fala": 16,
+   "quem": "the silver-haired man in the black long-sleeve shirt",
+   "acao": "He nods confidently as he talks.",
+   "camera": "slow arc around him.",
+   "palavras": [
+    0,
+    10
+   ]
+  },
+  {
+   "id": "E20",
+   "img": "A10",
+   "tipo": "fala",
+   "fala": 16,
+   "quem": "the silver-haired man in the black long-sleeve shirt",
+   "acao": "He keeps his open hand extended toward Paulo, waiting for the handshake.",
+   "camera": "slow push-in.",
+   "palavras": [
+    10,
+    null
+   ],
+   "take": 1,
+   "take_motivo": "no t2 um estranho aperta a mão"
+  },
+  {
+   "id": "E21",
+   "img": "A11",
+   "tipo": "fala",
+   "fala": 17,
+   "quem": "the man in the olive-green t-shirt on the right",
+   "calados": "the silver-haired man in the black shirt on the left",
+   "acao": "They shake hands firmly once.",
+   "camera": "static.",
+   "palavras": [
+    0,
+    1
+   ],
+   "ouvintes": [
+    0
+   ],
+   "falantes": [
+    1
+   ],
+   "take": 1,
+   "take_motivo": "olha o Cláudio no trecho usado"
+  },
+  {
+   "id": "E22",
+   "img": "A12",
+   "tipo": "fala",
+   "fala": 17,
+   "quem": "the man in the olive-green t-shirt",
+   "tela": "analise",
+   "acao": "He shows the phone, moving it slightly as he talks; the screen keeps facing the camera and stays flat green.",
+   "camera": "slow push-in.",
+   "palavras": [
+    1,
+    null
+   ],
+   "falantes": [
+    1
+   ],
+   "take": 1,
+   "take_motivo": "no t2 o celular começa torto"
+  }
+ ],
+ "estilo_video": ", photorealistic live-action TV commercial footage of real people, natural realistic motion, natural skin texture, cinematic camera movement",
+ "motor_falas": "ltx",
+ "pilotos": [],
+ "takes_varios_rostos": 4,
+ "takes_um_rosto": 2,
+ "takes_cobertura": 2
+}

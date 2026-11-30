@@ -1,0 +1,9 @@
+# scripts do bash precisam de LF (com CRLF o Git Bash quebra)
+*.sh text eol=lf
+*.py text eol=lf
+*.md text
+*.json text
+*.ttf binary
+*.woff2 binary
+*.wav binary
+*.png binary

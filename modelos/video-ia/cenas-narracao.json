@@ -1,0 +1,17 @@
+{
+  "projeto": "iaN - Nome",
+  "formato": {"largura": 1080, "altura": 1920, "fps": 30, "geracao": "480x864"},
+  "obs": "inicio/fim são preenchidos por ferramentas/alinhar.py. tipo: i2v = Wan 2.2 anima a imagem; still = zoom na montagem (produto com rótulo/texto, que a IA embaralha). Exemplo completo: ia1/cenas.json.",
+  "estilo": ", premium 3D animated feature film style, smooth natural motion, consistent character design, high detail",
+  "apresentador": {"imagem": "D1.png", "extra": "D2.png", "modo": "infinitetalk", "posicao": "rodape-centro",
+                   "altura_rel": 0.42, "chroma": "0x08A70B"},
+  "vocabulario": "Nomes próprios e termos difíceis do roteiro, separados por vírgula.",
+  "legenda": {"y": 1085, "destaques": []},
+  "cartelas": [],
+  "cenas": [
+    {"id": "C01", "tipo": "i2v", "fala": "Primeira frase do roteiro.",
+     "movimento": "slow push-in, the character blinks and reacts (motion prompt in English)"},
+    {"id": "C02", "tipo": "still", "fala": "Frase da cena do produto.",
+     "movimento": "montagem: zoom lento", "doutor": false, "zoom": {"z": [1.0, 1.12], "cy": [0.5, 0.5]}}
+  ]
+}

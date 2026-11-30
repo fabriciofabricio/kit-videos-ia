@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script src="studio.js"></script>
+<script src="config-base.js"></script>
+<script src="config.js"></script>
+<script src="media/legendas.js"></script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--fundo);
+    font-family: 'Inter', sans-serif; color: var(--tinta); -webkit-font-smoothing: antialiased; }
+  .abs { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 540px 800px; }
+  #graf div { white-space: nowrap; }
+  .serif { font-family: 'Instrument Serif', serif; }
+  .it { font-style: italic; }
+  .card { position: absolute; overflow: hidden; background: var(--cartao); transform-origin: 50% 50%; }
+  .card img { position: absolute; left: 0; top: 0; width: 100%; max-width: none; }
+  .face { position: absolute; object-fit: cover; transform-origin: 50% 50%; backface-visibility: hidden; }
+  .lbl { position: absolute; font-family: 'IBM Plex Mono', monospace; font-size: 23px; letter-spacing: .14em; color: var(--tinta);
+    text-align: center; white-space: nowrap; transform: translateX(-50%); }
+  .tag { position: absolute; font-family: 'IBM Plex Mono', monospace; font-size: 21px; letter-spacing: .1em; color: var(--tagTexto);
+    background: var(--tag); padding: 6px 12px; border-radius: 4px; white-space: nowrap; }
+  #leg { position: absolute; left: 0; right: 0; top: 1588px; text-align: center; font-family: 'Instrument Serif', serif;
+    font-size: 56px; line-height: 64px; color: var(--tinta); transform-origin: 50% 50%; white-space: nowrap; }
+  #titulo { position: absolute; left: 0; right: 0; top: 118px; text-align: center; font-size: 84px; line-height: 96px; white-space: nowrap; }
+  #cite { position: absolute; left: 84px; top: 170px; width: 912px; padding: 24px 30px 26px; background: var(--cartao); color: var(--texto);
+    font-size: 25px; line-height: 35px; letter-spacing: -.005em; white-space: pre-wrap; }
+  svg { position: absolute; left: 0; top: 0; overflow: visible; }
+  .ln { fill: none; stroke: var(--tinta); stroke-linecap: round; stroke-linejoin: round; }
+  #retrato { position: absolute; left: -40px; top: 0; width: 1160px; max-width: none; }
+  #quote { position: absolute; left: 40px; right: 40px; top: 250px; text-align: center; font-size: 76px; line-height: 88px; font-weight: 300; letter-spacing: -.01em; }
+  #nome { position: absolute; left: 0; right: 0; top: 590px; text-align: center; font-family: 'Instrument Serif', serif; font-size: 124px; line-height: 130px; white-space: nowrap; }
+  #btn { position: absolute; left: 270px; top: 960px; width: 540px; height: 116px; border: 3px solid var(--tinta); border-radius: 58px;
+    text-align: center; line-height: 110px; font-size: 42px; font-weight: 500; transform-origin: 50% 50%; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{{DURACAO}}" data-width="1080" data-height="1920">
+  <!-- 1. gancho -->
+  <div id="titulo" class="serif it"></div>
+  <div id="cSem" class="card"><img src="media/pessoa_sem.png" /></div>
+  <div id="cCom" class="card"><img src="media/pessoa_com.png" /></div>
+
+  <!-- 2-3. estudo -->
+  <div id="cite"></div>
+  <div id="grade" class="abs"></div>
+  <div id="linha3" class="abs"></div>
+  <div id="n37" class="lbl" style="left:540px;top:950px;font-size:30px"></div>
+  <div id="estado" class="serif it" style="position:absolute;left:0;right:0;top:1010px;text-align:center;font-size:64px;line-height:70px"></div>
+
+  <!-- 4. medidas e notas -->
+  <div id="medida" class="abs"></div>
+  <div id="contador" class="lbl" style="left:540px;top:262px;font-size:30px"></div>
+  <div id="escala" class="abs"></div>
+
+  <!-- 5. gráfico -->
+  <div id="graf" class="abs"></div>
+
+  <!-- 6. maquiagem / contrário -->
+  <img id="retrato" src="media/pessoa_com.png" />
+  <div id="quote"></div>
+  <div id="forte" class="abs"></div>
+
+  <!-- 7. pergunta + chamada -->
+  <div id="perg" class="abs"></div>
+  <div id="fimCard" class="abs">
+    <div id="nome"></div>
+    <div id="sub" class="serif it" style="position:absolute;left:0;right:0;top:790px;text-align:center;font-size:72px;line-height:80px"></div>
+    <div id="btn"></div>
+    <div id="arroba" class="lbl" style="left:540px;top:1170px;font-size:26px;opacity:.9"></div>
+    <svg id="cursor" width="64" height="64" viewBox="0 0 24 24"><path d="M4 2.5 19.5 12l-6.6 1.4L16.6 21l-2.9 1.3-3.6-7.6L5.3 19Z" fill="#FCF8F4" stroke="#3B2A22" stroke-width="1.2" stroke-linejoin="round"/></svg>
+    <svg id="ripple" width="1080" height="1920"><circle cx="540" cy="1018" r="60" fill="none" stroke="#C4704F" stroke-width="3"/></svg>
+  </div>
+
+  <div id="leg"></div>
+</div>
+<script>
+(function () {
+  const S = STUDIO, seg = S.seg, mix = S.mix, CFG = window.CFG, T = CFG.T, C = CFG.cores, TX = CFG.textos;
+  const $ = (id) => document.getElementById(id);
+  const root = S.root;
+  for (const k in C) root.style.setProperty('--' + k, C[k]);
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (tag, cls, parent, attrs) => { const e = document.createElement(tag); if (cls) e.className = cls; if (attrs) Object.assign(e, attrs); (parent || root).appendChild(e); return e; };
+  const sv = (tag, parent, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
+  const svgBox = (parent) => sv('svg', parent, { width: 1080, height: 1920, viewBox: '0 0 1080 1920' });
+  const st = (e, o) => { for (const k in o) e.style[k] = o[k]; };
+  const op = (e, v) => { e.style.opacity = v; e.style.visibility = v <= 0.001 ? 'hidden' : 'visible'; };
+  const linha = (parent, d, w, extra) => sv('path', parent, Object.assign({ d, class: 'ln', 'stroke-width': w || 4, pathLength: 1, 'stroke-dasharray': 1, 'stroke-dashoffset': 1 }, extra || {}));
+  const linhaD = (...a) => { const p = linha(...a); p.style.stroke = C.destaque; return p; };
+  const desenha = (p, v) => { p.setAttribute('stroke-dashoffset', 1 - v); p.style.opacity = v > 0.001 ? 1 : 0; };
+  const pts = (arr) => arr.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
+
+  // texto digitado letra a letra (como no original): cada letra aparece com um fade curto
+  const digita = (e, txt, t, a, dur) => {
+    const n = txt.length, p = Math.max(0, Math.min(1, (t - a) / dur)) * n;
+    const k = Math.floor(p), f = p - k;
+    if (e.__k === k && Math.abs((e.__f || 0) - f) < .02) return;
+    e.__k = k; e.__f = f;
+    const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>');
+    e.innerHTML = esc(txt.slice(0, k)) + (k < n ? `<span style="opacity:${f.toFixed(2)}">${esc(txt[k])}</span>` : '');
+  };
+  // texto que se "decifra": letras aleatórias que vão se fixando da esquerda para a direita
+  const SIMB = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789./()-';
+  const decifra = (e, txt, t, a, dur) => {
+    const p = Math.max(0, Math.min(1, (t - a) / dur));
+    const fixo = Math.floor(p * txt.length), ruido = Math.floor(Math.min(1, p * 1.6) * txt.length);
+    const r = S.rng(Math.floor(t * 30) + 7);
+    let s = '';
+    for (let i = 0; i < txt.length; i++) {
+      const c = txt[i];
+      if (i < fixo || c === ' ' || c === '\n') s += c;
+      else if (i < ruido) s += SIMB[Math.floor(r() * SIMB.length)];
+      else s += ' ';
+    }
+    e.textContent = s;
+  };
+
+  /* ---------------- 1. gancho ---------------- */
+  const TIT = TX.titulo;
+  const card = { w: 478, h: 600, x: 301, ySem: 250, yCom: 896, yCentro: 580 };
+  const cSem = $('cSem'), cCom = $('cCom');
+  for (const c of [cSem, cCom]) st(c, { left: card.x + 'px', top: '0px', width: card.w + 'px', height: card.h + 'px' });
+  const relogio = svgBox(root);
+  const pie = sv('path', relogio, { fill: C.tinta });
+  const arc = (cx, cy, r, p) => { if (p <= 0) return ''; if (p >= 1) return `M${cx - r} ${cy} a${r} ${r} 0 1 0 ${2 * r} 0 a${r} ${r} 0 1 0 ${-2 * r} 0 Z`;
+    const a0 = -Math.PI / 2 + (1 - p) * 2 * Math.PI, a1 = -Math.PI / 2 + 2 * Math.PI;
+    return `M${cx} ${cy} L${cx + r * Math.cos(a0)} ${cy + r * Math.sin(a0)} A${r} ${r} 0 ${p > .5 ? 1 : 0} 1 ${cx + r * Math.cos(a1)} ${cy + r * Math.sin(a1)} Z`; };
+
+  /* ---------------- 2. citação + grade ---------------- */
+  const CITE = TX.citacao;
+  const cite = $('cite');
+  const G = { w: 290, h: 454, xs: [180, 610], ys: [470, 990] };
+  const grade = $('grade');
+  const gradeImgs = [['grade_peq_sem', 0, 0], ['grade_gra_sem', 1, 0], ['grade_peq_com', 0, 1], ['grade_gra_com', 1, 1]].map(([n, c, r], i) => {
+    const im = el('img', 'face', grade, { src: 'media/' + n + '.png' });
+    st(im, { left: G.xs[c] + 'px', top: G.ys[r] + 'px', width: G.w + 'px', height: G.h + 'px' });
+    return { im, i, c, r };
+  });
+  const gradeLbl = [];
+  for (let r = 0; r < 2; r++) for (let c = 0; c < 2; c++) {
+    const l = el('div', 'lbl', grade); l.textContent = c ? TX.mandGrande : TX.mandPequena;
+    st(l, { left: (G.xs[c] + G.w / 2) + 'px', top: (G.ys[r] + G.h + 10) + 'px' }); gradeLbl.push(l);
+  }
+
+  /* ---------------- 3. 37 homens ---------------- */
+  const L3 = { w: 274, h: 420, xs: [72, 403, 734], y: 470 };
+  const linha3 = [0, 1, 2].map((i) => {
+    const sem = el('img', 'face', $('linha3'), { src: `media/est_sem${i + 1}.png` });
+    const com = el('img', 'face', $('linha3'), { src: `media/est_com${i + 1}.png` });
+    for (const im of [sem, com]) st(im, { left: L3.xs[i] + 'px', top: L3.y + 'px', width: L3.w + 'px', height: L3.h + 'px' });
+    return { sem, com };
+  });
+
+  /* ---------------- 4. medidas + notas ---------------- */
+  const M = { x: 230, y: 330, w: 620, h: 944 };
+  const medida = $('medida'); medida.style.transformOrigin = `${M.x + M.w / 2}px ${M.y + M.h * .45}px`;
+  const mImg = el('img', 'face', medida, { src: 'media/est_grande.png' });
+  st(mImg, { left: M.x + 'px', top: M.y + 'px', width: M.w + 'px', height: M.h + 'px' });
+  const RG = CFG.rostoGrande, P = (p) => [M.x + p[0] / 100 * M.w, M.y + p[1] / 100 * M.h];
+  const mSvg = svgBox(medida); mSvg.style.setProperty('--tinta', C.sobreFoto);
+  const sobrL = linha(mSvg, pts([P(RG.sobr[0]), P(RG.sobr[1])]), 4), sobrR = linha(mSvg, pts([P(RG.sobr[2]), P(RG.sobr[3])]), 4);
+  const zigo = linha(mSvg, pts([P(RG.zigo[0]), P(RG.zigo[1])]), 3, { 'stroke-dasharray': '0.012 0.012' });
+  const contorno = linha(mSvg, 'M' + RG.contorno.map(P).map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L'), 4);
+  const [jA, jB] = RG.mandAng.map(P);
+  const largura = linha(mSvg, `M${jA[0]} ${jA[1] + 70} H${jB[0]} M${jA[0] + 18} ${jA[1] + 58} L${jA[0]} ${jA[1] + 70} L${jA[0] + 18} ${jA[1] + 82} M${jB[0] - 18} ${jB[1] + 58} L${jB[0]} ${jB[1] + 70} L${jB[0] - 18} ${jB[1] + 82}`, 4);
+  const mDots = [...RG.sobr, ...RG.zigo, ...RG.mandAng].map((p) => { const q = P(p); return sv('circle', mSvg, { cx: q[0], cy: q[1], r: 9, fill: 'none', stroke: C.sobreFoto, 'stroke-width': 3 }); });
+  const tagMasc = el('div', 'tag', medida); tagMasc.textContent = TX.tracos;
+  st(tagMasc, { left: (P(RG.sobr[3])[0] - 120) + 'px', top: (P(RG.sobr[3])[1] - 74) + 'px' });
+  const tagMand = el('div', 'tag', medida); tagMand.textContent = TX.largura;
+  st(tagMand, { left: (M.x + M.w / 2) + 'px', top: (jA[1] + 96) + 'px', transform: 'translateX(-50%)' });
+  const ciclo = ['est_sem1', 'est_com1', 'grade_peq_sem', 'est_sem2', 'est_com3', 'grade_gra_com', 'est_sem3', 'est_com2', 'grade_peq_com', 'grade_gra_sem', 'est_grande'];
+  const escala = $('escala');
+  const escLbl = el('div', 'lbl', escala); escLbl.textContent = TX.nota; st(escLbl, { left: '540px', top: '1340px' });
+  const escDots = [...Array(7)].map((_, i) => { const d = el('div', '', escala); st(d, { position: 'absolute', left: (330 + i * 70 - 14) + 'px', top: '1394px', width: '28px', height: '28px', borderRadius: '50%', border: '3px solid ' + C.tinta }); return d; });
+  [...Array(7)].forEach((_, i) => { const d = el('div', 'lbl', escala); d.textContent = i + 1; st(d, { left: (330 + i * 70) + 'px', top: '1434px', fontSize: '20px' }); });
+  const rng = S.rng(37); const notas = [...Array(40)].map(() => 1 + Math.floor(rng() * 7));
+
+  /* ---------------- 5. gráfico ---------------- */
+  const GR = { x0: 190, x1: 930, yTop: 500, yBot: 1100, xg: 360, xp: 760 };
+  const gy = (v) => GR.yBot - (v - 35) / 20 * (GR.yBot - GR.yTop);
+  const graf = $('graf'); graf.style.transformOrigin = '540px 760px';
+  const GT = TX.graficoTitulo;
+  const gt = el('div', '', graf); st(gt, { position: 'absolute', left: '120px', top: '380px', fontSize: '46px', fontWeight: 600, letterSpacing: '-.01em' });
+  const gs = svgBox(graf);
+  const eixo = linha(gs, `M${GR.x0} ${GR.yTop - 20} V${GR.yBot} H${GR.x1}`, 3);
+  const ticks = [35, 40, 45, 50, 55].map((v) => {
+    const tk = linha(gs, `M${GR.x0 - 14} ${gy(v)} H${GR.x0}`, 3);
+    const tx = el('div', '', graf); tx.textContent = v; st(tx, { position: 'absolute', left: '110px', top: (gy(v) - 17) + 'px', width: '62px', textAlign: 'right', fontSize: '28px', fontWeight: 500 });
+    return { tk, tx };
+  });
+  const yl = el('div', '', graf); yl.textContent = TX.eixoY; st(yl, { position: 'absolute', left: '-20px', top: ((GR.yTop + GR.yBot) / 2 - 18) + 'px', width: '200px', textAlign: 'center', fontSize: '26px', fontWeight: 600, transform: 'rotate(-90deg)' });
+  const xls = [[TX.grande, GR.xg], [TX.pequena, GR.xp]].map(([s, x]) => { const d = el('div', '', graf); d.textContent = s; st(d, { position: 'absolute', left: (x - 100) + 'px', width: '200px', top: (GR.yBot + 18) + 'px', textAlign: 'center', fontSize: '32px', fontWeight: 600 }); return d; });
+  const xt = el('div', '', graf); xt.textContent = TX.eixoX; st(xt, { position: 'absolute', left: '0px', right: '0px', paddingLeft: '120px', top: (GR.yBot + 70) + 'px', textAlign: 'center', fontSize: '30px', fontWeight: 600 });
+  const D = CFG.grafico;
+  const lBarba = linha(gs, `M${GR.xg} ${gy(D.barba.grande[0])} L${GR.xp} ${gy(D.barba.pequena[0])}`, 5);
+  const lSem = linha(gs, `M${GR.xg} ${gy(D.barbeado.grande[0])} L${GR.xp} ${gy(D.barbeado.pequena[0])}`, 3.5);
+  const pontos = [];
+  for (const [k, x] of [['grande', GR.xg], ['pequena', GR.xp]]) for (const s of ['barba', 'barbeado']) {
+    const [v, e] = D[s][k]; const g = sv('g', gs, {});
+    sv('path', g, { d: `M${x} ${gy(v + e)} V${gy(v - e)} M${x - 10} ${gy(v + e)} H${x + 10} M${x - 10} ${gy(v - e)} H${x + 10}`, class: 'ln', 'stroke-width': 3 });
+    sv('circle', g, { cx: x, cy: gy(v), r: 11, fill: s === 'barba' ? C.tinta : C.fundoSolido, stroke: C.tinta, 'stroke-width': 4 });
+    g.style.transformOrigin = `${x}px ${gy(v)}px`; pontos.push(g);
+  }
+  // anotações à mão: a linha se desenha e depois o texto é digitado
+  const anoB = el('div', 'serif it', graf); st(anoB, { position: 'absolute', left: '240px', top: '512px', fontSize: '52px' });
+  const anoS = el('div', 'serif it', graf); st(anoS, { position: 'absolute', left: '400px', top: '1004px', fontSize: '52px' });
+  const midB = [(GR.xg + GR.xp) / 2, (gy(D.barba.grande[0]) + gy(D.barba.pequena[0])) / 2];
+  const xS = 580, yS = mix(gy(D.barbeado.grande[0]), gy(D.barbeado.pequena[0]), (xS - GR.xg) / (GR.xp - GR.xg));
+  const leadB = linha(gs, `M${midB[0] - 6} ${midB[1] - 14} L480 588 H245`, 2.5);
+  const leadS = linha(gs, `M${xS - 4} ${yS + 14} L500 1012 H405`, 2.5);
+  const yPmax = gy(D.barba.pequena[0] + D.barba.pequena[1]), yPmin = gy(D.barbeado.pequena[0] - D.barbeado.pequena[1]);
+  const elipseP = linhaD(gs, `M${GR.xp} ${yPmax - 34} C${GR.xp + 92} ${yPmax - 34} ${GR.xp + 92} ${yPmin + 34} ${GR.xp} ${yPmin + 34} C${GR.xp - 92} ${yPmin + 34} ${GR.xp - 92} ${yPmax - 34} ${GR.xp + 6} ${yPmax - 30}`, 3);
+  const setaP = linhaD(gs, `M${GR.xp + 160} ${GR.yBot + 190} C${GR.xp + 150} ${GR.yBot + 110} ${GR.xp + 110} ${GR.yBot + 60} ${GR.xp + 70} ${GR.yBot + 40} M${GR.xp + 72} ${GR.yBot + 70} L${GR.xp + 70} ${GR.yBot + 40} L${GR.xp + 100} ${GR.yBot + 34}`, 3);
+  const yb = gy(D.barbeado.pequena[0]) - 16, yt = gy(D.barba.pequena[0]) + 16, xa = GR.xp + 122;
+  const subida = linhaD(gs, `M${xa} ${yb} V${yt} M${xa - 16} ${yt + 22} L${xa} ${yt} L${xa + 16} ${yt + 22}`, 5);
+  const mais = el('div', 'serif it', graf); mais.style.color = C.destaque; st(mais, { position: 'absolute', left: (xa + 16) + 'px', top: ((yb + yt) / 2 - 50) + 'px', fontSize: '46px', lineHeight: '48px', whiteSpace: 'pre' });
+  const yGmax = gy(D.barba.grande[0] + D.barba.grande[1]), yGmin = gy(D.barbeado.grande[0] - D.barbeado.grande[1]);
+  const elipseG = linhaD(gs, `M${GR.xg} ${yGmax - 30} C${GR.xg + 80} ${yGmax - 30} ${GR.xg + 80} ${yGmin + 30} ${GR.xg} ${yGmin + 30} C${GR.xg - 80} ${yGmin + 30} ${GR.xg - 80} ${yGmax - 30} ${GR.xg + 6} ${yGmax - 26}`, 3);
+  const setaG = linhaD(gs, `M${GR.xg - 170} ${GR.yBot + 190} C${GR.xg - 160} ${GR.yBot + 110} ${GR.xg - 120} ${GR.yBot + 60} ${GR.xg - 80} ${GR.yBot + 40} M${GR.xg - 82} ${GR.yBot + 70} L${GR.xg - 80} ${GR.yBot + 40} L${GR.xg - 110} ${GR.yBot + 34}`, 3);
+  const igual = el('div', 'serif it', graf); igual.style.color = C.destaque; st(igual, { position: 'absolute', left: (GR.xg - 150) + 'px', width: '300px', textAlign: 'center', top: (yGmax - 110) + 'px', fontSize: '50px' });
+  // o Monark como exemplo (sem -> com), embaixo do gráfico
+  const tira = el('div', '', graf);
+  const mini = (src, x) => { const c = el('div', 'card', tira); st(c, { left: x + 'px', top: '1290px', width: '210px', height: '264px' }); el('img', '', c, { src }); return c; };
+  const miniSem = mini('media/pessoa_sem.png', 290), miniCom = mini('media/pessoa_com.png', 580);
+  const tiraSvg = svgBox(tira); const tiraSeta = linhaD(tiraSvg, 'M515 1421 H560 M546 1407 L560 1421 L546 1435', 4);
+
+  /* ---------------- 6. maquiagem + contrário ---------------- */
+  const retrato = $('retrato');                       // 1160 x 1456, encostado embaixo
+  const RET_Y = 1920 - 1160 / (478 / 600);
+  const quote = $('quote');
+  const QP = CFG.citacaoPalavras;                      // [palavra, tempo]
+  const QTXT = QP.map((w) => w[0]).join(' ').replace(' do homem', '\ndo homem');
+  const FT = { x: 305, y: 470, w: 470, h: 736 };
+  const forte = $('forte');
+  const fCom = el('img', 'face', forte, { src: 'media/grade_gra_com.png' }), fSem = el('img', 'face', forte, { src: 'media/grade_gra_sem.png' });
+  for (const im of [fCom, fSem]) st(im, { left: FT.x + 'px', top: FT.y + 'px', width: FT.w + 'px', height: FT.h + 'px' });
+  const fLbl = el('div', 'lbl', forte); st(fLbl, { left: '540px', top: (FT.y - 62) + 'px', fontSize: '28px' });
+  const fSvg = svgBox(forte); fSvg.style.setProperty('--tinta', C.sobreFoto);
+  const FP = (p) => [FT.x + p[0] / 100 * FT.w, FT.y + p[1] / 100 * FT.h];
+  const fCont = linha(fSvg, 'M' + CFG.rostoForte.contorno.map(FP).map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L'), 5);
+  const fTag = el('div', 'tag', forte); fTag.textContent = TX.aMostra; st(fTag, { left: '540px', top: (FT.y + FT.h + 24) + 'px', transform: 'translateX(-50%)' });
+
+  /* ---------------- 7. pergunta + chamada ---------------- */
+  const perg = $('perg');
+  const pt = el('div', 'serif it', perg); st(pt, { position: 'absolute', left: '0px', width: '1080px', top: '250px', textAlign: 'center', fontSize: '84px' });
+  const pc = (src, x) => { const c = el('div', 'card', perg); st(c, { left: x + 'px', top: '440px', width: '410px', height: '515px' }); el('img', '', c, { src }); return c; };
+  const pSem = pc('media/pessoa_sem.png', 110), pCom = pc('media/pessoa_com.png', 560);
+  const pl = [[TX.sem, 315], [TX.com, 765]].map(([s, x]) => { const d = el('div', 'lbl', perg); d.textContent = s; st(d, { left: x + 'px', top: '975px', fontSize: '28px' }); return d; });
+  $('sub').textContent = TX.cta; $('btn').textContent = TX.botao;
+  $('arroba').textContent = CFG.marca.arroba + ' · ' + CFG.marca.site.toUpperCase();
+  const cursor = $('cursor'), ripple = $('ripple').querySelector('circle'), btn = $('btn');
+  const leg = $('leg'), LEG = window.LEG || [];
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = S.play(function render(t) {
+    /* ---- 1. gancho: fotos paradas, título digitado, relógio que esvazia ---- */
+    const tit = $('titulo');
+    digita(tit, TIT, t, T.titulo, .65);
+    const pv = seg(t, T.provavel, .6, 'power3.inOut');
+    st(tit, { transform: `translateY(${-160 * pv}px)` });
+    op(tit, t < T.titulo ? 0 : 1 - seg(t, T.provavel + .15, .35, 'none'));
+    // sem barba (em cima) é a resposta "errada": sai por cima; com barba vai ao centro
+    // CFG.comEmCima: com barba em cima, sem barba embaixo (a sem barba sai por baixo)
+    const cimaCom = !!window.CFG.comEmCima;
+    st(cSem, { transform: `translateY(${cimaCom ? card.yCom + 1100 * pv : card.ySem - 900 * pv}px)` });
+    op(cSem, t < T.provavel + .7 ? (cimaCom ? Math.max(0, 1 - 2.2 * pv) : 1) : 0);
+    const sobe = seg(t, T.ciencia, .45, 'power3.in');
+    st(cCom, { transform: `translateY(${mix(cimaCom ? card.ySem : card.yCom, card.yCentro, pv) - 1250 * sobe}px)` });
+    op(cCom, t < T.ciencia + .5 ? 1 : 0);
+    {
+      const dentro = t >= T.relogio && t < T.provavel + .05;
+      const pop = seg(t, T.relogio, .15, 'back.out(2)');
+      const resta = 1 - Math.max(0, Math.min(1, (t - T.relogio - .1) / (T.provavel - T.relogio - .1)));
+      pie.setAttribute('d', arc(540, 873, 54 * pop, resta)); op(pie, dentro ? 1 : 0);
+    }
+
+    /* ---- 2. grade entra pelas laterais; citação se decifra ---- */
+    {
+      op(cite, t < T.citacao ? 0 : 1);
+      if (t >= T.citacao) decifra(cite, CITE, t, T.citacao, 1.1);
+      const bgA = seg(t, T.citacao, .2);
+      st(cite, { background: `color-mix(in srgb, var(--cartao) ${Math.round(bgA * 100)}%, transparent)`,
+        transform: `translateY(${-14 * seg(t, T.homens, .5, 'power2.inOut') - 600 * seg(t, T.mediram, .5, 'power3.in')}px)` });
+      const push = seg(t, T.homens, .6, 'power3.inOut');
+      gradeImgs.forEach((g) => {
+        const a = seg(t, T.grade + g.r * .1, .6, 'power3.out');
+        const de = g.c === 0 ? -700 : 700;
+        st(g.im, { transform: `translateX(${de * (1 - a)}px)` });
+      });
+      st(grade, { transform: `translateX(${-1100 * push}px)` });
+      op(grade, t >= T.grade && t < T.homens + .65 ? 1 : 0);
+      gradeLbl.forEach((l, i) => op(l, seg(t, T.rotulos + i * .06, .3)));
+    }
+
+    /* ---- 3. 37 homens: entram empurrando; giram para "com barba" ---- */
+    {
+      const ent = seg(t, T.homens, .6, 'power3.inOut'), sai = seg(t, T.mediram, .6, 'power3.inOut');
+      st($('linha3'), { transform: `translateX(${1100 * (1 - ent) - 1100 * sai}px)` });
+      op($('linha3'), t >= T.homens && t < T.mediram + .65 ? 1 : 0);
+      linha3.forEach((f, i) => {
+        const g = seg(t, T.cheia + i * .12, .5, 'power2.inOut');
+        const semA = g < .5 ? g * 180 : 90, comA = g < .5 ? -90 : (g - 1) * 180;
+        st(f.sem, { transform: `perspective(1400px) rotateY(${semA}deg)` });
+        st(f.com, { transform: `perspective(1400px) rotateY(${comA}deg)` });
+        op(f.sem, g < .5 ? 1 : 0); op(f.com, g >= .5 ? 1 : 0);
+      });
+      const n = Math.max(1, Math.round(seg(t, T.n37, .7, 'power1.out') * 37));
+      const n37 = $('n37'); n37.textContent = TX.homens.replace('{n}', String(n).padStart(2, '0'));
+      op(n37, t < T.n37 || t >= T.mediram ? 0 : seg(t, T.n37, .2));
+      const est = $('estado'), troca = t >= T.cheia + .25;
+      if (troca) digita(est, TX.barbaCheia, t, T.cheia + .25, .45); else digita(est, TX.barbeados, t, T.barbeados, .35);
+      op(est, t < T.barbeados || t >= T.mediram ? 0 : 1);
+    }
+
+    /* ---- 4. medidas: entra empurrando, zoom lento; notas ---- */
+    {
+      const ent = seg(t, T.mediram, .6, 'power3.inOut'), sai = seg(t, T.resultado, .6, 'power3.inOut');
+      const zoom = 1 + .05 * Math.max(0, Math.min(1, (t - T.mediram) / (T.resultado - T.mediram)));
+      st(medida, { transform: `translateX(${1100 * (1 - ent) - 1100 * sai}px) scale(${zoom})` });
+      op(medida, t >= T.mediram && t < T.resultado + .65 ? 1 : 0);
+      const c0 = T.notas + .45, c1 = T.resultado - .3;
+      const pc = Math.min(1, Math.max(0, (t - c0) / (c1 - c0)));
+      const k = t < c0 ? 0 : Math.min(36, Math.floor(S.ease('power1.in')(pc) * 37));
+      const src = 'media/' + (k === 0 ? 'est_grande' : ciclo[k % ciclo.length]) + '.png';
+      if (!mImg.src.endsWith(src)) mImg.src = src;
+      const ov = 1 - seg(t, T.notas, .3, 'none');
+      [sobrL, sobrR].forEach((l, i) => desenha(l, seg(t, T.masc + i * .12, .45) * ov));
+      desenha(zigo, seg(t, T.masc + .3, .5) * ov);
+      mDots.forEach((d, i) => { const v = seg(t, T.mediram + .6 + i * .07, .3, 'back.out(2)') * ov; d.setAttribute('r', 9 * v); op(d, v > .01 ? 1 : 0); });
+      op(tagMasc, seg(t, T.masc + .35, .3) * ov);
+      desenha(contorno, seg(t, T.mand, .7, 'power2.inOut') * ov);
+      desenha(largura, seg(t, T.mand + .45, .45) * ov);
+      op(tagMand, seg(t, T.mand + .7, .3) * ov);
+      const cont = $('contador'); cont.textContent = `${k + 1}/37`;
+      op(cont, t < c0 || t >= T.resultado ? 0 : seg(t, c0, .2));
+      st(escala, { transform: `translateX(${-1100 * sai}px)` });
+      op(escala, t < c0 || t >= T.resultado + .65 ? 0 : seg(t, c0, .3));
+      const nota = notas[k];
+      escDots.forEach((d, i) => { const on = t >= c0 && i === nota - 1; st(d, { background: on ? C.destaque : 'transparent', borderColor: on ? C.destaque : C.tinta, transform: `scale(${on ? 1.25 : 1})` }); });
+    }
+
+    /* ---- 5. gráfico: constrói no lugar, título e anotações digitados ---- */
+    {
+      const T0 = T.resultado + .15;
+      const enc = seg(t, T.maquiagem, .7, 'power3.inOut');
+      op(graf, t < T0 ? 0 : 1 - seg(t, T.maquiagem + .35, .35, 'none'));
+      st(graf, { transform: `translateY(${380 * enc}px) scale(${1 - .45 * enc})` });
+      digita(gt, GT, t, T0, .7);
+      desenha(eixo, seg(t, T0, .7, 'power2.inOut'));
+      ticks.forEach((k, i) => { const v = seg(t, T0 + .25 + i * .05, .25); desenha(k.tk, v); op(k.tx, v); });
+      op(yl, seg(t, T0 + .45, .3)); xls.forEach((x, i) => op(x, seg(t, T0 + .5 + i * .08, .3))); op(xt, seg(t, T0 + .65, .3));
+      desenha(lBarba, seg(t, T0 + .7, .6, 'power2.inOut')); desenha(lSem, seg(t, T0 + .8, .6, 'power2.inOut'));
+      pontos.forEach((p, i) => { const v = seg(t, T0 + .65 + (i % 2) * .1 + (i > 1 ? .5 : 0), .35, 'back.out(2.2)'); p.style.transform = `scale(${v})`; op(p, v > .01 ? 1 : 0); });
+      desenha(leadB, seg(t, T0 + .8, .35)); digita(anoB, TX.anoBarba, t, T0 + 1.05, .4);
+      desenha(leadS, seg(t, T0 + .9, .35)); digita(anoS, TX.anoBarbeado, t, T0 + 1.15, .35);
+      const fP = 1 - seg(t, T.forte, .3, 'none');
+      desenha(elipseP, seg(t, T.menor, .55, 'power2.inOut') * fP);
+      desenha(setaP, seg(t, T.menor + .25, .45) * fP);
+      desenha(subida, seg(t, T.aumenta, .5, 'power2.out') * fP);
+      digita(mais, TX.maisAtraente, t, T.aumenta + .3, .5); op(mais, fP);
+      const ta = seg(t, T.aumenta + .2, .55, 'power3.out'), tb = seg(t, T.aumenta + .4, .55, 'power3.out');
+      st(miniSem, { transform: `translateX(${-500 * (1 - ta)}px)` }); st(miniCom, { transform: `translateX(${600 * (1 - tb)}px)` });
+      op(miniSem, (t >= T.aumenta + .2 ? 1 : 0) * fP); op(miniCom, (t >= T.aumenta + .4 ? 1 : 0) * fP);
+      desenha(tiraSeta, seg(t, T.aumenta + .7, .3) * fP);
+      desenha(elipseG, seg(t, T.forteCirc, .55, 'power2.inOut'));
+      desenha(setaG, seg(t, T.forteCirc + .25, .45));
+      digita(igual, TX.quaseIgual, t, T.igual, .5);
+    }
+
+    /* ---- 6. retrato sobe de baixo; citação digitada; contrário ---- */
+    {
+      const sobe = seg(t, T.maquiagem, .75, 'power3.out'), sai = seg(t, T.contrario, .6, 'power3.inOut');
+      st(retrato, { transform: `translate(${-1100 * sai}px, ${RET_Y + 1100 * (1 - sobe)}px)` });
+      op(retrato, t >= T.maquiagem && t < T.contrario + .65 ? 1 : 0);
+      // cada letra da citação sai junto com a palavra falada
+      let txt = '';
+      QP.forEach(([w, at], i) => {
+        const prox = i + 1 < QP.length ? QP[i + 1][1] : at + .35;
+        const p = Math.max(0, Math.min(1, (t - at + .05) / Math.max(.15, prox - at)));
+        txt += (i ? (w === 'do' ? '\n' : ' ') : '') + w.slice(0, Math.round(p * w.length));
+      });
+      quote.textContent = ''; quote.style.whiteSpace = 'pre';
+      quote.textContent = txt;
+      st(quote, { transform: `translateX(${-1100 * sai}px)` });
+      op(quote, t >= T.maquiagem && t < T.contrario + .65 ? 1 : 0);
+      // mandíbula forte: entra empurrando; "raspa" = dissolve (como no original)
+      const ent = seg(t, T.contrario, .6, 'power3.inOut'), fo = seg(t, T.pergunta, .6, 'power3.inOut');
+      st(forte, { transform: `translateX(${1100 * (1 - ent) - 1100 * fo}px)` });
+      op(forte, t >= T.contrario && t < T.pergunta + .65 ? 1 : 0);
+      const r = seg(t, T.raspa, .7, 'power1.inOut');
+      op(fSem, r);
+      digita(fLbl, TX.mandForte, t, T.forte2, .5);
+      desenha(fCont, seg(t, T.mostra + .25, .6, 'power2.inOut'));
+      op(fTag, seg(t, T.mostra + .6, .3));
+    }
+
+    /* ---- 7. pergunta + chamada ---- */
+    {
+      const ent = seg(t, T.pergunta, .6, 'power3.inOut'), out = seg(t, T.cta, .4, 'power2.in');
+      op(perg, t < T.pergunta ? 0 : 1 - out);
+      digita(pt, TX.pergunta, t, T.pergunta + .2, .7);
+      st(pSem, { transform: `translateX(${-700 * (1 - ent)}px)` });
+      st(pCom, { transform: `translateX(${700 * (1 - ent)}px)` });
+      pl.forEach((l, i) => op(l, seg(t, T.pergunta + .5 + i * .1, .3)));
+      const f = $('fimCard');
+      op(f, t < T.cta + .2 ? 0 : 1);
+      const nome = $('nome'); digita(nome, CFG.marca.nome, t, T.cta + .2, .8);
+      const sb = $('sub'), sa = seg(t, T.cta + .7, .5, 'power3.out'); op(sb, sa); st(sb, { transform: `translateY(${24 * (1 - sa)}px)` });
+      const ba = seg(t, T.cta + .85, .5, 'back.out(1.6)'), clk = seg(t, T.clique, .12, 'power1.out') - seg(t, T.clique + .12, .25, 'power1.out');
+      op(btn, ba > 0 ? Math.min(1, ba * 1.4) : 0);
+      const on = t >= T.clique;
+      st(btn, { transform: `scale(${(.85 + .15 * ba) * (1 - .06 * clk)})`, background: on ? C.destaque : 'transparent', color: on ? C.claro : C.tinta, borderColor: on ? C.destaque : C.tinta });
+      op($('arroba'), seg(t, T.cta + 1.0, .4));
+      const ca = seg(t, T.cta + 1.1, T.clique - T.cta - 1.1, 'power2.inOut');
+      st(cursor, { transform: `translate(${mix(860, 560, ca)}px, ${mix(1420, 1010, ca)}px) scale(${1 - .12 * clk})` });
+      op(cursor, seg(t, T.cta + 1.0, .3));
+      const rp = seg(t, T.clique, .6, 'power2.out');
+      ripple.setAttribute('r', 60 + 220 * rp); op(ripple, t >= T.clique ? 1 - rp : 0);
+    }
+
+    /* ---- legenda (uma palavra por vez, corte seco como no original) ---- */
+    {
+      let g = null;
+      for (const x of LEG) { if (t >= x.a - .04 && t < x.z) { g = x; break; } }
+      if (g) { leg.textContent = g.w; op(leg, 1); } else op(leg, 0);
+      const claro = t >= T.maquiagem + .35 && t < T.contrario + .3;
+      st(leg, { color: claro ? C.claro : C.tinta, textShadow: claro ? '0 2px 12px rgba(0,0,0,.35)' : 'none' });
+    }
+  }, { loop: false });
+})();
+</script>
+</body>
+</html>

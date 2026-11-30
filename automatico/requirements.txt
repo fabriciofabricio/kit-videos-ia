@@ -1,0 +1,10 @@
+faster-whisper
+rembg[cpu]
+opencv-python
+numpy
+scipy
+Pillow
+edge-tts
+yt-dlp
+requests
+gemini-webapi

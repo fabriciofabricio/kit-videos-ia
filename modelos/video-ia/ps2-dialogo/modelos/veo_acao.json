@@ -1,0 +1,16 @@
+{
+ "prefixo": "Create a short video from this image. Animate it as a PlayStation 2-era IN-ENGINE GAME CUTSCENE, keeping EXACTLY the same low-poly game graphics as the image (low-poly models, blurry low-res textures, chunky hair, baked lighting; do NOT make it modern or photorealistic): same scene, same characters (same faces, hair and clothes). ",
+ "sufixo": " The action happens in the first 4 seconds. Static camera. Nobody else appears. No dialogue, nobody speaks, NO music, only soft ambient sound. No subtitles, no captions, no on-screen text. Vertical 9:16.",
+ "clipes": [
+  {
+   "id": "S05",
+   "imagem": "imagens/I01.jpg",
+   "prompt": "The scissors snip the blond hair and clippings fall onto the black cape, close-up, slight camera shake."
+  },
+  {
+   "id": "S06",
+   "imagem": "imagens/N06.jpg",
+   "prompt": "The barber keeps cutting the hair of the man in the chair, the woman in the back scrolls her phone, slow subtle camera drift."
+  }
+ ]
+}

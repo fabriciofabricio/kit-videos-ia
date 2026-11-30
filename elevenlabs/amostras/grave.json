@@ -1,0 +1,11 @@
+{
+  "voice_id": "GIuLCSVfgJaUuh7hYOY8",
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0.0,
+    "use_speaker_boost": true,
+    "speed": 1.0
+  },
+  "texto_sha1": "7704a6a7a13b7cb1ef0addf7d4fdff6b12eba876"
+}

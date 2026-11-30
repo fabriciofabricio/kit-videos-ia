@@ -1,0 +1,32 @@
+{
+ "titulo": "iaN - Nome do vídeo",
+ "pack": "iaN",
+ "ritmo": 1.18,
+ "_como_ler": "papel = chave do personagem no dialogo/elenco/<pack>/pack.json; ritmo 1.18 = como o ia5 (fala rápida de comédia); a pausa entre falas é --pausa 0.2 no vozes.py",
+ "falas": [
+  {
+   "papel": "marlon",
+   "texto": "Gabriel! Me faz o teu corte. Igualzinho!"
+  },
+  {
+   "papel": "tom",
+   "texto": "Por quê?"
+  },
+  {
+   "papel": "marlon",
+   "texto": "Mesmo corte, mesmo cabelo, mesmo visual... aí a Eduarda é minha."
+  },
+  {
+   "papel": "tom",
+   "texto": "Beleza. Senta aí."
+  },
+  {
+   "papel": "tom",
+   "texto": "Pronto. Dá uma olhada."
+  },
+  {
+   "papel": "marlon",
+   "texto": "Isso! Tô a tua cara!"
+  }
+ ]
+}

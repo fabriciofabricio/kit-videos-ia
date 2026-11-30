@@ -1,0 +1,18 @@
+TROCAR IMAGENS DO VÍDEO
+=======================
+
+1. Abra MAPA.jpg (nesta pasta). Ele mostra todas as imagens do vídeo que podem ser trocadas, cada uma com um nome.
+2. Coloque a sua foto nesta pasta com o nome da imagem que ela substitui.
+   Exemplo: para trocar o rosto "est_com1", salve a sua foto como  est_com1.jpg  (jpg, png ou webp).
+3. Peça ao Claude para refazer o vídeo (ou rode: python ferramentas/fazer.py <variante>).
+
+O que acontece sozinho:
+- Rostos: o rosto da sua foto fica na mesma posição e no mesmo tamanho do rosto que estava no vídeo.
+- Fundo: se a imagem original não tinha fundo (pessoa recortada), o fundo da sua foto também é recortado.
+- Tirou a foto da pasta? A imagem original volta no próximo vídeo.
+- No MAPA.jpg, as imagens já trocadas aparecem com a etiqueta TROCADA.
+
+Fotos que funcionam melhor: rosto de frente, bem iluminado, sem nada na frente (mão, microfone), boa resolução.
+Não sabe o nome? Coloque a foto aqui com qualquer nome e diga ao Claude onde ela deve entrar.
+
+Trocar só numa variante: use a pasta variantes/<variante>/trocas/ (vale mais que esta).

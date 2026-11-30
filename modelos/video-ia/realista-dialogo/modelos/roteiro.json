@@ -1,0 +1,76 @@
+{
+ "titulo": "ia6e3 - Esquete 3 com movimento",
+ "pack": "ia6",
+ "ritmo": 1.1,
+ "_como_ler": "falas 21-37 do ia6 renumeradas 1-17 (mesmos áudios; pack ia6)",
+ "falas": [
+  {
+   "papel": "claudio",
+   "texto": "Agora, olha o que esperar se você fizer a análise da Faciality amanhã."
+  },
+  {
+   "papel": "claudio",
+   "texto": "Primeiro, você manda seis fotos do rosto e conta a tua rotina."
+  },
+  {
+   "papel": "claudio",
+   "texto": "Quando o relatório chega, você entende o teu rosto pela primeira vez."
+  },
+  {
+   "papel": "claudio",
+   "texto": "Com poucas semanas de protocolo, você começa a ver a diferença no espelho."
+  },
+  {
+   "papel": "claudio",
+   "texto": "E em alguns meses, quem não te vê há tempo vai perguntar o que você fez."
+  },
+  {
+   "papel": "paulo",
+   "texto": "E se eu começar segunda? Dá tempo pro casamento da minha filha, em março?"
+  },
+  {
+   "papel": "claudio",
+   "texto": "Você vai chegar outro homem nesse casamento."
+  },
+  {
+   "papel": "paulo",
+   "texto": "Mas eu nunca cuidei do rosto. Não é melhor fazer uma harmonização logo?"
+  },
+  {
+   "papel": "claudio",
+   "texto": "Nunca. E eu falo nunca mesmo. Harmonização sem entender teu rosto, na nossa idade, é pedir pra ficar artificial."
+  },
+  {
+   "papel": "claudio",
+   "texto": "Antes de harmonizar, entenda seu rosto. A Faciality foi feita pra quem tá começando do zero."
+  },
+  {
+   "papel": "paulo",
+   "texto": "Mas a clínica tem laser, aparelho, tudo..."
+  },
+  {
+   "papel": "paulo",
+   "texto": "Botox..."
+  },
+  {
+   "papel": "claudio",
+   "texto": "Você não precisa disso tudo, cara. Precisa saber o que o teu rosto pede. Seis fotos, um protocolo, uns minutos por dia."
+  },
+  {
+   "papel": "claudio",
+   "texto": "Você termina antes do café."
+  },
+  {
+   "papel": "paulo",
+   "texto": "Parece simples demais."
+  },
+  {
+   "papel": "claudio",
+   "texto": "Simples, mas funciona. Mais de oitenta mil pessoas já fizeram. Começa segunda. Tá dentro?"
+  },
+  {
+   "papel": "paulo",
+   "texto": "Fechou. Me manda o link que eu vou fazer a minha análise."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "projeto": "iaN - Nome",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "geracao": "480x864"
+  },
+  "obs": "Vídeo CANTADO (Suno). inicio/fim FIXOS: uma cena por linha da letra, cortes nos ataques da música (gerar_cenas_musica.py do ia3 é o modelo). tipo: i2v = Colab/Veo anima; still = zoom; tela = montada por código (ferramentas/tela.py ou tela_<id>.py). Receita: docs/PROCESSO-VIDEO-CANTADO.md",
+  "estilo": ", premium 3D animated feature film style, smooth natural motion, consistent character design, high detail",
+  "apresentador": null,
+  "trilha": "audio/musica.mp3",
+  "trilha_inicio": 0,
+  "fade_in": 0.05,
+  "fim_video": null,
+  "drive_saida": "COLE AQUI o link público da pasta saida/ do Colab no Drive (drive_sync.py)",
+  "vocabulario": "",
+  "legenda": {
+    "y": 1300,
+    "destaques": []
+  },
+  "cartelas": [],
+  "marca": {
+    "nome": "",
+    "site": "",
+    "arroba": "",
+    "logo": "marca/logo-transparente.png"
+  },
+  "cenas": [
+    {
+      "id": "C01",
+      "tipo": "i2v",
+      "inicio": 0.0,
+      "fim": 3.0,
+      "fala": "Primeira linha da letra",
+      "visual": "o que aparece (pt)",
+      "movimento": "motion prompt in English; nobody else enters"
+    },
+    {
+      "id": "C02",
+      "tipo": "tela",
+      "inicio": 3.0,
+      "fim": 6.0,
+      "fala": "Linha em que mostra o app",
+      "visual": "celular com tela VERDE (#00FF00), app por código",
+      "movimento": "the phone is held steady, its screen stays a flat uniform bright green",
+      "anima": true
+    }
+  ]
+}

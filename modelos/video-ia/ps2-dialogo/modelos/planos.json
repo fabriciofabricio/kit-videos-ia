@@ -1,0 +1,196 @@
+{
+ "_como_ler": {
+  "tipo": "fala = alguém fala (InfiniteTalk); reacao = ninguém fala, plano curto de reação (InfiniteTalk com silêncio, precisa 'dur'); acao = sem fala (Veo/Wan, precisa 'dur' e 'movimento'); cod = imagem parada com zoom (evitar: treme; prefira acao)",
+  "fala": "número da fala no roteiro.json (1 = primeira). 'palavras': [ini, fim] divide uma fala longa entre planos (índices de palavra; null = até o fim)",
+  "quem": "quem fala, em inglês, como aparece na imagem (vai no prompt do InfiniteTalk)",
+  "ouvintes": "índices (bocas.json, da esquerda p/ direita) de quem aparece e NÃO fala -> modo dois falantes; 'falantes' força quem fala (ignora detecções falsas: mão, ventilador); 'rostos_extra' = rosto que o MediaPipe não achou [cx,cy,rx,ry]",
+  "acao": "'movimento' = prompt; 'camera' troca o 'Static camera.' (ex.: push-in lento); 'ini_clip' = começa o clipe em N s; 'ultimo' = imagem final (Wan 2.2 primeiro/último quadro no Colab, o clipe é acelerado para caber em 'dur')",
+  "montagem": "deixas da trilha, efeitos e cartela (ver montar.py MONTAGEM_PADRAO)",
+  "audio_extra": "estilo da trilha e efeitos (ver audio_extra.py PADRAO)"
+ },
+ "montagem": {
+  "cor_quente": [
+   "S22",
+   "S23"
+  ],
+  "trilha": {
+   "arquivo": "trilha.mp3",
+   "volume": 0.13,
+   "entra": "S13a",
+   "lenta": "S23",
+   "para": "S27",
+   "volta": "S29"
+  },
+  "efeitos": [
+   {
+    "arquivo": "sfx_tesoura.mp3",
+    "plano": "S05",
+    "desloc": 0.0,
+    "volume": 0.45
+   },
+   {
+    "arquivo": "sfx_disco.mp3",
+    "plano": "S27",
+    "desloc": -0.1,
+    "volume": 0.6
+   },
+   {
+    "arquivo": "sfx_whoosh.mp3",
+    "plano": "S13a",
+    "desloc": -0.2,
+    "volume": 0.3
+   },
+   {
+    "arquivo": "sfx_sting.mp3",
+    "plano": "cartela",
+    "desloc": 0.0,
+    "volume": 0.4
+   },
+   {
+    "arquivo": "sfx_whoosh.mp3",
+    "plano": "S40b",
+    "desloc": -0.05,
+    "volume": 0.25
+   }
+  ],
+  "cartela": null
+ },
+ "audio_extra": {
+  "trilha": [
+   "instrumental",
+   "1950s American diner jukebox",
+   "doo-wop rock and roll",
+   "warm vintage",
+   "120 bpm"
+  ],
+  "trilha_evitar": [
+   "vocals",
+   "singing",
+   "lyrics",
+   "modern",
+   "electronic",
+   "dark"
+  ]
+ },
+ "planos": [
+  {
+   "id": "S01",
+   "img": "V01",
+   "tipo": "fala",
+   "fala": 1,
+   "quem": "the blond young man in the barber chair",
+   "ouvintes": [
+    1
+   ],
+   "falantes": [
+    2
+   ]
+  },
+  {
+   "id": "S02",
+   "img": "N02",
+   "tipo": "fala",
+   "fala": 2,
+   "quem": "the dark-haired young man holding the scissors"
+  },
+  {
+   "id": "S05",
+   "img": "I01",
+   "tipo": "acao",
+   "dur": 0.9,
+   "movimento": "the scissors snip the blond hair and clippings fall onto the black cape, close-up, slight camera shake"
+  },
+  {
+   "id": "S12",
+   "img": "V04",
+   "tipo": "fala",
+   "fala": 10,
+   "quem": "the dark-haired young man on the right with his hand on the blond man's shoulder",
+   "ouvintes": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "S13a",
+   "img": "N13a",
+   "tipo": "acao",
+   "dur": 2.0,
+   "movimento": "Establishing shot of the empty corner bar at sunset. The fluorescent tube light inside the bar flickers on and off a few times, the warm string lights under the awning twinkle and pulse gently, the sun glows, a light breeze barely moves the awning fabric",
+   "camera": "Very slow, perfectly smooth and steady camera push-in toward the bar, no shake, no jitter."
+  },
+  {
+   "id": "S16",
+   "img": "N16",
+   "tipo": "acao",
+   "dur": 1.3,
+   "movimento": "the blond man in the navy sweater sneaks in and quickly sits down in the empty chair with a sneaky grin",
+   "ini_clip": 0.2
+  },
+  {
+   "id": "S23",
+   "img": "N23",
+   "tipo": "acao",
+   "fala": 18,
+   "palavras": [
+    3,
+    null
+   ],
+   "movimento": "slow motion: the dark-haired man turns around at the counter holding the fries, warm golden backlight glowing, his hair gently lifting, confident half-smile"
+  },
+  {
+   "id": "S26",
+   "img": "N26",
+   "tipo": "acao",
+   "dur": 1.3,
+   "movimento": "Pedro, the blond man in the navy sweater, walks BACK TOWARD the table and the camera in exaggerated cool slow motion, facing the camera the whole time, running a hand through his hair, chin up; Eduarda stays seated at the table in the foreground"
+  },
+  {
+   "id": "S32",
+   "img": "N32",
+   "tipo": "fala",
+   "fala": 23,
+   "palavras": [
+    9,
+    null
+   ],
+   "quem": "the dark-haired young man leaning down",
+   "ouvintes": [
+    0
+   ],
+   "rostos_extra": [
+    [
+     0.645,
+     0.395,
+     0.065,
+     0.03
+    ]
+   ]
+  },
+  {
+   "id": "S40",
+   "img": "V13",
+   "tipo": "fala",
+   "fala": 29,
+   "quem": "the blond young man close to the camera"
+  },
+  {
+   "id": "S40b",
+   "img": "S40b",
+   "tipo": "acao",
+   "dur": 1.2,
+   "ultimo": "V14",
+   "movimento": "the dark-haired young man suddenly leans into the frame from the right and pushes in front of the camera, nudging the blond young man back to the left, quick playful motion, handheld close-up"
+  },
+  {
+   "id": "S41",
+   "img": "V14",
+   "tipo": "fala",
+   "fala": 30,
+   "quem": "the dark-haired young man in front, looking into the camera",
+   "ouvintes": [
+    0
+   ]
+  }
+ ]
+}

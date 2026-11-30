@@ -1,0 +1,63 @@
+{
+  "_leia": "Modelo de marca. A skill /nova-marca copia esta pasta para marcas/<slug>/ e preenche com você. Tudo que é da marca mora aqui: os scripts leem daqui (nome, site, logos, pronúncia, cartela). Campos com _ são comentários.",
+
+  "nome": "Nome da Marca",
+  "slug": "nome-da-marca",
+  "site": "nomedamarca.com.br",
+  "arroba": "@nomedamarca",
+
+  "produto": "O que a marca vende, em uma frase simples.",
+  "publico": "Quem compra: gênero, idade, dor principal, onde está (ex.: homens 18-35 que querem melhorar a aparência).",
+  "tom": "Como a marca fala (ex.: amigo zoeiro, especialista calmo, empolgado de TikTok).",
+
+  "site_lido_em": "AAAA-MM-DD",
+  "promessas_permitidas": [
+    "Copie do site, no dia, SÓ o que a marca promete de verdade (números, garantias, prova social).",
+    "Ex.: mais de 80 mil clientes · garantia de 7 dias · entrega em 24 h"
+  ],
+  "promessas_proibidas": [
+    "O que NÃO pode ser dito (promessa médica, número desatualizado, comparação com concorrente, preço se mudar muito)."
+  ],
+  "oferta": {"preco": null, "cupom": null, "garantia": null, "brinde": null},
+
+  "cores": {"primaria": "#000000", "secundaria": "#FFD400", "fundo": "#FFFFFF", "texto": "#111111"},
+  "arquivos": {
+    "_leia": "PNG com fundo TRANSPARENTE. logo_branco = mesma forma em branco (para fundo escuro); logo_escuro = cores originais recortadas rente.",
+    "logo": "logo.png",
+    "logo_branco": "logo-branco.png",
+    "logo_escuro": "logo-escuro.png"
+  },
+
+  "pronuncia": [],
+  "_pronuncia_exemplo": [
+    ["minhamarca\\.com\\.br", "Minha Marca ponto com ponto bêérri"],
+    ["\\bminhamarca\\b", "Minha Marca"]
+  ],
+  "_pronuncia_leia": "Lista de [regex, grafia falada]. Aplicada SOZINHA em todo texto mandado ao ElevenLabs; a legenda continua com a grafia oficial. Nome estrangeiro ou inventado: teste grafias com  python elevenlabs/eleven.py pronuncia  e deixe a pessoa escolher de ouvido.",
+  "pronuncia_testes": {"opcao1": "Minha Marca", "opcao2": "Mínha Márca"},
+  "legenda_rx": null,
+
+  "cartela": {
+    "_leia": "Cartela final dos formatos de diálogo (ps2/realista/lote). Textos CURTOS, em maiúsculas, só com promessas permitidas.",
+    "titulo": "NOME DA MARCA",
+    "linha1": "BENEFÍCIO PRINCIPAL",
+    "linha2": "EM DESTAQUE",
+    "detalhe": "Prova social real, ex. mais de 80 mil clientes",
+    "botao": "LINK NA BIO"
+  },
+
+  "telas_app": {
+    "_leia": "Se o produto tem app/site, descreva as telas que aparecem no celular dos vídeos (o app entra por código numa tela verde). O ferramentas/tela_app.py do kit é o EXEMPLO de um app de análise facial: o Claude reescreve para o seu produto a partir de prints reais.",
+    "tem_app": false,
+    "prints": "marcas/<slug>/prints/ (coloque aqui prints do app/site)",
+    "fonte": "nome da fonte do site, se souber"
+  },
+
+  "vozes_fixas": {
+    "_leia": "Personagens recorrentes com voz oficial no ElevenLabs. Ex.: {\"gabriel\": {\"voice_id\": \"...\", \"ajustes\": {\"stability\": 0.28, \"similarity_boost\": 0.8, \"style\": 0.6, \"speed\": 1.1}}}"
+  },
+
+  "notas": [
+    "Preferências e reprovações do dono da marca, uma por linha (ex.: 'nada de modelo de passarela dançando', 'CTA só no fim')."
+  ]
+}

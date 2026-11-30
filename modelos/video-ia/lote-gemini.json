@@ -1,0 +1,20 @@
+{
+  "nome": "iaN",
+  "saida": "imagens",
+  "formato": "9:16",
+  "conversa_por_imagem": false,
+  "modelo": "",
+  "pausa_s": [15, 40],
+  "chats": [
+    {"nome": "fichas", "anexos": [], "contexto": "",
+     "imagens": [
+       {"codigo": "R1", "prompt": "Ficha do personagem ANTES (fundo liso, de frente). Descreva o tipo exato em detalhe.", "anexos": []},
+       {"codigo": "R2", "prompt": "Same character as in this image ... AFTER (fofo, sorridente, bem cuidado).", "anexos": ["R1"]}
+     ]},
+    {"nome": "ambiente-1", "anexos": ["R1", "R2"],
+     "contexto": "The two attached images are the same character: the 1st is BEFORE, the 2nd is AFTER. Keep its look exactly. Reply only ok.",
+     "imagens": [
+       {"codigo": "C01", "prompt": "Cena 1 ... vertical 9:16 ... No text.", "anexos": []}
+     ]}
+  ]
+}

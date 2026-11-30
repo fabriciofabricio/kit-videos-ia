@@ -1,0 +1,16 @@
+{
+  "_leia": "Imagens que podem ser trocadas. Coloque a foto nova nesta pasta com o nome da imagem (ex. est_com1.jpg). Veja MAPA.jpg e LEIA-ME.txt.",
+  "pessoa_com":    {"descricao": "Pessoa principal COM barba (gancho e fechamento)", "tipo": "rosto", "fundo": "transparente"},
+  "pessoa_sem":    {"descricao": "Pessoa principal SEM barba (gancho e fechamento)", "tipo": "rosto", "fundo": "transparente"},
+  "grade_peq_sem": {"descricao": "Grade do estudo: mandíbula pequena, sem barba", "tipo": "rosto"},
+  "grade_gra_sem": {"descricao": "Grade do estudo: mandíbula grande, sem barba (também na cena 'forte')", "tipo": "rosto"},
+  "grade_peq_com": {"descricao": "Grade do estudo: mandíbula pequena, com barba", "tipo": "rosto"},
+  "grade_gra_com": {"descricao": "Grade do estudo: mandíbula grande, com barba (também na cena 'forte', com linhas por cima)", "tipo": "rosto"},
+  "est_sem1":      {"descricao": "37 homens: rosto 1 sem barba", "tipo": "rosto"},
+  "est_com1":      {"descricao": "37 homens: rosto 1 com barba", "tipo": "rosto"},
+  "est_sem2":      {"descricao": "37 homens: rosto 2 sem barba", "tipo": "rosto"},
+  "est_com2":      {"descricao": "37 homens: rosto 2 com barba", "tipo": "rosto"},
+  "est_sem3":      {"descricao": "37 homens: rosto 3 sem barba", "tipo": "rosto"},
+  "est_com3":      {"descricao": "37 homens: rosto 3 com barba", "tipo": "rosto"},
+  "est_grande":    {"descricao": "Rosto grande das medidas (as linhas da medição são desenhadas por cima)", "tipo": "rosto"}
+}

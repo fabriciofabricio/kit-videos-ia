@@ -1,0 +1,76 @@
+---
+name: configurar
+description: Configura o kit do zero numa máquina nova, conversando com a pessoa passo a passo — instala pacotes, cria o .env, testa a chave do ElevenLabs e o token do Hugging Face, faz o login das contas do Gemini, ChatGPT e Google (Colab/Flow) por perfis próprios do Chrome, conecta a Colab CLI e termina com o doutor todo verde. Use quando a pessoa disser "configurar", "instalar", "primeira vez", "conectar minha conta", "colocar meus cookies", "trocar de conta", "o doutor deu erro" ou "/configurar".
+---
+
+# Configurar o kit (do zero)
+
+Guia para mim. A pessoa pode não ser técnica: um passo por vez, linguagem simples, e confirme que deu certo antes do próximo.
+**Nunca peça nem aceite chaves, cookies ou senhas no chat.** Quando precisar de uma chave, peça que a pessoa cole no `.env`
+(abra o arquivo para ela) ou rode um comando que pede a chave no terminal dela.
+
+## 0. Diagnóstico
+`python doutor.py` → mostre o resumo em 3-5 linhas. Pule as etapas que já estão ✅.
+Se faltar programa (Python, ffmpeg, git, Chrome, Node): passe os comandos `winget` do `COMECE-AQUI.md` §2 e peça que ela
+feche e abra o terminal/Claude Code depois.
+
+## 1. Pacotes e arquivos
+`python doutor.py --instalar` (pip + modelo de rosto do MediaPipe + fontes do Windows + `.env` a partir do `.env.example`).
+Demora alguns minutos: rode em segundo plano e avise. Se o `mediapipe` ou o `rembg` falharem no pip, a causa costuma ser
+uma versão do Python nova demais: diga o erro e sugira o Python 3.12/3.13.
+
+## 2. Perguntas (uma chamada do AskUserQuestion)
+- Quais contas de imagem ela tem: ChatGPT (Plus/Pro), Gemini (Google AI Pro), as duas, ou só grátis?
+- Tem Colab Pro? Tem Google Flow (AI Pro)? Vai usar o formato realista (precisa de Hugging Face)?
+- Vai usar música cantada (Suno)?
+Com as respostas, monte a lista do que configurar e mostre-a antes de começar.
+
+## 3. ElevenLabs
+1. Explique: elevenlabs.io → Developers → API Keys → criar chave com as permissões listadas no `.env.example`.
+2. Abra o `.env` para ela colar em `ELEVENLABS_API_KEY=` (não leia o arquivo; peça que avise quando salvar).
+3. Teste: `python doutor.py --rede` (mostra plano e créditos, nunca a chave). Depois `python elevenlabs/eleven.py testar`.
+4. Gere as amostras das vozes padrão: `python elevenlabs/eleven.py amostras` e mande os links dos mp3 para ela ouvir.
+
+## 4. Contas de imagem (perfil próprio do Chrome por conta)
+Explique antes, em 2 linhas: "vai abrir uma janela do Chrome separada; você entra na conta e espera carregar; não clique em
+Sair; a sessão fica guardada fora desta pasta". Avise do risco dos termos de uso (contas dedicadas).
+
+**Gemini** (para cada conta; nome curto, ex. `principal`, `reserva1`):
+`python gemini/gemini.py conta login NOME` → espere ela logar → `python gemini/gemini.py contas` deve mostrar `livre`.
+Mais contas = mais imagens seguidas (rodízio automático no limite e na sessão caída).
+
+**ChatGPT** (escolha com ela):
+- janela própria: `python chatgpt/chatgpt.py conta login NOME` (entra e fecha a janela);
+- ou cookies do Chrome normal: extensão **Cookie-Editor** → chatgpt.com logado → Export → JSON → salvar num arquivo →
+  `python chatgpt/chatgpt.py conta importar NOME "<caminho do arquivo>"` (o script apaga o arquivo depois).
+Confira com `python chatgpt/chatgpt.py contas` (mostra imagens restantes na janela de 24 h).
+
+**Gemini por cookies colados** (`conta add`) não funciona desde nov/2026 (o Google exige o conjunto completo). Se ela pedir
+"usar meus cookies" no Gemini, explique isso e use o `conta login`.
+
+## 5. Google: Colab e Flow
+1. A conta com Colab Pro precisa de um perfil no kit: se ainda não fez no passo 4, `python gemini/gemini.py conta login NOME`.
+2. Ponha no `.env`: `CONTA_GOOGLE=NOME` (e, se ela quiser, `EMAIL_GOOGLE=`). Isso você pode escrever, porque não é segredo:
+   edite só essa linha.
+3. Colab CLI: `python -m pip install google-colab-cli` (o `--instalar` já instala). Login sem intervenção:
+   `python modelos/video-ia/realista-dialogo/ferramentas/colab_auth.py` (abre o OAuth no perfil da conta e aprova sozinho).
+   Confira com `colab usage` (mostra as unidades). Se o doutor avisar "colab.exe fora do PATH", ajude a pôr a pasta no PATH:
+   os scripts `.sh` do Colab chamam `colab` direto.
+   Se ela preferir rodar o Colab à mão no navegador, tudo bem: as receitas têm a "célula única" para colar.
+4. Flow (opcional): `python flow/flow.py contas --rapido` com a mesma conta. Aceitar os termos de uma conta nova no Flow é
+   com ela, na janela.
+
+## 6. Hugging Face (só formato realista / LTX-2.5)
+1. huggingface.co → criar conta → abrir huggingface.co/Lightricks/LTX-2.5 → **aceitar a licença**.
+2. huggingface.co/settings/tokens → token de **leitura** → colar em `HF_TOKEN=` no `.env`.
+3. `python doutor.py --rede`.
+
+## 7. Suno (só formato cantado)
+O formato cantado usa o conector do Suno no claude.ai (Configurações → Conectores), quando disponível na conta dela. Sem o
+conector, a alternativa é gerar a música no site suno.com à mão, baixar o mp3 e a letra, e seguir a receita a partir do
+alinhamento. Explique isso e siga.
+
+## 8. Fim
+1. `python doutor.py --contas` → tudo ✅ (avisos ⚠️ de itens opcionais podem ficar).
+2. Se não há marca: ofereça `/nova-marca`.
+3. Resuma em 4-6 linhas o que ficou configurado e o limite de cada conta.

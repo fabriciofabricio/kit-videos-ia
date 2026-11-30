@@ -1,0 +1,102 @@
+{
+  "nome": "ia6",
+  "estilo": "Fotorrealista, conversa natural (anúncio Veo-like). Vozes escolhidas pelo Claude com autonomia (26/11); trocar com <projeto>/ferramentas/trocar_voz.py ou refazendo as falas.",
+  "papeis": {
+    "rafael": {
+      "nome": "Rafael",
+      "voz": "Ale Garcia - Laid-back",
+      "voice_id": "kd1lRcSdRGIfyKxQKjmH",
+      "ajustes": {
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.4,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "marcos": {
+      "nome": "Marcos",
+      "voz": "Mário - Excited",
+      "voice_id": "YU8EsJtXFMyKMxYtheDk",
+      "ajustes": {
+        "stability": 0.3,
+        "similarity_boost": 0.8,
+        "style": 0.55,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "juliana": {
+      "nome": "Juliana",
+      "voz": "Dani - Warm carioca",
+      "voice_id": "PznTnBc8X6pvixs9UkQm",
+      "ajustes": {
+        "stability": 0.33,
+        "similarity_boost": 0.8,
+        "style": 0.5,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "leo": {
+      "nome": "Leo",
+      "voz": "Marcelo Costa - Articulate",
+      "voice_id": "bJrNspxJVFovUxNBQ0wh",
+      "ajustes": {
+        "stability": 0.4,
+        "similarity_boost": 0.8,
+        "style": 0.35,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "fernando": {
+      "nome": "Fernando",
+      "voz": "Adriano - Deep, Gravelly",
+      "voice_id": "hwnuNyWkl9DjdTFykrN6",
+      "ajustes": {
+        "stability": 0.32,
+        "similarity_boost": 0.8,
+        "style": 0.5,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "ricardo": {
+      "nome": "Ricardo",
+      "voz": "Lendário - Cheerful",
+      "voice_id": "4za2kOXGgUd57HRSQ1fn",
+      "ajustes": {
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.45,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "claudio": {
+      "nome": "Mestre Cláudio",
+      "voz": "Moutella - Brazilian Mentor",
+      "voice_id": "X3j2R63Qu4Gdv6dsU2hB",
+      "ajustes": {
+        "stability": 0.4,
+        "similarity_boost": 0.8,
+        "style": 0.4,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "paulo": {
+      "nome": "Paulo",
+      "voz": "Adriano Ferreira",
+      "voice_id": "CPYJeGOY3LvpmBJRlYK9",
+      "ajustes": {
+        "stability": 0.33,
+        "similarity_boost": 0.8,
+        "style": 0.5,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    }
+  }
+}

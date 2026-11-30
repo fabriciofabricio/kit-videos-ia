@@ -1,0 +1,42 @@
+{
+  "nome": "iaN",
+  "estilo": "Vozes do iaN (exemplo = ia5). voice_id: buscar na biblioteca do ElevenLabs (shared-voices, accent=brazilian) e gerar amostras para o usuário escolher.",
+  "papeis": {
+    "tom": {
+      "nome": "Gabriel",
+      "voz": "Gabriel oficial (definida pelo usuário 24/11)",
+      "voice_id": "COLE_O_VOICE_ID_ESCOLHIDO",
+      "ajustes": {
+        "stability": 0.28,
+        "similarity_boost": 0.8,
+        "style": 0.6,
+        "use_speaker_boost": true,
+        "speed": 1.1
+      }
+    },
+    "marlon": {
+      "nome": "Pedro",
+      "voz": "Zozo",
+      "voice_id": "4dlXQwYXFHlCAUmQAu9j",
+      "ajustes": {
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.45,
+        "use_speaker_boost": true,
+        "speed": 1.05
+      }
+    },
+    "cris": {
+      "nome": "Eduarda",
+      "voz": "fernanda",
+      "voice_id": "8i4klhkvb6TidTCzvuft",
+      "ajustes": {
+        "stability": 0.4,
+        "similarity_boost": 0.8,
+        "style": 0.35,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    }
+  }
+}

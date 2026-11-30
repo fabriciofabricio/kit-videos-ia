@@ -1,0 +1,96 @@
+{
+  "_leia": "Vozes e efeitos do ElevenLabs. A API key fica no .env da RAIZ do kit (ELEVENLABS_API_KEY=...), nunca aqui.",
+  "modelo_voz": "eleven_multilingual_v2",
+  "formato": "mp3_44100_128",
+  "texto_amostra": "Oi, me chamo Pedro Paulo Palmeira, mais conhecido por pê-pê-pê pelos mais íntimos.",
+  "vozes": {
+    "grave": {
+      "nome": "Voz grossa masculina",
+      "voice_id": "GIuLCSVfgJaUuh7hYOY8",
+      "ajustes": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.0,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "media": {
+      "nome": "Voz média masculina",
+      "voice_id": "VnO7flSpwktZAgGGSQ2V",
+      "ajustes": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.0,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "feminina": {
+      "nome": "Voz feminina",
+      "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+      "ajustes": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.0,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    }
+  },
+  "pronuncia": {
+    "_leia": "A pronúncia da marca agora fica em marcas/<marca>/marca.json > pronuncia (vale para todo script de voz). Teste as grafias com: python elevenlabs/eleven.py pronuncia",
+    "teste_frase": "Faça agora a sua avaliação na {X}. A {X} cuida de tudo para você."
+  },
+  "influencia_prompt_efeitos": 0.4,
+  "efeitos": {
+    "whoosh": {
+      "duracao": 0.5,
+      "prompt": "Fast short whoosh transition, clean, modern, for short-form video edit"
+    },
+    "pop": {
+      "duracao": 0.3,
+      "prompt": "Soft cartoon pop, bubble pop UI sound, clean"
+    },
+    "pop_b": {
+      "duracao": 0.3,
+      "prompt": "Soft cartoon pop, bubble pop UI sound, clean, slightly higher pitch"
+    },
+    "clique": {
+      "duracao": 0.3,
+      "prompt": "Single crisp mouse click"
+    },
+    "digitacao": {
+      "duracao": 2.0,
+      "prompt": "Fast mechanical keyboard typing, clean, close mic"
+    },
+    "riser": {
+      "duracao": 1.5,
+      "prompt": "Short tension riser building up, cinematic, ends abruptly"
+    },
+    "impacto": {
+      "duracao": 1.0,
+      "prompt": "Deep cinematic bass hit impact, short, punchy"
+    },
+    "ding": {
+      "duracao": 0.6,
+      "prompt": "Bright notification ding, positive, clean"
+    },
+    "obturador": {
+      "duracao": 0.4,
+      "prompt": "Camera shutter click, DSLR"
+    },
+    "glitch": {
+      "duracao": 0.5,
+      "prompt": "Short digital glitch, data scan, futuristic UI"
+    },
+    "swipe": {
+      "duracao": 0.4,
+      "prompt": "Phone screen swipe, quick soft swish"
+    },
+    "tique": {
+      "duracao": 0.5,
+      "prompt": "Single clock tick, mechanical wall clock, close"
+    }
+  }
+}
