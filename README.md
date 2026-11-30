@@ -11,7 +11,8 @@ ChatGPT/Gemini, as vozes no ElevenLabs, prepara e roda a animação no Google Co
 |---|---|
 | `/configurar` | instala tudo e conecta as contas (ElevenLabs, Gemini, ChatGPT, Colab, Flow, Hugging Face) |
 | `/nova-marca` | lê a landing page de cada produto e salva o briefing (promessa, provas, oferta, o que pode ser dito), logo, cores, pronúncia e cartela |
-| `/novo-video` | começa um vídeo: escolhe o formato e chama a skill dele |
+| `/novo-video` | começa um vídeo: abre a galeria com os exemplos, escolhe o formato e chama a skill dele |
+| `/novo-formato` | cria um formato novo do zero (referência ou ideia → receita + teste + card na galeria) |
 | `/video-narracao` | narrador + mascote 3D + apresentador com lip-sync |
 | `/video-recriacao` | refaz um vídeo de referência só com imagem e música, trocando personagem, cenário e marca |
 | `/video-cantado` | o personagem canta a própria história (Suno) |
@@ -25,6 +26,7 @@ ChatGPT/Gemini, as vozes no ElevenLabs, prepara e roda a animação no Google Co
 ```
 kit-videos-ia/
   COMECE-AQUI.md        guia do zero (para pessoas)
+  galeria/              galeria de formatos com os vídeos de exemplo (index.html; formatos.json + gerar_galeria.py)
   CLAUDE.md             instruções para o Claude
   doutor.py             confere a instalação: python doutor.py [--rede] [--contas] [--instalar]
   .env.example          modelo das chaves (o .env de verdade nunca vai para o git)

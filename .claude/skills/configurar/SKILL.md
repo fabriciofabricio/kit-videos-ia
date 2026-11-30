@@ -70,7 +70,13 @@ O formato cantado usa o conector do Suno no claude.ai (Configurações → Conec
 conector, a alternativa é gerar a música no site suno.com à mão, baixar o mp3 e a letra, e seguir a receita a partir do
 alinhamento. Explique isso e siga.
 
+## 7b. Bancos do formato Conspira (opcional, ~1,4 GB)
+Só se a pessoa quiser o formato Conspira (pergunte na rodada do §2). Kit veio pelo GitHub: `winget install GitHub.cli`,
+`gh auth login` (ela faz no navegador) e `python dialogo/ferramentas/bancos.py baixar`. Veio por zip: já estão na pasta.
+Depois: `cd dialogo/app && npm install`.
+
 ## 8. Fim
 1. `python doutor.py --contas` → tudo ✅ (avisos ⚠️ de itens opcionais podem ficar).
 2. Se não há marca: ofereça `/nova-marca`.
 3. Resuma em 4-6 linhas o que ficou configurado e o limite de cada conta.
+4. Abra a galeria de formatos (`python galeria/gerar_galeria.py --abrir`) e diga que, para começar, é só `/novo-video`.

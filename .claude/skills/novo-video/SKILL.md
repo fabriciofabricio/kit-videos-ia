@@ -19,7 +19,13 @@ description: Ponto de partida de qualquer vídeo novo — confere se o kit está
 - Leia `docs/ACERTAR-DE-PRIMEIRA.md` e `docs/REGRAS-DE-TRABALHO.md`.
 
 ## 2. Escolher o formato
-Se a pessoa já disse o formato ou mandou uma referência que deixa claro, pule a pergunta. Senão, AskUserQuestion:
+Se a pessoa já disse o formato ou mandou uma referência que deixa claro, pule para o §3.
+
+Senão, **mostre a galeria primeiro**: `python galeria/gerar_galeria.py --abrir` (abre no navegador uma página com o vídeo de
+exemplo de cada formato e dos 10 estilos do lote, custo, tempo e o que a pessoa faz). Diga em 2 linhas: "abri a galeria;
+assista aos exemplos e clique em *Quero este formato* (copia o comando) ou em *Criar um formato do zero*; cole aqui".
+Se ela preferir escolher por aqui, use AskUserQuestion com a tabela abaixo.
+Nenhum serve, ou a referência não se parece com nenhum → `/novo-formato`.
 
 | Formato | Quando usar | Skill |
 |---|---|---|
@@ -31,6 +37,7 @@ Se a pessoa já disse o formato ou mandou uma referência que deixa claro, pule 
 | Conspira | 3 personagens de desenho (pack próprio ou South Park) conversando sobre ganchos virais e parkour | `/video-conspira` |
 | Lote de criativos | vários vídeos de estilos diferentes de uma vez, para testar no mercado | `/lote-criativos` |
 | Automático | personagem famoso ou ideia, copiando a estrutura de um short que já performou | `/video-automatico` |
+| Formato novo | ideia ou referência que nenhum formato acima cobre (vira receita + card na galeria) | `/novo-formato` |
 
 Ajude a decidir com 1 linha por opção e recomende uma (ex.: "para testar anúncio pago: realista; para orgânico de nicho: automático").
 

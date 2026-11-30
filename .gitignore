@@ -54,6 +54,7 @@ __pycache__/
 
 # ---------- mídia ----------
 *.mp4
+!galeria/videos/*.mp4
 *.mov
 *.webm
 *.wav

@@ -8,7 +8,7 @@ quem usa pode não ser programador.
 ## Em toda sessão
 1. Se não existir `.env` ou o `doutor.py` acusar ❌, ofereça a skill **`/configurar`** antes de qualquer outra coisa.
 2. Se não houver marca ativa (`MARCA=` no `.env`), ofereça **`/nova-marca`**.
-3. Pedido de vídeo → skill **`/novo-video`** (ela escolhe o formato e chama a skill do formato).
+3. Pedido de vídeo → skill **`/novo-video`** (abre a galeria `galeria/index.html` com os exemplos, escolhe o formato e chama a skill dele). Formato que não existe → **`/novo-formato`** (no fim, o formato entra em `galeria/formatos.json`).
 4. Antes do primeiro prompt de qualquer vídeo: leia `docs/ACERTAR-DE-PRIMEIRA.md` e `docs/REGRAS-DE-TRABALHO.md`.
 
 ## Mapa
@@ -20,7 +20,7 @@ quem usa pode não ser programador.
 | `gemini/`, `chatgpt/`, `flow/` | geração pela conta, no navegador (guias `LEIA-ME.md` em cada pasta) |
 | `elevenlabs/` | vozes, amostras, efeitos (`eleven.py`); `sfx-biblioteca/` = efeitos prontos |
 | `modelos/video-ia/` | kits de cada formato; `novo_projeto.py` cria a pasta do vídeo na raiz (`iaN/`) |
-| `dialogo/` | vozes por fala com tempos (`ferramentas/vozes.py`), packs de elenco, e o formato **Conspira**: `ganchos/`, `fundos/`, `app/` (Remotion), `exemplo-v1/`; bancos de mídia ficam fora do git |
+| `dialogo/` | vozes por fala com tempos (`ferramentas/vozes.py`), packs de elenco, e o formato **Conspira**: `ganchos/`, `fundos/`, `app/` (Remotion), `exemplo-v1/`; bancos de mídia ficam fora do git (release `bancos-conspira`: `dialogo/ferramentas/bancos.py`) |
 | `lote/` | vários criativos de uma vez (`lib.py` + `definir.py` por projeto, Colab multi-projeto) |
 | `automatico/` | vídeo automático a partir de um short que já performou (pipeline HTML + GSAP + HyperFrames) |
 | `referencias/` | coleta de métricas/roteiros de um canal, busca de moldes e fotos |

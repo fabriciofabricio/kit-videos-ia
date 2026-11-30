@@ -175,18 +175,18 @@ def conferir_arquivos():
     print("Arquivos baixados")
     mp = RAIZ / "modelos/mediapipe/face_landmarker.task"
     linha(OK if mp.exists() else ERRO, "modelo de rosto do MediaPipe", "python doutor.py --instalar")
-    # bancos do formato Conspira (mídia fora do git: vêm com a pasta do kit por zip/Drive)
+    # bancos do formato Conspira (mídia fora do git: release do GitHub, dialogo/ferramentas/bancos.py)
     try:
         g = json.loads((RAIZ / "dialogo/ganchos/indice.json").read_text(encoding="utf-8"))["ganchos"]
         faltam_g = [x["arquivo"] for x in g if not (RAIZ / "dialogo/ganchos" / x["arquivo"]).exists()]
         linha(OK if not faltam_g else AVISO, f"Conspira: ganchos {len(g) - len(faltam_g)}/{len(g)}",
-              "os vídeos dos bancos não vão no git: copie dialogo/ganchos/ da pasta original do kit (zip/Drive)")
+              "python dialogo/ferramentas/bancos.py baixar  (ou copie a pasta dialogo/ do kit original)")
     except Exception:
         linha(AVISO, "Conspira: dialogo/ganchos/indice.json não encontrado")
     fundos = list((RAIZ / "dialogo/fundos").glob("*.mp4"))
-    linha(OK if fundos else AVISO, f"Conspira: fundos de parkour {len(fundos)}", "copie dialogo/fundos/ da pasta original do kit")
+    linha(OK if fundos else AVISO, f"Conspira: fundos de parkour {len(fundos)}", "python dialogo/ferramentas/bancos.py baixar  (ou copie a pasta dialogo/ do kit original)")
     pngs = list((RAIZ / "dialogo/elenco").glob("*/*/*.png"))
-    linha(OK if pngs else AVISO, f"Conspira: poses do elenco {len(pngs)} PNG", "copie dialogo/elenco/ da pasta original do kit")
+    linha(OK if pngs else AVISO, f"Conspira: poses do elenco {len(pngs)} PNG", "python dialogo/ferramentas/bancos.py baixar  (ou copie a pasta dialogo/ do kit original)")
     nm = (RAIZ / "dialogo/app/node_modules/remotion").exists()
     linha(OK if nm else AVISO, "Conspira: Remotion instalado" if nm else "Conspira: Remotion não instalado",
           "cd dialogo/app && npm install  (só para o formato Conspira)")

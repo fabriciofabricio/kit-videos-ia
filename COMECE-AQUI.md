@@ -51,8 +51,9 @@ git clone <link-do-repositorio> kit-videos-ia
 Se recebeu um .zip: extraia numa pasta sem acentos no caminho, por exemplo `C:\videos\kit-videos-ia`.
 
 > Os **bancos de mídia do formato Conspira** (~1,4 GB: personagens, ganchos virais, fundos de parkour e o vídeo de exemplo)
-> não cabem no GitHub. Se você recebeu o kit pelo GitHub, peça essas pastas à parte (zip/Drive) e copie para `dialogo/`.
-> O `python doutor.py` mostra o que falta.
+> não cabem no git: ficam como anexo do repositório no GitHub. Só são necessários para o formato Conspira. Para baixar:
+> `winget install GitHub.cli`, `gh auth login` e `python dialogo/ferramentas/bancos.py baixar` (o `/configurar` oferece isso).
+> Recebeu um zip? `python dialogo/ferramentas/bancos.py extrair <arquivo.zip>`. O `python doutor.py` mostra o que falta.
 
 ## 4. Abrir no Claude Code e configurar
 
@@ -93,7 +94,16 @@ Pode cadastrar várias marcas. A ativa é a que está em `MARCA=` no `.env`, e c
 
 ## 6. Fazer o primeiro vídeo
 
-Digite **`/novo-video`**. O Claude ajuda a escolher o formato:
+Digite **`/novo-video`**. O Claude abre a **galeria de formatos** no navegador: uma página com o vídeo de exemplo de cada
+formato (e dos 10 estilos do lote de criativos), quanto custa, quanto tempo leva e o que você faz em cada um. Assista, clique
+em **Quero este formato** (o botão copia o comando) e cole no Claude Code. Para abrir a galeria a qualquer hora:
+`python galeria/gerar_galeria.py --abrir` (ou dê dois cliques em `galeria/index.html`).
+
+Nenhum formato serve? Clique em **Criar um formato do zero** (ou digite **`/novo-formato`**): o Claude estuda a sua
+referência ou ideia com você, monta a receita com as peças do kit, faz um vídeo curto de teste e o formato novo entra na
+galeria.
+
+Os formatos prontos:
 
 | Formato | Como é | Exemplo que validou |
 |---|---|---|

@@ -20,7 +20,7 @@ Pergunte qual elenco usar e mostre o risco em 1 linha cada:
 - Ganchos virais e parkour de Minecraft do banco também são de terceiros: para anúncio pago, troque por banco livre/Veo/gravação.
 
 ## 1. Pré-requisitos
-- Bancos presentes (`python doutor.py` → linhas "Conspira": ganchos, fundos, poses). Faltando: vêm com a pasta do kit (zip/Drive).
+- Bancos presentes (`python doutor.py` → linhas "Conspira": ganchos, fundos, poses). Faltando: `python dialogo/ferramentas/bancos.py baixar` (release do GitHub) ou `extrair <zip>`.
 - Remotion: `cd dialogo/app && npm install` (uma vez). Node.js instalado.
 - Marca ativa com logo e o produto do vídeo (`marca.json > produtos`), lido há ≤ 14 dias.
 
