@@ -149,6 +149,22 @@ def conferir_marca():
     for k, arq in (m.get("arquivos") or {}).items():
         if arq and not k.startswith("_"):
             linha(OK if (p.parent / arq).exists() else ERRO, f"{k}: {arq}", f"ponha o arquivo em marcas/{slug}/{arq}")
+    from datetime import date
+    prods = [x for x in (m.get("produtos") or []) if x.get("id") and not x["id"].startswith("id-do-produto")]
+    if not prods:
+        linha(AVISO, "nenhum produto cadastrado", "rode /nova-marca com o link da landing page do produto")
+    for x in prods:
+        try:
+            idade = (date.today() - date.fromisoformat(x.get("lido_em", ""))).days
+        except ValueError:
+            idade = None
+        pag = p.parent / (x.get("fonte") or f"produtos/{x['id']}/pagina.md")
+        if idade is None or not pag.exists():
+            linha(AVISO, f"produto {x['id']}: sem leitura da página", "rode /nova-marca (atualizar produto)")
+        elif idade > 14:
+            linha(AVISO, f"produto {x['id']}: página lida há {idade} dias", "releia antes do próximo roteiro (preço e promessas mudam)")
+        else:
+            linha(OK, f"produto {x['id']}" + (" (principal)" if x["id"] == m.get("produto_principal") else "") + f", lido há {idade} dia(s)")
     if not m.get("pronuncia"):
         linha(AVISO, "sem regra de pronúncia", "se o nome da marca é estrangeiro ou inventado, teste com  python elevenlabs/eleven.py pronuncia")
     if not m.get("promessas_permitidas"):

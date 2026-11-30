@@ -20,16 +20,27 @@ from kit.config import env, pasta_marca  # noqa: E402
 FONTES_WINDOWS = {"segoeui.ttf": "fontes", "arialbd.ttf": "fontes"}   # fontes da Microsoft: copiadas do Windows, não vêm no kit
 
 
-def copiar_marca(dest, slug):
-    """Copia marcas/<slug>/ (marca.json + logos) para <projeto>/marca/. Cada projeto guarda a marca com que foi feito."""
+def copiar_marca(dest, slug, produto_id=None):
+    """Copia marcas/<slug>/ (marca.json + logos + resumo dos produtos, sem os prints) para <projeto>/marca/.
+    Cada projeto guarda a marca com que foi feito; --produto grava o produto do vídeo em marca.json > produto_ativo."""
     if slug:
         src = RAIZ / "marcas" / slug
         if not (src / "marca.json").exists():
             sys.exit(f"marcas/{slug}/marca.json não existe: rode a skill /nova-marca")
     else:
         src = pasta_marca()
-    shutil.copytree(src, dest / "marca", dirs_exist_ok=True)
-    return json.loads((src / "marca.json").read_text(encoding="utf-8"))
+    shutil.copytree(src, dest / "marca", dirs_exist_ok=True, ignore=shutil.ignore_patterns("prints", "pagina.json"))
+    m = json.loads((src / "marca.json").read_text(encoding="utf-8"))
+    ids = [p.get("id") for p in (m.get("produtos") or []) if p.get("id") and not p["id"].startswith("id-do-produto")]
+    if produto_id:
+        if produto_id not in ids:
+            shutil.rmtree(dest)
+            sys.exit(f"produto '{produto_id}' não existe na marca (tem: {', '.join(ids) or 'nenhum'}). Cadastre com /nova-marca")
+        m["produto_ativo"] = produto_id
+        (dest / "marca" / "marca.json").write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")
+    elif len(ids) > 1 and not m.get("produto_principal") in ids:
+        print(f"aviso: a marca tem {len(ids)} produtos e nenhum principal; use --produto ID")
+    return m
 
 
 def fontes_windows(pasta_fontes):
@@ -45,6 +56,7 @@ def main():
     ap.add_argument("titulo", nargs="?", default="")
     ap.add_argument("--formato", choices=["recriacao", "narracao", "cantado", "ps2", "realista"], required=True)
     ap.add_argument("--marca", default=None, help="pasta em marcas/ (padrão: MARCA do .env)")
+    ap.add_argument("--produto", default=None, help="id do produto em marca.json > produtos (padrão: produto_principal)")
     a = ap.parse_args()
     dest = RAIZ / a.nome
     if dest.exists():
@@ -59,7 +71,7 @@ def main():
     shutil.copytree(KIT / "ferramentas", dest / "ferramentas", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(KIT / "fontes", dest / "fontes")
     fontes_windows(dest / "fontes")
-    m = copiar_marca(dest, a.marca)
+    m = copiar_marca(dest, a.marca, a.produto)
     shutil.copy2(KIT / "colab" / "ia1_pipeline.py", dest / "colab" / "ia1_pipeline.py")
     if a.formato == "narracao":       # telas montadas por código e batidas são do formato recriação
         for f in ("tela_c03.py",):
@@ -92,7 +104,7 @@ def novo_ps2(dest, a, kit_nome="ps2-dialogo", exemplo="ia5", doc="docs/PROCESSO-
     shutil.copytree(kit / "ferramentas", dest / "ferramentas", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(kit / "fontes", dest / "fontes")
     fontes_windows(dest / "fontes")
-    copiar_marca(dest, a.marca)
+    copiar_marca(dest, a.marca, a.produto)
     shutil.copy2(kit / "colab" / "ia1_pipeline.py", dest / "colab" / "ia1_pipeline.py")
     for f in ("planos.json", "imagens.json", "veo_acao.json"):
         if (kit / "modelos" / f).exists():

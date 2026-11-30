@@ -7,8 +7,15 @@ description: Ponto de partida de qualquer vídeo novo — confere se o kit está
 
 ## 1. Pré-requisitos (sem perguntar nada ainda)
 - `python doutor.py` em silêncio. Se houver ❌: diga o que falta em 2 linhas e ofereça `/configurar`.
-- Marca ativa: leia `marcas/<MARCA>/marca.json` (nome, produto, promessas, notas). Sem marca → `/nova-marca`.
-- Se `site_lido_em` tem mais de 14 dias: releia o site e atualize `promessas_permitidas` antes do roteiro (avise).
+- Marca ativa: leia `marcas/<MARCA>/marca.json` (nome, tom, notas) e `PRODUTOS.md`. Sem marca → `/nova-marca`.
+- **Produto do vídeo:** se a marca tem mais de um em `produtos`, pergunte qual (na mesma rodada das perguntas iniciais;
+  o `produto_principal` vem como 1ª opção). Sem nenhum produto cadastrado → peça o link da landing page e rode o passo 3-4
+  da `/nova-marca` antes de seguir.
+- Produto com `lido_em` de mais de 14 dias: releia (`python referencias/ler_pagina.py <urls> --saida marcas/<slug>/produtos/<id>`),
+  atualize o bloco e **avise o que mudou** (preço, promessa, números) antes do roteiro.
+- O roteiro sai do bloco do produto: gancho a partir de `dor`/`frases_da_pagina`, virada com `como_funciona`, prova com
+  `provas` (exatamente como escritas), CTA e cartela com `oferta`/`cta`/`promessas_permitidas`. Nada de `promessas_proibidas`.
+  As `ideias_de_video` do produto são bons pontos de partida para sugerir o ângulo.
 - Leia `docs/ACERTAR-DE-PRIMEIRA.md` e `docs/REGRAS-DE-TRABALHO.md`.
 
 ## 2. Escolher o formato
@@ -31,7 +38,7 @@ O que a skill do formato vai precisar logo de cara:
 - protagonista (idade, gênero, aparência) e **como deve ser o "depois"** (simpático e bonito, não sério/imponente);
 - duração-alvo e estilo visual (3D Pixar × fotorrealista × PS2);
 - se há referência: o que manter igual e o que muda;
-- oferta/CTA (só do `promessas_permitidas`);
+- qual produto (se houver mais de um) e o ângulo (das `ideias_de_video` dele);
 - **motor** desta rodada (imagens: ChatGPT ou Gemini; vídeo: Colab, Flow ou Veo pelo Gemini) com o limite de cada conta
   (`docs/ACERTAR-DE-PRIMEIRA.md` §0);
 - modo de trabalho: **passo a passo** (para nas fichas e nas folhas, padrão) ou **autonomia total** (vai até o fim, analisa
@@ -40,7 +47,7 @@ O que a skill do formato vai precisar logo de cara:
 
 ## 4. Criar o projeto e seguir
 Nome da pasta: próximo `iaN` livre na raiz (ou o nome que a pessoa quiser, sem espaços).
-`python modelos/video-ia/novo_projeto.py iaN "Título" --formato <formato>` (o lote e o automático têm caminhos próprios:
+`python modelos/video-ia/novo_projeto.py iaN "Título" --formato <formato> --produto <id>` (o lote e o automático têm caminhos próprios:
 veja a skill). Depois, carregue a skill do formato e siga a receita dela.
 
 ## 5. Ao terminar qualquer vídeo

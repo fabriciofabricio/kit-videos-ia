@@ -76,9 +76,14 @@ Se preferir usar os cookies do seu Chrome normal:
 
 ## 5. Cadastrar a marca
 
-Digite **`/nova-marca`**. O Claude pergunta o nome, o site, o público e o tom, e pede o logo (PNG com **fundo
-transparente**). Depois ele **lê o site no dia** e anota só as promessas que a marca faz de verdade, e testa a pronúncia
-do nome na voz. Tudo fica em `marcas/<sua-marca>/marca.json`.
+Digite **`/nova-marca`** e mande **o link da landing page** de cada produto. O Claude abre a página como um visitante,
+lê tudo (promessa, como funciona, preço, garantia, depoimentos, perguntas frequentes, cores, prints) e escreve um **briefing
+de cada produto**: o que é, para quem, o que promete, o que pode e o que **não pode** ser dito nos vídeos, e ideias de vídeo.
+Você confere no `marcas/<sua-marca>/PRODUTOS.md` e responde só o que ficou em dúvida. Ele também pede o logo (PNG com **fundo
+transparente**) e testa a pronúncia do nome na voz.
+
+Mudou preço ou página? Mande o link de novo: ele atualiza e mostra o que mudou. Antes de cada vídeo, se a leitura tiver mais
+de 14 dias, ele relê sozinho.
 
 Pode cadastrar várias marcas. A ativa é a que está em `MARCA=` no `.env`, e cada vídeo guarda a marca com que foi feito.
 
@@ -107,7 +112,7 @@ O que você faz em cada vídeo:
 | O quê | Onde |
 |---|---|
 | Seus vídeos | uma pasta por vídeo na raiz (`ia1/`, `ia2/`...); o final fica em `<pasta>/render/final.mp4` |
-| Suas marcas | `marcas/<marca>/` |
+| Suas marcas e o briefing dos produtos | `marcas/<marca>/` (`marca.json`, `PRODUTOS.md`, `produtos/<id>/`) |
 | Chaves | `.env` (fora do git) |
 | Sessões do Gemini/Flow e do ChatGPT | `%USERPROFILE%\.gemini-lote\` e `%USERPROFILE%\.chatgpt-lote\` (fora desta pasta) |
 | Receitas de cada formato | `docs/` |

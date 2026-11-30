@@ -63,6 +63,21 @@ def marca(projeto=None):
     return m
 
 
+def produto(projeto=None, id=None):
+    """Bloco do produto em marca.json > produtos. Ordem: id pedido -> produto_ativo do projeto -> produto_principal -> o único."""
+    m = marca(projeto)
+    lista = [p for p in (m.get("produtos") or []) if p.get("id") and not p["id"].startswith("id-do-produto")]
+    if not lista:
+        return None
+    alvo = id or m.get("produto_ativo") or m.get("produto_principal")
+    for p in lista:
+        if p["id"] == alvo:
+            return p
+    if len(lista) == 1:
+        return lista[0]
+    raise SystemExit(f"a marca tem {len(lista)} produtos ({', '.join(p['id'] for p in lista)}): diga qual (--produto ID)")
+
+
 def pronunciar(texto, projeto=None):
     """Troca a grafia da marca pela grafia falada (marca.json > pronuncia). Toda chamada de voz deve passar por aqui."""
     try:

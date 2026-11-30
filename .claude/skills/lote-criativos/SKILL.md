@@ -12,7 +12,9 @@ gastos e lições): `docs/exemplos/LOTE-10-CRIATIVOS.md`.
 ## 1. Planejar (uma rodada de perguntas, depois autonomia)
 - Quantos criativos, quais estilos (ofereça a lista da descrição), duração, motor de imagem (ChatGPT recomendado: 1.000/24 h
   no Pro), se o Flow pode ser usado (créditos limitados: só se uma cena precisar), teto de gasto.
-- Leia o site no dia e liste as promessas permitidas (`marca.json`). Nada de preço se o site mostrar valor estranho.
+- Produto(s) do lote: bloco em `marca.json > produtos` (releia a landing page com `referencias/ler_pagina.py` se `lido_em`
+  tiver mais de 14 dias). Use `dor`, `frases_da_pagina`, `provas`, `oferta` e as `ideias_de_video` para variar os ângulos;
+  só `promessas_permitidas`. Nada de preço se a página mostrar valor estranho. Cada criativo: `novo_projeto.py ... --produto <id>`.
 - Escreva `lote-<data>/PLANO.md`: tabela `# | pasta | formato | motor de vídeo | estado` + registro de gastos (saldo inicial de
   cada conta).
 

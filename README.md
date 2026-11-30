@@ -10,7 +10,7 @@ ChatGPT/Gemini, as vozes no ElevenLabs, prepara e roda a animação no Google Co
 | Comando | O que faz |
 |---|---|
 | `/configurar` | instala tudo e conecta as contas (ElevenLabs, Gemini, ChatGPT, Colab, Flow, Hugging Face) |
-| `/nova-marca` | cadastra a marca: logo, cores, promessas do site, pronúncia do nome, cartela |
+| `/nova-marca` | lê a landing page de cada produto e salva o briefing (promessa, provas, oferta, o que pode ser dito), logo, cores, pronúncia e cartela |
 | `/novo-video` | começa um vídeo: escolhe o formato e chama a skill dele |
 | `/video-narracao` | narrador + mascote 3D + apresentador com lip-sync |
 | `/video-recriacao` | refaz um vídeo de referência só com imagem e música, trocando personagem, cenário e marca |
@@ -37,7 +37,7 @@ kit-videos-ia/
   dialogo/              vozes por fala com tempos (vozes.py) e packs de elenco
   lote/                 vários criativos: lib.py, Colab multi-projeto, supervisor, conferência, entrega
   automatico/           pipeline do vídeo automático (HTML + GSAP + HyperFrames) e o caso-modelo
-  referencias/          coleta de métricas/roteiros de um canal, busca de moldes e de fotos
+  referencias/          leitor de landing page, coleta de métricas/roteiros de um canal, busca de moldes e de fotos
 ```
 
 ## Documentos

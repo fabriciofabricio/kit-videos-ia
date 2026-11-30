@@ -15,7 +15,8 @@ quem usa pode não ser programador.
 | Pasta | O que é |
 |---|---|
 | `kit/config.py` | lê `.env` e a marca ativa; **todo script novo** pega marca, chave e pronúncia daqui |
-| `marcas/<slug>/marca.json` | tudo que é da marca: nome, site, logos, cores, promessas permitidas, pronúncia, cartela |
+| `marcas/<slug>/marca.json` | tudo que é da marca: nome, site, logos, cores, pronúncia, cartela e **`produtos`** (briefing de cada produto lido da landing page: promessa, dor, provas, oferta, objeções, o que pode e não pode ser dito); `PRODUTOS.md` = o mesmo em texto para a pessoa |
+| `referencias/ler_pagina.py` | lê uma landing page no Chrome sem janela: texto, preços, provas, FAQ, cores, fontes e prints |
 | `gemini/`, `chatgpt/`, `flow/` | geração pela conta, no navegador (guias `LEIA-ME.md` em cada pasta) |
 | `elevenlabs/` | vozes, amostras, efeitos (`eleven.py`); `sfx-biblioteca/` = efeitos prontos |
 | `modelos/video-ia/` | kits de cada formato; `novo_projeto.py` cria a pasta do vídeo na raiz (`iaN/`) |
@@ -35,7 +36,8 @@ Os projetos ficam **na raiz** (`ia1/`, `cr01/`...): os scripts de cada projeto a
   relate o gasto real depois (saldo antes/depois).
 - **Fichas antes das cenas**, com o ok da pessoa. **Triagem:** pergunte se ela quer avaliar sozinha antes de você abrir imagens.
 - **Marca:** nada fixo no código. Nome, site, logos, cartela e pronúncia vêm do `marca.json` (via `kit/config.py`).
-  Promessas: só as de `promessas_permitidas` (site lido no dia). Se o site mudou, atualize o `marca.json` antes do roteiro.
+  Promessas: só as de `promessas_permitidas` da marca e do produto (página lida há ≤ 14 dias; senão releia com
+  `ler_pagina.py`). O roteiro parte do bloco do produto (`kit.config.produto()`).
 - **Telas do app/site** dentro dos vídeos: nunca peça à IA de imagem (ela embaralha texto). Tela verde #00FF00 na imagem
   e conteúdo por código (`tela_app.py`, `tela.py`). O `tela_app.py` do kit é o **exemplo** de um app de análise facial:
   reescreva para o produto da marca a partir de prints reais (`marcas/<slug>/prints/`).

@@ -53,7 +53,8 @@ qual canal do nicho serve de molde, ou proponha 2-3 grandes do nicho e use o esc
    cenas**: tempo | fala | tela | transição | animação do texto | cor | efeito. Anote rosto (tamanho/posição), legenda, trilha
    (silêncio absoluto nas pausas = sem trilha), efeitos e onde aparece a marca do canal.
 5. **Roteiro pt-BR:** uma frase por frase do original, mesmo ritmo (o português sai 15-25% maior: enxugue; meta até +10% de
-   duração). Gancho e fechamento citam o personagem. Não invente estudo nem número. CTA com promessas permitidas da marca.
+   duração). Gancho e fechamento citam o personagem. Não invente estudo nem número. CTA com o produto principal da marca
+   (`marca.json > produtos`: `cta`, `promessas_permitidas`; o tema do molde tem que conversar com a `dor` do produto).
    `NARRACAO.txt` com números por extenso e a marca escrita normal (a pronúncia é automática). `POST.txt`: 1ª linha = pergunta
    que gera comentário + 5-8 hashtags.
 6. **Narração:** `eleven.py testar` → `narracao`. Confira a transcrição: nome errado → corrija a grafia e `--refazer`.
