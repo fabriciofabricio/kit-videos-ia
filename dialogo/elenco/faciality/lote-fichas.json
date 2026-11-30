@@ -1,0 +1,29 @@
+{
+  "nome": "dialogo-faciality-fichas",
+  "saida": "fichas",
+  "formato": "2:3",
+  "conversa_por_imagem": true,
+  "modelo": "",
+  "pausa_s": [10, 25],
+  "chats": [
+    {
+      "nome": "fichas",
+      "anexos": [],
+      "contexto": "",
+      "imagens": [
+        {
+          "codigo": "F1-conspiracionista",
+          "prompt": "Character design sheet image, ONE single character, 2D adult animated sitcom style: thick clean black outlines, flat cel-shaded colors with one simple shadow tone, slightly exaggerated cartoon proportions, very expressive face, clean vector look, like a frame from a modern adult TV cartoon. ORIGINAL character, not based on any existing cartoon.\nCHARACTER \"TONHAO\", the conspiracy theorist: a heavyset Brazilian man in his 40s, big round belly, short black buzz-cut hair, thick black mustache and light stubble, small sly eyes under heavy eyebrows, tanned skin. Wears an olive-green tactical fishing vest full of pockets over a white tank top, khaki cargo shorts, black Brazilian flip-flops. A pen clipped to the vest pocket.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer in a slight three-quarter view, arms relaxed at the sides, neutral confident half-smile.\nFRAMING: character centered, occupying about 85% of the image height, with empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark."
+        },
+        {
+          "codigo": "F2-cetico",
+          "prompt": "Character design sheet image, ONE single character, 2D adult animated sitcom style: thick clean black outlines, flat cel-shaded colors with one simple shadow tone, slightly exaggerated cartoon proportions, very expressive face, clean vector look, like a frame from a modern adult TV cartoon. ORIGINAL character, not based on any existing cartoon.\nCHARACTER \"KAIQUE\", the skeptic: a skinny Brazilian guy around 20 years old, light brown skin, trendy high skin-fade haircut (degrade) with short curly top and a small razor slit cut in one eyebrow, thin fuzzy mustache, long neck, a bit goofy. Wears an oversized plain black football jersey with white stripes on the sleeves (no logos, no numbers), baggy denim shorts, chunky white sneakers, a thin silver chain necklace.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer in a slight three-quarter view, arms relaxed at the sides, neutral bored expression.\nFRAMING: character centered, occupying about 85% of the image height, with empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark."
+        },
+        {
+          "codigo": "F3-cientista",
+          "prompt": "Character design sheet image, ONE single character, 2D adult animated sitcom style: thick clean black outlines, flat cel-shaded colors with one simple shadow tone, slightly exaggerated cartoon proportions, very expressive face, clean vector look, like a frame from a modern adult TV cartoon. ORIGINAL character, not based on any existing cartoon.\nCHARACTER \"DR. OTAVIO\", the scientist: a tall thin Brazilian man in his 60s, completely bald shiny head, big bushy grey beard, thick black rectangular glasses, one eyebrow raised in a skeptical know-it-all look, fair skin. Wears a long white lab coat over a navy-blue turtleneck sweater, dark grey trousers, brown leather shoes, a pen in the lab coat chest pocket.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer in a slight three-quarter view, arms relaxed at the sides, neutral serious expression.\nFRAMING: character centered, occupying about 85% of the image height, with empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark."
+        }
+      ]
+    }
+  ]
+}

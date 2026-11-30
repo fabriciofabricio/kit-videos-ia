@@ -1,0 +1,776 @@
+{
+  "nome": "series-bocas",
+  "saida": ".",
+  "formato": "2:3",
+  "conversa_por_imagem": true,
+  "modelo": "",
+  "pausa_s": [
+    10,
+    25
+  ],
+  "chats": [
+    {
+      "nome": "bocas",
+      "anexos": [],
+      "contexto": "",
+      "imagens": [
+        {
+          "codigo": "south-park/stan-marsh/neutro-aberta",
+          "anexos": [
+            "south-park/stan-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/stan-marsh/feliz-aberta",
+          "anexos": [
+            "south-park/stan-marsh/feliz-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/stan-marsh/bravo-aberta",
+          "anexos": [
+            "south-park/stan-marsh/bravo-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/stan-marsh/triste-aberta",
+          "anexos": [
+            "south-park/stan-marsh/triste-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/stan-marsh/surpreso-aberta",
+          "anexos": [
+            "south-park/stan-marsh/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/stan-marsh/desconfiado-aberta",
+          "anexos": [
+            "south-park/stan-marsh/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/neutro-aberta",
+          "anexos": [
+            "south-park/kyle-broflovski/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/feliz-aberta",
+          "anexos": [
+            "south-park/kyle-broflovski/feliz-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/bravo-aberta",
+          "anexos": [
+            "south-park/kyle-broflovski/bravo-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/triste-aberta",
+          "anexos": [
+            "south-park/kyle-broflovski/triste-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/surpreso-aberta",
+          "anexos": [
+            "south-park/kyle-broflovski/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/desconfiado-aberta",
+          "anexos": [
+            "south-park/kyle-broflovski/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/neutro-aberta",
+          "anexos": [
+            "south-park/eric-cartman/neutro-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/feliz-aberta",
+          "anexos": [
+            "south-park/eric-cartman/feliz-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/bravo-aberta",
+          "anexos": [
+            "south-park/eric-cartman/bravo-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/triste-aberta",
+          "anexos": [
+            "south-park/eric-cartman/triste-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/surpreso-aberta",
+          "anexos": [
+            "south-park/eric-cartman/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/desconfiado-aberta",
+          "anexos": [
+            "south-park/eric-cartman/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/neutro-aberta",
+          "anexos": [
+            "south-park/kenny-mccormick/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: he is TALKING: the mouth stays hidden by the hood, but the hood's face opening squeezes and bulges slightly around the mouth area, as when he talks muffled in the show. Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/feliz-aberta",
+          "anexos": [
+            "south-park/kenny-mccormick/feliz-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: he is TALKING: the mouth stays hidden by the hood, but the hood's face opening squeezes and bulges slightly around the mouth area, as when he talks muffled in the show. Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/bravo-aberta",
+          "anexos": [
+            "south-park/kenny-mccormick/bravo-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: he is TALKING: the mouth stays hidden by the hood, but the hood's face opening squeezes and bulges slightly around the mouth area, as when he talks muffled in the show. Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/triste-aberta",
+          "anexos": [
+            "south-park/kenny-mccormick/triste-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: he is TALKING: the mouth stays hidden by the hood, but the hood's face opening squeezes and bulges slightly around the mouth area, as when he talks muffled in the show. Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/surpreso-aberta",
+          "anexos": [
+            "south-park/kenny-mccormick/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: he is TALKING: the mouth stays hidden by the hood, but the hood's face opening squeezes and bulges slightly around the mouth area, as when he talks muffled in the show. Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/desconfiado-aberta",
+          "anexos": [
+            "south-park/kenny-mccormick/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: he is TALKING: the mouth stays hidden by the hood, but the hood's face opening squeezes and bulges slightly around the mouth area, as when he talks muffled in the show. Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/neutro-aberta",
+          "anexos": [
+            "south-park/butters-stotch/neutro-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/feliz-aberta",
+          "anexos": [
+            "south-park/butters-stotch/feliz-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/bravo-aberta",
+          "anexos": [
+            "south-park/butters-stotch/bravo-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/triste-aberta",
+          "anexos": [
+            "south-park/butters-stotch/triste-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/surpreso-aberta",
+          "anexos": [
+            "south-park/butters-stotch/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/desconfiado-aberta",
+          "anexos": [
+            "south-park/butters-stotch/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/neutro-aberta",
+          "anexos": [
+            "south-park/randy-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/feliz-aberta",
+          "anexos": [
+            "south-park/randy-marsh/feliz-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/bravo-aberta",
+          "anexos": [
+            "south-park/randy-marsh/bravo-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/triste-aberta",
+          "anexos": [
+            "south-park/randy-marsh/triste-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/surpreso-aberta",
+          "anexos": [
+            "south-park/randy-marsh/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/desconfiado-aberta",
+          "anexos": [
+            "south-park/randy-marsh/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/neutro-aberta",
+          "anexos": [
+            "family-guy/peter-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/feliz-aberta",
+          "anexos": [
+            "family-guy/peter-griffin/feliz-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/bravo-aberta",
+          "anexos": [
+            "family-guy/peter-griffin/bravo-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/triste-aberta",
+          "anexos": [
+            "family-guy/peter-griffin/triste-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/surpreso-aberta",
+          "anexos": [
+            "family-guy/peter-griffin/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/desconfiado-aberta",
+          "anexos": [
+            "family-guy/peter-griffin/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/neutro-aberta",
+          "anexos": [
+            "family-guy/lois-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/feliz-aberta",
+          "anexos": [
+            "family-guy/lois-griffin/feliz-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/bravo-aberta",
+          "anexos": [
+            "family-guy/lois-griffin/bravo-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/triste-aberta",
+          "anexos": [
+            "family-guy/lois-griffin/triste-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/surpreso-aberta",
+          "anexos": [
+            "family-guy/lois-griffin/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/desconfiado-aberta",
+          "anexos": [
+            "family-guy/lois-griffin/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/neutro-aberta",
+          "anexos": [
+            "family-guy/stewie-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/feliz-aberta",
+          "anexos": [
+            "family-guy/stewie-griffin/feliz-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/bravo-aberta",
+          "anexos": [
+            "family-guy/stewie-griffin/bravo-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/triste-aberta",
+          "anexos": [
+            "family-guy/stewie-griffin/triste-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/surpreso-aberta",
+          "anexos": [
+            "family-guy/stewie-griffin/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/desconfiado-aberta",
+          "anexos": [
+            "family-guy/stewie-griffin/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/neutro-aberta",
+          "anexos": [
+            "family-guy/brian-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/feliz-aberta",
+          "anexos": [
+            "family-guy/brian-griffin/feliz-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/bravo-aberta",
+          "anexos": [
+            "family-guy/brian-griffin/bravo-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/triste-aberta",
+          "anexos": [
+            "family-guy/brian-griffin/triste-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/surpreso-aberta",
+          "anexos": [
+            "family-guy/brian-griffin/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/desconfiado-aberta",
+          "anexos": [
+            "family-guy/brian-griffin/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/neutro-aberta",
+          "anexos": [
+            "family-guy/meg-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/feliz-aberta",
+          "anexos": [
+            "family-guy/meg-griffin/feliz-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/bravo-aberta",
+          "anexos": [
+            "family-guy/meg-griffin/bravo-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/triste-aberta",
+          "anexos": [
+            "family-guy/meg-griffin/triste-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/surpreso-aberta",
+          "anexos": [
+            "family-guy/meg-griffin/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/desconfiado-aberta",
+          "anexos": [
+            "family-guy/meg-griffin/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/neutro-aberta",
+          "anexos": [
+            "family-guy/chris-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/feliz-aberta",
+          "anexos": [
+            "family-guy/chris-griffin/feliz-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/bravo-aberta",
+          "anexos": [
+            "family-guy/chris-griffin/bravo-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/triste-aberta",
+          "anexos": [
+            "family-guy/chris-griffin/triste-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/surpreso-aberta",
+          "anexos": [
+            "family-guy/chris-griffin/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/desconfiado-aberta",
+          "anexos": [
+            "family-guy/chris-griffin/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/neutro-aberta",
+          "anexos": [
+            "family-guy/glenn-quagmire/neutro-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/feliz-aberta",
+          "anexos": [
+            "family-guy/glenn-quagmire/feliz-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/bravo-aberta",
+          "anexos": [
+            "family-guy/glenn-quagmire/bravo-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/triste-aberta",
+          "anexos": [
+            "family-guy/glenn-quagmire/triste-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/surpreso-aberta",
+          "anexos": [
+            "family-guy/glenn-quagmire/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/desconfiado-aberta",
+          "anexos": [
+            "family-guy/glenn-quagmire/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/neutro-aberta",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/neutro-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/feliz-aberta",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/feliz-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/bravo-aberta",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/bravo-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/triste-aberta",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/triste-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/surpreso-aberta",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/desconfiado-aberta",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/neutro-aberta",
+          "anexos": [
+            "rick-and-morty/morty-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/feliz-aberta",
+          "anexos": [
+            "rick-and-morty/morty-smith/feliz-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/bravo-aberta",
+          "anexos": [
+            "rick-and-morty/morty-smith/bravo-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/triste-aberta",
+          "anexos": [
+            "rick-and-morty/morty-smith/triste-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/surpreso-aberta",
+          "anexos": [
+            "rick-and-morty/morty-smith/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/desconfiado-aberta",
+          "anexos": [
+            "rick-and-morty/morty-smith/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/neutro-aberta",
+          "anexos": [
+            "rick-and-morty/summer-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/feliz-aberta",
+          "anexos": [
+            "rick-and-morty/summer-smith/feliz-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/bravo-aberta",
+          "anexos": [
+            "rick-and-morty/summer-smith/bravo-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/triste-aberta",
+          "anexos": [
+            "rick-and-morty/summer-smith/triste-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/surpreso-aberta",
+          "anexos": [
+            "rick-and-morty/summer-smith/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/desconfiado-aberta",
+          "anexos": [
+            "rick-and-morty/summer-smith/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/neutro-aberta",
+          "anexos": [
+            "rick-and-morty/beth-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/feliz-aberta",
+          "anexos": [
+            "rick-and-morty/beth-smith/feliz-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/bravo-aberta",
+          "anexos": [
+            "rick-and-morty/beth-smith/bravo-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/triste-aberta",
+          "anexos": [
+            "rick-and-morty/beth-smith/triste-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/surpreso-aberta",
+          "anexos": [
+            "rick-and-morty/beth-smith/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/desconfiado-aberta",
+          "anexos": [
+            "rick-and-morty/beth-smith/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/neutro-aberta",
+          "anexos": [
+            "rick-and-morty/jerry-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (neutral calm expression) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/feliz-aberta",
+          "anexos": [
+            "rick-and-morty/jerry-smith/feliz-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (HAPPY: big cheerful smile, happy eyes) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/bravo-aberta",
+          "anexos": [
+            "rick-and-morty/jerry-smith/bravo-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/triste-aberta",
+          "anexos": [
+            "rick-and-morty/jerry-smith/triste-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SAD: eyebrows raised in the middle, droopy eyes, downturned mouth) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/surpreso-aberta",
+          "anexos": [
+            "rick-and-morty/jerry-smith/surpreso-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SURPRISED: eyes wide open, eyebrows raised high, shocked look) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/desconfiado-aberta",
+          "anexos": [
+            "rick-and-morty/jerry-smith/desconfiado-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Keep the same facial expression (SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk) and change ONLY the mouth: MOUTH OPEN mid-word as if talking (medium open, as the show draws it when the character speaks). Everything else must stay identical so the two images can be swapped to animate speech.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        }
+      ]
+    }
+  ]
+}

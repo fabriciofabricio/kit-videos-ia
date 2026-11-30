@@ -50,6 +50,10 @@ git clone <link-do-repositorio> kit-videos-ia
 ```
 Se recebeu um .zip: extraia numa pasta sem acentos no caminho, por exemplo `C:\videos\kit-videos-ia`.
 
+> Os **bancos de mídia do formato Conspira** (~1,4 GB: personagens, ganchos virais, fundos de parkour e o vídeo de exemplo)
+> não cabem no GitHub. Se você recebeu o kit pelo GitHub, peça essas pastas à parte (zip/Drive) e copie para `dialogo/`.
+> O `python doutor.py` mostra o que falta.
+
 ## 4. Abrir no Claude Code e configurar
 
 1. Abra a pasta `kit-videos-ia` no Claude Code.
@@ -98,6 +102,7 @@ Digite **`/novo-video`**. O Claude ajuda a escolher o formato:
 | **Cantado** | o personagem canta a própria história (Suno), cena por linha da letra, legenda estilo TikTok | história de 3 min |
 | **PS2** | diálogo de personagens em "cutscene de PlayStation 2", com lip-sync | esquete de comédia |
 | **Realista** | diálogo de pessoas fotorrealistas com lip-sync open source (LTX-2.5) + coberturas em movimento | esquete de 1 min |
+| **Conspira** | 3 personagens de desenho conversando (pack próprio ou South Park), ganchos virais e parkour de fundo | diálogo de 94 s |
 | **Lote de criativos** | vários vídeos de estilos diferentes de uma vez (novela, podcast, UGC, entrevista de rua...) | 10 criativos num dia |
 | **Automático** | a partir de um personagem ou ideia, copia a estrutura de um short que já performou | shorts de 20-60 s |
 

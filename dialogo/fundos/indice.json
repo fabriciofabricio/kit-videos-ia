@@ -1,0 +1,8 @@
+{
+  "_como_usar": "Fundos verticais 1080x1920, 30 fps, sem áudio. O render sorteia um arquivo e um início fora dos trechos 'evitar' (escuros: personagem some no fundo).",
+  "fundos": [
+    {"arquivo": "parkour-shaders-4k-ceu.mp4", "duracao": 427, "evitar": [[15, 35]], "fonte": "https://www.youtube.com/watch?v=XBIaqOm0RKQ", "views": 727199, "descricao": "4K, céu/água com shaders, cores fortes (o mais parecido com o original)"},
+    {"arquivo": "parkour-shaders-sol-a.mp4", "duracao": 240, "evitar": [[15, 35]], "fonte": "https://www.youtube.com/watch?v=n_Dv4JMiwK8", "trecho_original": "10:00-14:00", "views": 5518534, "descricao": "selva, rio e céu azul com shaders"},
+    {"arquivo": "parkour-shaders-sol-b.mp4", "duracao": 240, "evitar": [[0, 100]], "fonte": "https://www.youtube.com/watch?v=n_Dv4JMiwK8", "trecho_original": "40:00-44:00", "views": 5518534, "descricao": "oceano e selva com shaders; começo escuro (caverna/noite)"}
+  ]
+}

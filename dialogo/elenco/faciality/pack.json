@@ -1,0 +1,15 @@
+{
+  "nome": "faciality",
+  "estilo": "desenho adulto 2D (traço preto grosso, cor chapada), personagens originais; fichas em fichas/, poses em <papel>/<pose>.png",
+  "papeis": {
+    "conspiracionista": {"nome": "Tonhão", "cor": "#2F7BFF", "voz": "Lendário (ElevenLabs)", "voice_id": "4za2kOXGgUd57HRSQ1fn",
+                         "ajustes": {"stability": 0.4, "similarity_boost": 0.75, "style": 0.3, "use_speaker_boost": true, "speed": 1.08},
+                         "apelidos_que_usa": ["moleque", "Kaique"]},
+    "cetico":           {"nome": "Kaique", "cor": "#FFB020", "voz": "Matheus (ElevenLabs)", "voice_id": "36rVQA1AOIPwpA3Hg1tC",
+                         "ajustes": {"stability": 0.4, "similarity_boost": 0.75, "style": 0.3, "use_speaker_boost": true, "speed": 1.08},
+                         "apelidos_que_usa": ["Tonhão", "mano"]},
+    "cientista":        {"nome": "Dr. Otávio", "cor": "#2FE6E0", "voz": "Sergio (ElevenLabs)", "voice_id": "rnJZLKxtlBZt77uIED10",
+                         "ajustes": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.25, "use_speaker_boost": true, "speed": 1.08},
+                         "apelidos_que_usa": ["moleque", "gênio"]}
+  }
+}

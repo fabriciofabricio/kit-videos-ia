@@ -1,0 +1,161 @@
+{
+ "titulo": "Faciality — o corte da moda (diálogo Conspira v1, South Park)",
+ "pack": "south-park",
+ "cta": "Comenta FACIALITY",
+ "_como_ler": "papel = conspiracionista|cetico|cientista; pose = emoção do pack (neutro, feliz, bravo, triste, surpreso, desconfiado); a boca abre e fecha sozinha nas palavras; gancho = vídeo do banco em TELA CHEIA (só no começo, antes da transição); cartela = vídeo do banco ou imagem no TOPO da tela, a partir desta fala. 'transicao': true = chicote para o parkour no início desta fala.",
+ "falas": [
+  {
+   "papel": "conspiracionista",
+   "pose": "desconfiado",
+   "texto": "Ei, corre no espelho e faz um negócio pra mim.",
+   "gancho": "masculino-corrida/paris-telhados_H6AO-RhaG_4.mp4"
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "neutro",
+   "texto": "Tira uma foto do teu rosto, de frente, sem sorrir.",
+   "gancho": "rosto-transformacao/mewing-31-dias_IDOfSvVVY5k.mp4"
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "feliz",
+   "texto": "Agora olha esse teu corte de cabelo.",
+   "gancho": "satisfatorio-cabelo/degrade-desenho_VMcX_HHlZio.mp4"
+  },
+  {
+   "papel": "cetico",
+   "pose": "desconfiado",
+   "texto": "Que que tem meu cabelo, gordão? Pedi o corte da moda pro barbeiro."
+  },
+  {
+   "papel": "cetico",
+   "pose": "neutro",
+   "texto": "Degradê, risquinho na sobrancelha, igual todo mundo."
+  },
+  {
+   "papel": "cientista",
+   "pose": "surpreso",
+   "texto": "Igual todo mundo?",
+   "transicao": true
+  },
+  {
+   "papel": "cientista",
+   "pose": "bravo",
+   "texto": "Pelo jeito tu não entende nada de rosto, moleque."
+  },
+  {
+   "papel": "cientista",
+   "pose": "neutro",
+   "texto": "Todo rosto tem um formato. Oval, quadrado, redondo, diamante. E cada formato pede um corte diferente.",
+   "cartela": "looksmax-feminino/rostos-mais-atraente-estudo_wOU8GeSxygM.mp4"
+  },
+  {
+   "papel": "cientista",
+   "pose": "neutro",
+   "texto": "Corte errado deixa o rosto redondo mais gordo, e o queixo fraco mais fraco ainda."
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "bravo",
+   "texto": "E o barbeiro não te fala isso, porque ele corta o que tá na moda, não o que fica bom em ti.",
+   "cartela": "looksmax-antes-depois/barba-cabelo-before-after_1AWsUYnLK6c.mp4"
+  },
+  {
+   "papel": "cetico",
+   "pose": "bravo",
+   "texto": "Mas é só cabelo, mano. Qual o problema?"
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "neutro",
+   "texto": "O problema é que a tua cara é a primeira coisa que as mulheres olham.",
+   "cartela": "looksmax-feminino/mulher-avalia-looksmaxxers_0YhbQvsTDi0.mp4"
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "desconfiado",
+   "texto": "Antes de tu abrir a boca, ela já te deu uma nota.",
+   "cartela": "looksmax-influencer/camp-looksmax-notas-psl_yx0gM_l60VY.mp4"
+  },
+  {
+   "papel": "cientista",
+   "pose": "neutro",
+   "texto": "Isso tem nome: harmonia facial. Proporção dos terços do rosto, ângulo da mandíbula, linha da barba.",
+   "cartela": "rosto-transformacao/mewing-8-meses_irNF-rHfzc8.mp4"
+  },
+  {
+   "papel": "cientista",
+   "pose": "feliz",
+   "texto": "Por acaso tu sabe o que é um looksmaxxer?"
+  },
+  {
+   "papel": "cetico",
+   "pose": "feliz",
+   "texto": "Aqueles doidos que batem no rosto com martelo?"
+  },
+  {
+   "papel": "cientista",
+   "pose": "bravo",
+   "texto": "Não, gênio. É quem estuda o próprio rosto e corrige cada detalhe: barba, sobrancelha, pele e postura.",
+   "cartela": "looksmax-rotina/looksmaxxing-rotina-montagem_8HCsJWDkSc8.mp4"
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "surpreso",
+   "texto": "Lá fora a molecada tá ficando irreconhecível. Sem cirurgia nenhuma.",
+   "cartela": "looksmax-influencer/clavicular-antes-depois_lQVy3ZkBHCM.mp4"
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "feliz",
+   "texto": "Só acertando o que combina com o próprio rosto.",
+   "cartela": "looksmax-antes-depois/glowup-so-depois_W5qpT6YJJo8.mp4"
+  },
+  {
+   "papel": "cetico",
+   "pose": "desconfiado",
+   "texto": "Mas todo mundo copia o corte do jogador, gordão. Todo mundo."
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "triste",
+   "texto": "Eu copiava. Até o dia que eu fiz uma análise do meu rosto e descobri que fazia tudo ao contrário."
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "surpreso",
+   "texto": "Minha barba esticava a minha cara, e o meu corte deixava a minha testa enorme.",
+   "cartela": "satisfatorio-barba/aparo-pente-verde_mjIqeESCJFM.mp4"
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "neutro",
+   "texto": "Aí eu fui atrás de um jeito de saber o que combina comigo de verdade."
+  },
+  {
+   "papel": "cientista",
+   "pose": "neutro",
+   "texto": "Tipo a Faciality. Lá, especialistas de verdade estudam o teu rosto, traço por traço, com base em mais de 500 estudos científicos.",
+   "cartela": "@logo"
+  },
+  {
+   "papel": "cientista",
+   "pose": "feliz",
+   "texto": "Nada de achismo de internet. Tu recebe um plano feito só pra ti: o corte, a barba e a pele que valorizam a tua cara.",
+   "cartela": "@logo"
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "feliz",
+   "texto": "Comenta Faciality aqui embaixo, que eles te mandam uma oferta exclusiva.",
+   "cartela": "@comente"
+  },
+  {
+   "papel": "conspiracionista",
+   "pose": "desconfiado",
+   "texto": "Isso não é vaidade. É o mínimo que tu devia saber sobre a tua própria cara.",
+   "cartela": "@comente"
+  }
+ ],
+ "ritmo": 1.22
+}

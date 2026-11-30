@@ -28,6 +28,7 @@ Se a pessoa já disse o formato ou mandou uma referência que deixa claro, pule 
 | História cantada | o personagem canta a própria história (Suno), clima de clipe | `/video-cantado` |
 | Diálogo PS2 | comédia/esquete com personagens estilo videogame antigo, lip-sync | `/video-ps2` |
 | Diálogo fotorrealista | pessoas "reais" conversando (novela, podcast, rua), lip-sync open source | `/video-realista` |
+| Conspira | 3 personagens de desenho (pack próprio ou South Park) conversando sobre ganchos virais e parkour | `/video-conspira` |
 | Lote de criativos | vários vídeos de estilos diferentes de uma vez, para testar no mercado | `/lote-criativos` |
 | Automático | personagem famoso ou ideia, copiando a estrutura de um short que já performou | `/video-automatico` |
 

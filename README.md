@@ -17,6 +17,7 @@ ChatGPT/Gemini, as vozes no ElevenLabs, prepara e roda a animação no Google Co
 | `/video-cantado` | o personagem canta a própria história (Suno) |
 | `/video-ps2` | diálogo de personagens em cutscene de PS2, com lip-sync |
 | `/video-realista` | diálogo de pessoas fotorrealistas com lip-sync open source (LTX-2.5) |
+| `/video-conspira` | 3 personagens de desenho (pack próprio ou South Park) + ganchos virais + parkour, render no Remotion |
 | `/lote-criativos` | vários criativos de estilos diferentes de uma vez |
 | `/video-automatico` | personagem ou ideia → copia a estrutura de um short que já performou |
 
@@ -34,7 +35,7 @@ kit-videos-ia/
   gemini/ chatgpt/ flow/  geração pela conta, no navegador (perfis próprios do Chrome)
   elevenlabs/           vozes, amostras e efeitos (eleven.py)   ·   sfx-biblioteca/  efeitos prontos
   modelos/video-ia/     kits dos formatos + novo_projeto.py (cria a pasta de cada vídeo na raiz: ia1/, ia2/...)
-  dialogo/              vozes por fala com tempos (vozes.py) e packs de elenco
+  dialogo/              vozes por fala (vozes.py), packs de elenco, formato Conspira: ganchos, fundos, app Remotion, exemplo-v1
   lote/                 vários criativos: lib.py, Colab multi-projeto, supervisor, conferência, entrega
   automatico/           pipeline do vídeo automático (HTML + GSAP + HyperFrames) e o caso-modelo
   referencias/          leitor de landing page, coleta de métricas/roteiros de um canal, busca de moldes e de fotos

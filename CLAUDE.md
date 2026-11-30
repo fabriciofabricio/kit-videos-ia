@@ -20,7 +20,7 @@ quem usa pode não ser programador.
 | `gemini/`, `chatgpt/`, `flow/` | geração pela conta, no navegador (guias `LEIA-ME.md` em cada pasta) |
 | `elevenlabs/` | vozes, amostras, efeitos (`eleven.py`); `sfx-biblioteca/` = efeitos prontos |
 | `modelos/video-ia/` | kits de cada formato; `novo_projeto.py` cria a pasta do vídeo na raiz (`iaN/`) |
-| `dialogo/` | vozes por fala com tempos (`ferramentas/vozes.py`) e packs de elenco por projeto |
+| `dialogo/` | vozes por fala com tempos (`ferramentas/vozes.py`), packs de elenco, e o formato **Conspira**: `ganchos/`, `fundos/`, `app/` (Remotion), `exemplo-v1/`; bancos de mídia ficam fora do git |
 | `lote/` | vários criativos de uma vez (`lib.py` + `definir.py` por projeto, Colab multi-projeto) |
 | `automatico/` | vídeo automático a partir de um short que já performou (pipeline HTML + GSAP + HyperFrames) |
 | `referencias/` | coleta de métricas/roteiros de um canal, busca de moldes e fotos |

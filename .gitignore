@@ -13,8 +13,26 @@ hf_token.txt
 automatico/*/
 !automatico/caso-modelo/
 !automatico/guia/
+# formato Conspira: projetos da pessoa ficam fora; ferramentas, app, packs (json) e índices vão no git
+dialogo/*/
+!dialogo/app/
+!dialogo/ferramentas/
+!dialogo/elenco/
+!dialogo/ganchos/
+!dialogo/fundos/
+!dialogo/exemplo-v1/
+dialogo/exemplo-v1/render/public/
 dialogo/elenco/*/
 !dialogo/elenco/LEIA-ME.md
+!dialogo/elenco/south-park/
+!dialogo/elenco/series/
+!dialogo/elenco/faciality/
+# bancos de mídia (~1,4 GB): vão com a pasta do kit (zip/Drive), não no git
+dialogo/elenco/**/*.png
+dialogo/elenco/**/*.jpg
+dialogo/elenco/**/*.webp
+dialogo/ganchos/**/*.jpg
+dialogo/_candidatos/
 
 # ---------- marcas: só o modelo vai junto ----------
 marcas/*/

@@ -1,0 +1,650 @@
+{
+  "nome": "series-emocoes",
+  "saida": ".",
+  "formato": "2:3",
+  "conversa_por_imagem": true,
+  "modelo": "",
+  "pausa_s": [
+    10,
+    25
+  ],
+  "chats": [
+    {
+      "nome": "emocoes",
+      "anexos": [],
+      "contexto": "",
+      "imagens": [
+        {
+          "codigo": "south-park/stan-marsh/feliz-fechada",
+          "anexos": [
+            "south-park/stan-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/stan-marsh/bravo-fechada",
+          "anexos": [
+            "south-park/stan-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/stan-marsh/triste-fechada",
+          "anexos": [
+            "south-park/stan-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/stan-marsh/surpreso-fechada",
+          "anexos": [
+            "south-park/stan-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/stan-marsh/desconfiado-fechada",
+          "anexos": [
+            "south-park/stan-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stan Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/feliz-fechada",
+          "anexos": [
+            "south-park/kyle-broflovski/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/bravo-fechada",
+          "anexos": [
+            "south-park/kyle-broflovski/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/triste-fechada",
+          "anexos": [
+            "south-park/kyle-broflovski/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/surpreso-fechada",
+          "anexos": [
+            "south-park/kyle-broflovski/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/desconfiado-fechada",
+          "anexos": [
+            "south-park/kyle-broflovski/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kyle Broflovski from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/feliz-fechada",
+          "anexos": [
+            "south-park/eric-cartman/neutro-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/bravo-fechada",
+          "anexos": [
+            "south-park/eric-cartman/neutro-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/triste-fechada",
+          "anexos": [
+            "south-park/eric-cartman/neutro-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/surpreso-fechada",
+          "anexos": [
+            "south-park/eric-cartman/neutro-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/desconfiado-fechada",
+          "anexos": [
+            "south-park/eric-cartman/neutro-fechada"
+          ],
+          "prompt": "The attached image is Eric Cartman from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/feliz-fechada",
+          "anexos": [
+            "south-park/kenny-mccormick/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. the mouth stays hidden behind the parka hood.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/bravo-fechada",
+          "anexos": [
+            "south-park/kenny-mccormick/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. the mouth stays hidden behind the parka hood.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/triste-fechada",
+          "anexos": [
+            "south-park/kenny-mccormick/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. the mouth stays hidden behind the parka hood.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/surpreso-fechada",
+          "anexos": [
+            "south-park/kenny-mccormick/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. the mouth stays hidden behind the parka hood.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/desconfiado-fechada",
+          "anexos": [
+            "south-park/kenny-mccormick/neutro-fechada"
+          ],
+          "prompt": "The attached image is Kenny McCormick from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. the mouth stays hidden behind the parka hood.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/feliz-fechada",
+          "anexos": [
+            "south-park/butters-stotch/neutro-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/bravo-fechada",
+          "anexos": [
+            "south-park/butters-stotch/neutro-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/triste-fechada",
+          "anexos": [
+            "south-park/butters-stotch/neutro-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/surpreso-fechada",
+          "anexos": [
+            "south-park/butters-stotch/neutro-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/desconfiado-fechada",
+          "anexos": [
+            "south-park/butters-stotch/neutro-fechada"
+          ],
+          "prompt": "The attached image is Butters Stotch from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/feliz-fechada",
+          "anexos": [
+            "south-park/randy-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/bravo-fechada",
+          "anexos": [
+            "south-park/randy-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/triste-fechada",
+          "anexos": [
+            "south-park/randy-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/surpreso-fechada",
+          "anexos": [
+            "south-park/randy-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/desconfiado-fechada",
+          "anexos": [
+            "south-park/randy-marsh/neutro-fechada"
+          ],
+          "prompt": "The attached image is Randy Marsh from South Park. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/feliz-fechada",
+          "anexos": [
+            "family-guy/peter-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/bravo-fechada",
+          "anexos": [
+            "family-guy/peter-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/triste-fechada",
+          "anexos": [
+            "family-guy/peter-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/surpreso-fechada",
+          "anexos": [
+            "family-guy/peter-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/desconfiado-fechada",
+          "anexos": [
+            "family-guy/peter-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Peter Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/feliz-fechada",
+          "anexos": [
+            "family-guy/lois-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/bravo-fechada",
+          "anexos": [
+            "family-guy/lois-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/triste-fechada",
+          "anexos": [
+            "family-guy/lois-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/surpreso-fechada",
+          "anexos": [
+            "family-guy/lois-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/desconfiado-fechada",
+          "anexos": [
+            "family-guy/lois-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Lois Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/feliz-fechada",
+          "anexos": [
+            "family-guy/stewie-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/bravo-fechada",
+          "anexos": [
+            "family-guy/stewie-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/triste-fechada",
+          "anexos": [
+            "family-guy/stewie-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/surpreso-fechada",
+          "anexos": [
+            "family-guy/stewie-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/desconfiado-fechada",
+          "anexos": [
+            "family-guy/stewie-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Stewie Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/feliz-fechada",
+          "anexos": [
+            "family-guy/brian-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/bravo-fechada",
+          "anexos": [
+            "family-guy/brian-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/triste-fechada",
+          "anexos": [
+            "family-guy/brian-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/surpreso-fechada",
+          "anexos": [
+            "family-guy/brian-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/desconfiado-fechada",
+          "anexos": [
+            "family-guy/brian-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Brian Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/feliz-fechada",
+          "anexos": [
+            "family-guy/meg-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/bravo-fechada",
+          "anexos": [
+            "family-guy/meg-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/triste-fechada",
+          "anexos": [
+            "family-guy/meg-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/surpreso-fechada",
+          "anexos": [
+            "family-guy/meg-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/desconfiado-fechada",
+          "anexos": [
+            "family-guy/meg-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Meg Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/feliz-fechada",
+          "anexos": [
+            "family-guy/chris-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/bravo-fechada",
+          "anexos": [
+            "family-guy/chris-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/triste-fechada",
+          "anexos": [
+            "family-guy/chris-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/surpreso-fechada",
+          "anexos": [
+            "family-guy/chris-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/desconfiado-fechada",
+          "anexos": [
+            "family-guy/chris-griffin/neutro-fechada"
+          ],
+          "prompt": "The attached image is Chris Griffin from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/feliz-fechada",
+          "anexos": [
+            "family-guy/glenn-quagmire/neutro-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/bravo-fechada",
+          "anexos": [
+            "family-guy/glenn-quagmire/neutro-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/triste-fechada",
+          "anexos": [
+            "family-guy/glenn-quagmire/neutro-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/surpreso-fechada",
+          "anexos": [
+            "family-guy/glenn-quagmire/neutro-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/desconfiado-fechada",
+          "anexos": [
+            "family-guy/glenn-quagmire/neutro-fechada"
+          ],
+          "prompt": "The attached image is Glenn Quagmire from Family Guy. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/feliz-fechada",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/neutro-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/bravo-fechada",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/neutro-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/triste-fechada",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/neutro-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/surpreso-fechada",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/neutro-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/desconfiado-fechada",
+          "anexos": [
+            "rick-and-morty/rick-sanchez/neutro-fechada"
+          ],
+          "prompt": "The attached image is Rick Sanchez from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/feliz-fechada",
+          "anexos": [
+            "rick-and-morty/morty-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/bravo-fechada",
+          "anexos": [
+            "rick-and-morty/morty-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/triste-fechada",
+          "anexos": [
+            "rick-and-morty/morty-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/surpreso-fechada",
+          "anexos": [
+            "rick-and-morty/morty-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/desconfiado-fechada",
+          "anexos": [
+            "rick-and-morty/morty-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Morty Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/feliz-fechada",
+          "anexos": [
+            "rick-and-morty/summer-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/bravo-fechada",
+          "anexos": [
+            "rick-and-morty/summer-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/triste-fechada",
+          "anexos": [
+            "rick-and-morty/summer-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/surpreso-fechada",
+          "anexos": [
+            "rick-and-morty/summer-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/desconfiado-fechada",
+          "anexos": [
+            "rick-and-morty/summer-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Summer Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/feliz-fechada",
+          "anexos": [
+            "rick-and-morty/beth-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/bravo-fechada",
+          "anexos": [
+            "rick-and-morty/beth-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/triste-fechada",
+          "anexos": [
+            "rick-and-morty/beth-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/surpreso-fechada",
+          "anexos": [
+            "rick-and-morty/beth-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/desconfiado-fechada",
+          "anexos": [
+            "rick-and-morty/beth-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Beth Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/feliz-fechada",
+          "anexos": [
+            "rick-and-morty/jerry-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: HAPPY: big cheerful smile, happy eyes. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/bravo-fechada",
+          "anexos": [
+            "rick-and-morty/jerry-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: ANGRY: furrowed eyebrows angled down, angry glaring eyes, tense frown. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/triste-fechada",
+          "anexos": [
+            "rick-and-morty/jerry-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SAD: eyebrows raised in the middle, droopy eyes, downturned mouth. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/surpreso-fechada",
+          "anexos": [
+            "rick-and-morty/jerry-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SURPRISED: eyes wide open, eyebrows raised high, shocked look. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/desconfiado-fechada",
+          "anexos": [
+            "rick-and-morty/jerry-smith/neutro-fechada"
+          ],
+          "prompt": "The attached image is Jerry Smith from Rick and Morty. Redraw EXACTLY this same image: same character, same art style, same body pose, same arms, same position and size in the frame, same framing, same white background. Change ONLY the face (eyes, eyebrows, mouth) to this emotion: SUSPICIOUS/SKEPTICAL: one eyebrow raised, squinted eyes, mouth in a lopsided smirk. MOUTH CLOSED.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        }
+      ]
+    }
+  ]
+}

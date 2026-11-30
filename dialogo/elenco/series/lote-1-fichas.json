@@ -1,0 +1,146 @@
+{
+  "nome": "series-fichas",
+  "saida": ".",
+  "formato": "2:3",
+  "conversa_por_imagem": true,
+  "modelo": "",
+  "pausa_s": [
+    10,
+    25
+  ],
+  "chats": [
+    {
+      "nome": "fichas",
+      "anexos": [],
+      "contexto": "",
+      "imagens": [
+        {
+          "codigo": "south-park/stan-marsh/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/south-park/stan-marsh/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Stan Marsh, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Stan Marsh from South Park (4th-grade boy, blue beanie with red pom-pom and red brim, brown jacket, blue pants, red mittens), in the exact official art style of South Park: the South Park cutout construction-paper look: simple flat shapes, flat colors, round head, small stubby body, minimal detail, no gradients.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kyle-broflovski/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/south-park/kyle-broflovski/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Kyle Broflovski, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Kyle Broflovski from South Park (4th-grade boy, green ushanka hat, orange jacket, dark green pants, green mittens), in the exact official art style of South Park: the South Park cutout construction-paper look: simple flat shapes, flat colors, round head, small stubby body, minimal detail, no gradients.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/eric-cartman/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/south-park/eric-cartman/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Eric Cartman, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Eric Cartman from South Park (chubby 4th-grade boy, cyan beanie with yellow pom-pom and yellow brim, red jacket, brown pants, yellow mittens), in the exact official art style of South Park: the South Park cutout construction-paper look: simple flat shapes, flat colors, round head, small stubby body, minimal detail, no gradients.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/kenny-mccormick/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/south-park/kenny-mccormick/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Kenny McCormick, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Kenny McCormick from South Park (4th-grade boy in an orange parka with the hood pulled tight, only his eyes visible, his mouth always hidden by the hood, brown mittens), in the exact official art style of South Park: the South Park cutout construction-paper look: simple flat shapes, flat colors, round head, small stubby body, minimal detail, no gradients.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, the mouth stays hidden behind the parka hood, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/butters-stotch/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/south-park/butters-stotch/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Butters Stotch, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Butters Stotch from South Park (4th-grade boy, blond hair with a flip, light teal shirt, green pants), in the exact official art style of South Park: the South Park cutout construction-paper look: simple flat shapes, flat colors, round head, small stubby body, minimal detail, no gradients.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "south-park/randy-marsh/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/south-park/randy-marsh/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Randy Marsh, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Randy Marsh from South Park (ADULT man, Stan's father, short dark brown hair, thick dark mustache, his classic everyday adult look (not a child version)), in the exact official art style of South Park: the South Park cutout construction-paper look: simple flat shapes, flat colors, round head, small stubby body, minimal detail, no gradients.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/peter-griffin/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/family-guy/peter-griffin/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Peter Griffin, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Peter Griffin from Family Guy (heavyset man, round glasses, white shirt, green pants, big chin), in the exact official art style of Family Guy: the Family Guy official 2D style: clean black outlines, flat colors, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/lois-griffin/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/family-guy/lois-griffin/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Lois Griffin, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Lois Griffin from Family Guy (woman with red hair, green shirt, tan pants), in the exact official art style of Family Guy: the Family Guy official 2D style: clean black outlines, flat colors, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/stewie-griffin/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/family-guy/stewie-griffin/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Stewie Griffin, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Stewie Griffin from Family Guy (baby with a football-shaped head, red overalls over a yellow shirt), in the exact official art style of Family Guy: the Family Guy official 2D style: clean black outlines, flat colors, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/brian-griffin/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/family-guy/brian-griffin/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Brian Griffin, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Brian Griffin from Family Guy (white anthropomorphic dog standing upright on two legs, red collar), in the exact official art style of Family Guy: the Family Guy official 2D style: clean black outlines, flat colors, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/meg-griffin/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/family-guy/meg-griffin/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Meg Griffin, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Meg Griffin from Family Guy (teenage girl, pink beanie, round glasses), in the exact official art style of Family Guy: the Family Guy official 2D style: clean black outlines, flat colors, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/chris-griffin/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/family-guy/chris-griffin/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Chris Griffin, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Chris Griffin from Family Guy (chubby teenage boy, his classic standard outfit), in the exact official art style of Family Guy: the Family Guy official 2D style: clean black outlines, flat colors, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "family-guy/glenn-quagmire/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/family-guy/glenn-quagmire/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Glenn Quagmire, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Glenn Quagmire from Family Guy (man with a huge chin, Hawaiian shirt, his classic standard look), in the exact official art style of Family Guy: the Family Guy official 2D style: clean black outlines, flat colors, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/rick-sanchez/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/rick-and-morty/rick-sanchez/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Rick Sanchez, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Rick Sanchez from Rick and Morty (old scientist, spiky light-blue-grey hair, unibrow, white lab coat over a light blue shirt, brown pants), in the exact official art style of Rick and Morty: the Rick and Morty official 2D style: clean black outlines, flat colors, slightly wobbly lines, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/morty-smith/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/rick-and-morty/morty-smith/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Morty Smith, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Morty Smith from Rick and Morty (14-year-old boy, brown hair, yellow t-shirt, blue pants), in the exact official art style of Rick and Morty: the Rick and Morty official 2D style: clean black outlines, flat colors, slightly wobbly lines, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/summer-smith/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/rick-and-morty/summer-smith/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Summer Smith, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Summer Smith from Rick and Morty (teenage girl, orange-red hair in a ponytail, pink top), in the exact official art style of Rick and Morty: the Rick and Morty official 2D style: clean black outlines, flat colors, slightly wobbly lines, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/beth-smith/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/rick-and-morty/beth-smith/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Beth Smith, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Beth Smith from Rick and Morty (woman with short blonde hair, her classic standard outfit), in the exact official art style of Rick and Morty: the Rick and Morty official 2D style: clean black outlines, flat colors, slightly wobbly lines, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        },
+        {
+          "codigo": "rick-and-morty/jerry-smith/neutro-fechada",
+          "anexos": [
+            "../../../referencias/personagens-desenhos/rick-and-morty/jerry-smith/FOLHA.jpg"
+          ],
+          "prompt": "The attached image is a sheet of numbered reference pictures of Jerry Smith, only to show who the character is and his/her classic official look (design, colors, clothes, proportions). Some pictures may be fan art, toys or group shots: ignore those, follow only the official show look and ignore the numbers.\nDraw Jerry Smith from Rick and Morty (insecure dad, brown hair, his classic standard outfit), in the exact official art style of Rick and Morty: the Rick and Morty official 2D style: clean black outlines, flat colors, slightly wobbly lines, simple shading.\nPOSE: standing, FULL BODY from the top of the head to the feet, facing the viewer straight on (front view), arms relaxed at the sides, neutral calm expression, MOUTH CLOSED, eyes looking at the viewer.\nFRAMING: vertical image, character centered, occupying about 85% of the image height, empty margin around, feet fully visible.\nBACKGROUND: plain flat pure white background, no floor, no cast shadow, no scenery, no text, no logos, no watermark. Only this one character, nothing in the hands."
+        }
+      ]
+    }
+  ]
+}

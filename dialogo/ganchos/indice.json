@@ -1,0 +1,733 @@
+{
+ "_como_usar": "Cada gancho tem gatilhos (regex sem acento, minúsculas) testados nas primeiras frases do roteiro. O render corta 'janela' (s) do arquivo, 1080x1920, 30 fps, sem áudio. 'nota' 1-5 = prioridade.",
+ "ganchos": [
+  {
+   "arquivo": "masculino-corrida/paris-telhados_H6AO-RhaG_4.mp4",
+   "tags": [
+    "masculino",
+    "corrida",
+    "adrenalina",
+    "velocidade"
+   ],
+   "gatilhos": [
+    "\\bcorr(e|er|endo|ida|i)\\b",
+    "\\bvoa\\b",
+    "\\bpressa\\b",
+    "\\bcorrer\\b"
+   ],
+   "janela": [
+    10.3,
+    18.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=H6AO-RhaG_4",
+   "views": 17945213,
+   "descricao": "homens correndo pelos telhados de Paris, Torre Eiffel ao fundo (POV + câmera seguindo)"
+  },
+  {
+   "arquivo": "masculino-corrida/fisiculturistas-sprint_b0hZeWVVqTo.mp4",
+   "tags": [
+    "masculino",
+    "corrida",
+    "academia",
+    "fisiculturista"
+   ],
+   "gatilhos": [
+    "\\bcorr(e|er|endo|ida|i)\\b",
+    "\\bmaromba\\b",
+    "\\bacademia\\b",
+    "\\bshape\\b"
+   ],
+   "janela": [
+    3.0,
+    24.0
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=b0hZeWVVqTo",
+   "views": 1346652,
+   "descricao": "três fisiculturistas de sunga correndo na grama (vídeo antigo, 4:3); texto no começo e no fim do arquivo"
+  },
+  {
+   "arquivo": "satisfatorio-sabonete/parede-rosa-corte_9eqvo0uqpTs.mp4",
+   "tags": [
+    "satisfatorio",
+    "sabonete",
+    "asmr",
+    "corte"
+   ],
+   "gatilhos": [
+    "\\bsabonete",
+    "\\bsabao\\b",
+    "\\bbanho\\b",
+    "\\brotulo\\b"
+   ],
+   "janela": [
+    3.0,
+    40.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=9eqvo0uqpTs",
+   "views": 41215784,
+   "descricao": "sabonete rosa sendo raspado/cortado com parede de sabonetes coloridos atrás (igual ao original)"
+  },
+  {
+   "arquivo": "satisfatorio-sabonete/azul-esculpido_iVxMKIzpogE.mp4",
+   "tags": [
+    "satisfatorio",
+    "sabonete",
+    "asmr",
+    "esculpir"
+   ],
+   "gatilhos": [
+    "\\bsabonete",
+    "\\bsabao\\b",
+    "\\bbanho\\b"
+   ],
+   "janela": [
+    0.0,
+    35.0
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=iVxMKIzpogE",
+   "views": 35343303,
+   "descricao": "sabonete azul sendo esculpido com estilete amarelo, close nas mãos"
+  },
+  {
+   "arquivo": "satisfatorio-cabelo/degrade-desenho_VMcX_HHlZio.mp4",
+   "tags": [
+    "satisfatorio",
+    "cabelo",
+    "barbeiro",
+    "corte"
+   ],
+   "gatilhos": [
+    "\\bcabelo",
+    "\\bcorte\\b",
+    "\\bbarbeir",
+    "\\bdegrade",
+    "\\bpenteado",
+    "\\bfranja"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=VMcX_HHlZio",
+   "views": 3591537,
+   "descricao": "degradê com desenho na máquina, close lateral, fundo branco (ASMR barbeiro)"
+  },
+  {
+   "arquivo": "pele-rotina/lavando-rosto_IOw-JxKI9xA.mp4",
+   "tags": [
+    "pele",
+    "skincare",
+    "rosto",
+    "masculino"
+   ],
+   "gatilhos": [
+    "\\bpele\\b",
+    "\\blav(a|ar|ando)\\b",
+    "\\bskincare",
+    "\\bespinha",
+    "\\boleos",
+    "\\bcravo"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=IOw-JxKI9xA",
+   "views": 211356,
+   "descricao": "homem barbudo lavando o rosto na pia do banheiro"
+  },
+  {
+   "arquivo": "rosto-transformacao/mewing-31-dias_IDOfSvVVY5k.mp4",
+   "tags": [
+    "rosto",
+    "mandibula",
+    "antes-depois",
+    "foto"
+   ],
+   "gatilhos": [
+    "\\brosto\\b",
+    "\\bmandibula",
+    "\\bmaxilar",
+    "\\bqueixo",
+    "\\bmewing",
+    "\\bsimetri",
+    "\\bfoto\\b",
+    "\\bespelho"
+   ],
+   "janela": [
+    5.3,
+    16.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=IDOfSvVVY5k",
+   "views": 3056990,
+   "descricao": "fotos de frente do rosto, dia a dia (mewing); 0-5,0 s é tela de texto (começar em 5,3 para não pegar nem 1 quadro)"
+  },
+  {
+   "arquivo": "rosto-transformacao/mewing-8-meses_irNF-rHfzc8.mp4",
+   "tags": [
+    "glowup",
+    "transformacao",
+    "mandibula",
+    "antes-depois"
+   ],
+   "gatilhos": [
+    "\\bglow ?up",
+    "\\btransforma",
+    "\\bmudou",
+    "\\bantes e depois",
+    "\\bmandibula"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=irNF-rHfzc8",
+   "views": 2600650,
+   "descricao": "transformação de 8 meses (mewing), fotos e vídeos do rosto"
+  },
+  {
+   "arquivo": "masculino-academia/treino-pesado_oAM6H2LqT6A.mp4",
+   "tags": [
+    "masculino",
+    "academia",
+    "treino",
+    "adrenalina"
+   ],
+   "gatilhos": [
+    "\\bacademia",
+    "\\btreino",
+    "\\bshape\\b",
+    "\\bmusculo",
+    "\\bmaromba",
+    "\\btestosterona",
+    "\\bforca\\b"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=oAM6H2LqT6A",
+   "views": 27237136,
+   "descricao": "treino pesado de fisiculturista (montagem motivacional)"
+  },
+  {
+   "arquivo": "satisfatorio-barba/aparo-pente-verde_mjIqeESCJFM.mp4",
+   "tags": [
+    "satisfatorio",
+    "barba",
+    "barbeiro",
+    "masculino"
+   ],
+   "gatilhos": [
+    "\\bbarba",
+    "\\bbarbear",
+    "\\bbigode",
+    "\\bcavanhaque",
+    "\\bpelos\\b"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=mjIqeESCJFM",
+   "views": 113897,
+   "descricao": "barba sendo aparada com máquina e pente verde, close de perfil (ASMR barbeiro)"
+  },
+  {
+   "arquivo": "looksmax-antes-depois/morador-de-rua-transformado_zvbtCL0VNcM.mp4",
+   "tags": [
+    "looksmax",
+    "antes-depois",
+    "transformacao",
+    "barbeiro"
+   ],
+   "gatilhos": [
+    "\\birreconhecivel",
+    "\\btransforma",
+    "\\boutra pessoa",
+    "\\bantes e depois",
+    "\\bmudou",
+    "\\bvirou outro"
+   ],
+   "janela": [
+    0.0,
+    15.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=zvbtCL0VNcM",
+   "views": 11105794,
+   "descricao": "ANTES: morador de rua cabeludo e barbudo (5 s) -> DEPOIS: mesmo homem de cabelo cortado e barba feita na barbearia (10 s)"
+  },
+  {
+   "arquivo": "looksmax-antes-depois/barba-cabelo-before-after_1AWsUYnLK6c.mp4",
+   "tags": [
+    "looksmax",
+    "antes-depois",
+    "barba",
+    "cabelo"
+   ],
+   "gatilhos": [
+    "\\bantes e depois",
+    "\\bbarba",
+    "\\bcorte\\b",
+    "\\bvisual\\b",
+    "\\bbarbeir"
+   ],
+   "janela": [
+    0.0,
+    26.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=1AWsUYnLK6c",
+   "views": 4324035,
+   "descricao": "barbudo cabeludo de óculos com BEFORE na tela -> AFTER: barba feita e corte curto"
+  },
+  {
+   "arquivo": "looksmax-antes-depois/looksmaxxing-30-dias_ez8mp4XRxYw.mp4",
+   "tags": [
+    "looksmax",
+    "antes-depois",
+    "rotina",
+    "rosto"
+   ],
+   "gatilhos": [
+    "\\blooks? ?max",
+    "\\b30 dias",
+    "\\bum mes\\b",
+    "\\bglow ?up",
+    "\\bresultado"
+   ],
+   "janela": [
+    0.0,
+    14.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=ez8mp4XRxYw",
+   "views": 2094519,
+   "descricao": "cara comum antes do looksmaxxing: rosto, corpo, gua sha na pele -> resultado (I tried looksmaxxing, 30 dias)"
+  },
+  {
+   "arquivo": "looksmax-antes-depois/glowup-tiktok-compilacao_RSoWXaZKNEI.mp4",
+   "tags": [
+    "looksmax",
+    "antes-depois",
+    "glowup",
+    "tiktok"
+   ],
+   "gatilhos": [
+    "\\bglow ?up",
+    "\\bantes e depois",
+    "\\bmudou",
+    "\\bfeio",
+    "\\bzoava",
+    "\\bbullying"
+   ],
+   "janela": [
+    0.0,
+    60.1
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=RSoWXaZKNEI",
+   "views": 1376434,
+   "descricao": "compilação de glow ups masculinos do TikTok (zoado por acne -> transformado; foto antiga -> hoje)"
+  },
+  {
+   "arquivo": "looksmax-rotina/looksmaxxing-rotina-montagem_8HCsJWDkSc8.mp4",
+   "tags": [
+    "looksmax",
+    "rotina",
+    "mewing",
+    "academia"
+   ],
+   "gatilhos": [
+    "\\blooks? ?max",
+    "\\brotina",
+    "\\bprotocolo",
+    "\\bmewing",
+    "\\bsuplement",
+    "\\bmaxilar"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=8HCsJWDkSc8",
+   "views": 1379312,
+   "descricao": "montagem de rotina de looksmaxxing: suplementos, flexão, chiclete de mandíbula, maxilar/maçã do rosto anotados"
+  },
+  {
+   "arquivo": "masculino-referencia/patrick-bateman-mascara_YkE3WuU1DT8.mp4",
+   "tags": [
+    "masculino",
+    "referencia",
+    "skincare",
+    "sigma"
+   ],
+   "gatilhos": [
+    "\\bbonit",
+    "\\batraente",
+    "\\bmodelo\\b",
+    "\\bchad\\b",
+    "\\bgat(o|a)\\b",
+    "\\bmascara",
+    "\\bskincare",
+    "\\brotina"
+   ],
+   "janela": [
+    0.0,
+    6.5
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=YkE3WuU1DT8",
+   "views": 5924769,
+   "descricao": "Patrick Bateman (American Psycho) tirando a máscara facial + close de terno (arquivo já cortado em 6,5 s)"
+  },
+  {
+   "arquivo": "masculino-academia/henry-cavill-treino-superman_boqS-cqtKeo.mp4",
+   "tags": [
+    "masculino",
+    "academia",
+    "treino",
+    "referencia"
+   ],
+   "gatilhos": [
+    "\\bacademia",
+    "\\btreino",
+    "\\bshape\\b",
+    "\\bmusculo",
+    "\\bsuperman",
+    "\\bforca\\b",
+    "\\bmaromba"
+   ],
+   "janela": [
+    0.0,
+    48.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=boqS-cqtKeo",
+   "views": 26246440,
+   "descricao": "Henry Cavill treinando para o Superman: kettlebell, levantamento terra, close do rosto"
+  },
+  {
+   "arquivo": "looksmax-influencer/camp-looksmax-notas-psl_yx0gM_l60VY.mp4",
+   "tags": [
+    "looksmax",
+    "influencer",
+    "nota",
+    "analise-facial"
+   ],
+   "gatilhos": [
+    "\\blooks? ?max",
+    "\\bnota\\b",
+    "\\bpsl\\b",
+    "\\bterco",
+    "\\bproporc",
+    "\\bantes e depois",
+    "\\bharmonia"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=yx0gM_l60VY",
+   "views": 4096628,
+   "descricao": "Looksmaxxing Sleepaway Camp: fórum looksmax.org, notas PSL (6/10, 3/10), terços do rosto, BEFORE/AFTER no fim"
+  },
+  {
+   "arquivo": "looksmax-influencer/androgenic-mogando-na-rua_Pz1ttrKk2IM.mp4",
+   "tags": [
+    "looksmax",
+    "influencer",
+    "androgenic",
+    "mog"
+   ],
+   "gatilhos": [
+    "\\bandrogenic",
+    "\\bmog",
+    "\\bolhand",
+    "\\bchamar atencao",
+    "\\bmulheres\\b",
+    "\\bshape\\b"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=Pz1ttrKk2IM",
+   "views": 82108,
+   "descricao": "Androgenic sem camisa andando numa rua lotada da Tailândia, todo mundo olhando (mogging)"
+  },
+  {
+   "arquivo": "looksmax-influencer/frame-mogging-expo_9CvqwjZwgNo.mp4",
+   "tags": [
+    "looksmax",
+    "influencer",
+    "mog",
+    "academia"
+   ],
+   "gatilhos": [
+    "\\bframe",
+    "\\bmog",
+    "\\bombro",
+    "\\bmusculo",
+    "\\bmaromba",
+    "\\bshape\\b"
+   ],
+   "janela": [
+    0.0,
+    6.0
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=9CvqwjZwgNo",
+   "views": 3436513,
+   "descricao": "Frame Mogging Angry LooksMaxxers: marombas gigantes numa feira fitness, reação da multidão"
+  },
+  {
+   "arquivo": "looksmax-influencer/clavicular-close_-_6mni6k0Zw.mp4",
+   "tags": [
+    "looksmax",
+    "influencer",
+    "clavicular",
+    "rosto"
+   ],
+   "gatilhos": [
+    "\\bclavicular",
+    "\\bmaxilar",
+    "\\bmandibula",
+    "\\bcara de modelo"
+   ],
+   "janela": [
+    0.0,
+    7.0
+   ],
+   "nota": 3,
+   "fonte": "https://www.youtube.com/watch?v=-_6mni6k0Zw",
+   "views": 3560368,
+   "descricao": "Clavicular em close (entrevista). ATENÇÃO: influenciador processado por estupro em 2026, risco de marca"
+  },
+  {
+   "arquivo": "looksmax-influencer/clavicular-mogado-frat_Dw8e5Z9BjfU.mp4",
+   "tags": [
+    "looksmax",
+    "influencer",
+    "clavicular",
+    "mog"
+   ],
+   "gatilhos": [
+    "\\bclavicular",
+    "\\bmog",
+    "\\bperdeu",
+    "\\bhumilh"
+   ],
+   "janela": [
+    1.5,
+    9.5
+   ],
+   "nota": 3,
+   "fonte": "https://www.youtube.com/watch?v=Dw8e5Z9BjfU",
+   "views": 477598,
+   "descricao": "Clavicular sendo 'mogado' por líder de fraternidade (live do Kick). ATENÇÃO: risco de marca (processo)"
+  },
+  {
+   "arquivo": "looksmax-feminino/rostos-mais-atraente-estudo_wOU8GeSxygM.mp4",
+   "tags": [
+    "looksmax",
+    "feminino",
+    "analise-facial",
+    "ciencia"
+   ],
+   "gatilhos": [
+    "\\bmais atraente",
+    "\\batra(i|ir|ente|cao|tivo)",
+    "\\bestudos?\\b",
+    "\\bciencia",
+    "\\bharmonia",
+    "\\bsimetri",
+    "\\banalise"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=wOU8GeSxygM",
+   "views": 3399837,
+   "descricao": "comparação lado a lado de rostos: 'qual é mais atraente?', estudos científicos de beleza facial"
+  },
+  {
+   "arquivo": "looksmax-feminino/face-card-letal_5IhEWkIIUGU.mp4",
+   "tags": [
+    "looksmax",
+    "feminino",
+    "rotina",
+    "pele"
+   ],
+   "gatilhos": [
+    "\\bface ?card",
+    "\\bespelho",
+    "\\bmewing",
+    "\\bgua ?sha",
+    "\\besculp",
+    "\\bconstruir o rosto"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=5IhEWkIIUGU",
+   "views": 1353339,
+   "descricao": "criadora de looksmaxxing: 'evitando o espelho?', selfies, rotina, esculpindo o rosto, mewing"
+  },
+  {
+   "arquivo": "looksmax-feminino/habitos-que-te-deixam-feio_J6KFlRJkXzM.mp4",
+   "tags": [
+    "looksmax",
+    "feminino",
+    "habitos",
+    "pele"
+   ],
+   "gatilhos": [
+    "\\bfei(o|a)\\b",
+    "\\bhabitos?",
+    "\\bdeixando feio",
+    "\\bskincare",
+    "\\bcreme"
+   ],
+   "janela": [
+    0.0,
+    30.0
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=J6KFlRJkXzM",
+   "views": 2777415,
+   "descricao": "'12 hábitos que estão te deixando feio': montagem de criadoras, skincare"
+  },
+  {
+   "arquivo": "looksmax-feminino/li-472-estudos_Q1snJtFdDTY.mp4",
+   "tags": [
+    "looksmax",
+    "feminino",
+    "ciencia"
+   ],
+   "gatilhos": [
+    "\\bestudos?\\b",
+    "\\bpesquisa",
+    "\\bciencia",
+    "\\bcientific",
+    "\\bbeleza"
+   ],
+   "janela": [
+    0.0,
+    12.0
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=Q1snJtFdDTY",
+   "views": 2596912,
+   "descricao": "criadora: 'li 472 estudos sobre aumentar a beleza física'"
+  },
+  {
+   "arquivo": "looksmax-feminino/glowup-that-girl_GmgKVp3DYMw.mp4",
+   "tags": [
+    "looksmax",
+    "feminino",
+    "glowup"
+   ],
+   "gatilhos": [
+    "\\bglow ?up",
+    "\\bmenina",
+    "\\bnamorad"
+   ],
+   "janela": [
+    0.0,
+    13.0
+   ],
+   "nota": 3,
+   "fonte": "https://www.youtube.com/watch?v=GmgKVp3DYMw",
+   "views": 5541699,
+   "descricao": "criadora (Alessya Farrugia) falando de glow up, close"
+  },
+  {
+   "arquivo": "looksmax-feminino/mulher-avalia-looksmaxxers_0YhbQvsTDi0.mp4",
+   "tags": [
+    "looksmax",
+    "feminino",
+    "encontro",
+    "avaliacao"
+   ],
+   "gatilhos": [
+    "\\bmulheres\\b",
+    "\\bmulher\\b",
+    "\\bencontro",
+    "\\bdate\\b",
+    "\\bescolh",
+    "\\bnamorad",
+    "\\bmulher(es)? (acha|olha|repara)"
+   ],
+   "janela": [
+    0.0,
+    27.0
+   ],
+   "nota": 3,
+   "fonte": "https://www.youtube.com/watch?v=0YhbQvsTDi0",
+   "views": 3060345,
+   "descricao": "'Blind Dating Guys After Looksmaxxing': mulher escolhendo entre homens que fizeram looksmaxxing"
+  },
+  {
+   "arquivo": "looksmax-antes-depois/glowup-so-depois_W5qpT6YJJo8.mp4",
+   "tags": [
+    "looksmax",
+    "depois",
+    "masculino"
+   ],
+   "gatilhos": [
+    "glow ?up",
+    "irreconhec",
+    "bonit"
+   ],
+   "janela": [
+    2.6,
+    6.6
+   ],
+   "nota": 5,
+   "fonte": "https://www.youtube.com/watch?v=W5qpT6YJJo8",
+   "views": 11135285,
+   "descricao": "SÓ o DEPOIS de um glow up (janela 2,6-6,6 s): rapaz bonito, cabelo cacheado, sem camisa ao ar livre falando pra câmera. 0-2,5 s = o antes; 6,7 s+ = tela do TikTok"
+  },
+  {
+   "arquivo": "looksmax-influencer/clavicular-antes-depois_lQVy3ZkBHCM.mp4",
+   "tags": [
+    "looksmax",
+    "antes-depois",
+    "clavicular",
+    "influencer"
+   ],
+   "gatilhos": [
+    "irreconhec",
+    "antes e depois",
+    "clavicular",
+    "transforma"
+   ],
+   "janela": [
+    0.0,
+    6.0
+   ],
+   "nota": 4,
+   "fonte": "https://www.youtube.com/watch?v=lQVy3ZkBHCM (52-58 s)",
+   "descricao": "Clavicular BEFORE -> AFTER lado a lado (montagem de nariz), câmera desliza do antes pro depois em ~1,5 s; painel recortado do react e posto sobre fundo desfocado. Risco de marca (processo)."
+  }
+ ]
+}

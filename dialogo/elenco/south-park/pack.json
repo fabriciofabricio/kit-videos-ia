@@ -1,0 +1,16 @@
+{
+  "nome": "south-park",
+  "estilo": "South Park (uso pessoal). Imagens de origem: dialogo/elenco/series/south-park/<personagem>/<emocao>-<fechada|aberta>.jpg; recortes sem fundo em <papel>/<emocao>-<boca>.png (dialogo/ferramentas/recortar_pack.py)",
+  "emocoes": ["neutro", "feliz", "bravo", "triste", "surpreso", "desconfiado"],
+  "papeis": {
+    "conspiracionista": {"nome": "Cartman", "origem": "series/south-park/eric-cartman", "cor": "#2F7BFF",
+                         "voz": "Cartman - South Park (clone de voz: crie na SUA conta do ElevenLabs e cole o voice_id)", "voice_id": "COLE_O_SEU_CLONE",
+                         "ajustes": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": true, "speed": 1.08}},
+    "cetico":           {"nome": "Kyle", "origem": "series/south-park/kyle-broflovski", "cor": "#FFB020",
+                         "voz": "Stan - South Park (clone de voz: crie na SUA conta do ElevenLabs e cole o voice_id)", "voice_id": "COLE_O_SEU_CLONE",
+                         "ajustes": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": true, "speed": 1.08}},
+    "cientista":        {"nome": "Randy", "origem": "series/south-park/randy-marsh", "cor": "#2FE6E0", "escala": 1.15,
+                         "voz": "Lendário (ElevenLabs)", "voice_id": "4za2kOXGgUd57HRSQ1fn",
+                         "ajustes": {"stability": 0.4, "similarity_boost": 0.75, "style": 0.3, "use_speaker_boost": true, "speed": 1.08}}
+  }
+}
