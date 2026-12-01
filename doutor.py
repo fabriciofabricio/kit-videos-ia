@@ -124,7 +124,8 @@ def conferir_env():
     for k, obrig, dica in [("ELEVENLABS_API_KEY", True, "elevenlabs.io > Developers > API Keys"),
                            ("MARCA", True, "rode a skill /nova-marca"),
                            ("CONTA_GOOGLE", False, "nome da conta Google com Colab Pro (gemini.py conta login NOME)"),
-                           ("HF_TOKEN", False, "só para o LTX-2.5 (formato realista): huggingface.co/settings/tokens")]:
+                           ("HF_TOKEN", False, "só para o LTX-2.5 (formato realista): huggingface.co/settings/tokens"),
+                           ("RUNPOD_API_KEY", False, "reserva do Colab sem GPU (GPU alugada por hora): ver gpu/LEIA-ME.md")]:
         tem = bool(env(k))
         linha(OK if tem else (ERRO if obrig else AVISO), k + (" preenchido" if tem else " vazio"), dica)
 

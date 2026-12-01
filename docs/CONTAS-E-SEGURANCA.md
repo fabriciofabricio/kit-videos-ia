@@ -4,7 +4,8 @@
 
 | Segredo | Onde fica | Quem cria |
 |---|---|---|
-| Chave do ElevenLabs, token do Hugging Face, nome da conta Google | `.env` na raiz do kit | você, com a skill `/configurar` |
+| Chave do ElevenLabs, token do Hugging Face, nome da conta Google, chave do RunPod (opcional) | `.env` na raiz do kit | você, com a skill `/configurar` |
+| Chave SSH do RunPod | `%USERPROFILE%\.ssh\runpod_ed25519` | o `gpu/runpod_gpu.py`, sozinho no 1º uso |
 | Sessões do Gemini e do Flow (cookies + perfil do Chrome por conta) | `%USERPROFILE%\.gemini-lote\` (`contas.json`, `perfis/NOME/`) | `python gemini/gemini.py conta login NOME` |
 | Sessões do ChatGPT | `%USERPROFILE%\.chatgpt-lote\` | `python chatgpt/chatgpt.py conta login NOME` (ou `conta importar`) |
 | Login do Colab CLI | cofre de senhas do Windows (serviço `google-colab-cli`) | `python <projeto>/ferramentas/colab_auth.py` |

@@ -1,6 +1,6 @@
 ---
 name: configurar
-description: Configura o kit do zero numa máquina nova, guiando a pessoa passo a passo (pacotes, .env, ElevenLabs, Hugging Face, login das contas Gemini/ChatGPT/Google, Colab, modo de trabalho) até o doutor ficar verde. Use em "configurar", "instalar", "primeira vez", "conectar minha conta", "o doutor deu erro" ou "/configurar".
+description: Configura o kit do zero numa máquina nova, guiando a pessoa passo a passo (pacotes, .env, ElevenLabs, Hugging Face, login das contas Gemini/ChatGPT/Google, Colab, RunPod opcional, modo de trabalho) até o doutor ficar verde. Use em "configurar", "instalar", "primeira vez", "conectar minha conta", "o doutor deu erro" ou "/configurar".
 ---
 
 # Configurar o kit (do zero)
@@ -74,6 +74,12 @@ Confira com `python chatgpt/chatgpt.py contas` (mostra imagens restantes na jane
 1. huggingface.co → criar conta → abrir huggingface.co/Lightricks/LTX-2.5 → **aceitar a licença**.
 2. huggingface.co/settings/tokens → token de **leitura** → colar em `HF_TOKEN=` no `.env`.
 3. `python doutor.py --rede`.
+
+## 6b. RunPod (opcional: reserva quando o Colab está sem GPU)
+Ofereça só se a pessoa já ficou sem GPU no Colab ou quer garantia. O Colab continua sendo sempre o primeiro.
+1. runpod.io → criar conta → **Billing** → crédito (US$ 10 dão ~8-11 vídeos). Não criar pods pelo site.
+2. **Settings > API Keys > Create API Key** (permissão **All**) → colar em `RUNPOD_API_KEY=` no `.env`.
+3. `python gpu/runpod_gpu.py checar` (saldo e preços; não gasta). Teto de preço e outras opções: `gpu/LEIA-ME.md`.
 
 ## 7. Suno (só formato cantado)
 O formato cantado usa o conector do Suno no claude.ai (Configurações → Conectores), quando disponível na conta dela. Sem o

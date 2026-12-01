@@ -27,6 +27,8 @@ Projetos ficam **na raiz** (`ia1/`, `cr01/`...): os scripts de cada projeto acha
 ## Regras que não mudam (em qualquer modo)
 - **Segredos:** nunca leia, mostre ou peça no chat o `.env`, `contas.json`, cookies ou perfis do Chrome. Conta nova =
   `conta login NOME` (a pessoa entra sozinha na janela). Nunca feche à força um Chrome de perfil.
+- **GPU:** sempre o Colab primeiro. O RunPod (GPU por hora) só entra quando o Colab não tem GPU: `colab_rodar.sh` no modo `auto`
+  faz isso sozinho se houver `RUNPOD_API_KEY` no `.env`, e mostra o custo no fim (`gpu/LEIA-ME.md`).
 - **Gasto:** créditos pagos (Flow, Suno download, Colab além do combinado) só com ok (no automático: dentro do teto
   combinado). Relate o gasto real depois. Motor de cada rodada: `docs/ACERTAR-DE-PRIMEIRA.md` §0.
 - **Fichas antes das cenas** (no automático, o Claude aprova comparando com o pedido).

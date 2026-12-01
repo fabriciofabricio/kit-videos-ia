@@ -17,6 +17,7 @@ Tempo para deixar tudo pronto na primeira vez: **~1 hora** (a maior parte é esp
 | **ChatGPT** Plus ou Pro **e/ou** **Gemini** (Google AI Pro) | gerar as imagens (fichas dos personagens e cenas) | pelo menos um | Pro do ChatGPT: ~1.000 imagens/24 h; Gemini Pro: ~95 imagens/5 h; contas grátis fazem pouquíssimo |
 | **ElevenLabs** com acesso à API | vozes, trilha e efeitos sonoros | sim | plano Creator ou acima |
 | **Google Colab Pro** | animar as imagens (vídeo open source em GPU A100/L4) | recomendado | ~US$ 10/mês; um vídeo gasta ~5-15 unidades |
+| **RunPod** (opcional) | reserva quando o Colab está sem GPU: o mesmo lote numa GPU alugada ([gpu/LEIA-ME.md](gpu/LEIA-ME.md)) | opcional | por hora: L40S ~US$ 1/h; um vídeo ~US$ 0,50-2 |
 | **Hugging Face** (conta grátis) | liberar o modelo LTX-2.5 (lip-sync fotorrealista) | só no formato realista | grátis |
 | **Google Flow** (vem no Google AI Pro) | vídeo pelo Omni no navegador, alternativa ao Colab | opcional | créditos do plano (Pro: 1.050/mês) |
 | **Suno** (conector no claude.ai) | música cantada (formato "cantado") | só nesse formato | plano do Suno |
@@ -161,7 +162,7 @@ O que você faz em cada vídeo (no modo **pede**; no **guiado** você aprova cad
 | O limite do Claude acaba rápido | `/modo` → plano Pro (economia ligada); troque o modelo quando o Claude avisar; `/clear` + `/continuar` a cada etapa |
 | Conta do Gemini aparece `COOKIES_INVALIDOS` | `python gemini/gemini.py conta login NOME` (o perfil é reaproveitado) |
 | ChatGPT aparece `DESLOGADA` | `python chatgpt/chatgpt.py conta login NOME` |
-| Colab diz "Service Unavailable" na A100 | tente de novo ou use L4 (o script já tenta) |
+| Colab diz "Service Unavailable" na A100 | o script tenta A100 e L4; se nenhuma vier e houver `RUNPOD_API_KEY` no `.env`, roda o mesmo lote no RunPod (ver [gpu/LEIA-ME.md](gpu/LEIA-ME.md)) |
 | O Chrome de uma conta está aberto e o script reclama | feche a janela **daquele perfil**. Nunca feche à força um Chrome que pode ser de outra tarefa |
 | Limite de imagens acabou | o Claude troca de conta sozinho; com `--esperar` ele aguarda a conta voltar |
 

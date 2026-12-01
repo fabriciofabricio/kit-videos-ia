@@ -26,3 +26,9 @@ Substitui "subir no Drive + abrir o notebook + clicar nas células". O Claude fa
 
 O `ia1_pipeline.py` roda igual fora do Drive: `IA1_DRIVE=/content/ia5 python ia1_pipeline.py setup --grupo doutor` e depois `falas`.
 Medido no ia5: setup ~10 min (30 GB de modelos); InfiniteTalk ~80 s por bloco de 81 quadros (3,2 s de vídeo) na A100.
+
+## Sem GPU no Colab: RunPod (validado em 01/12/2026)
+Quando as 5 tentativas (A100 x3, L4 x2) falham, o `colab_rodar.sh` em modo `auto` aluga uma GPU no RunPod e roda o mesmo
+lote, com o mesmo zip e os mesmos comandos, por SSH em vez da Colab CLI. Exige `RUNPOD_API_KEY` no `.env`. Use `--motor colab`
+para nunca alugar. Teste medido: L40S a US$ 1,09/h, setup 3,4 min, lote curto inteiro por US$ 0,23. Guia: `gpu/LEIA-ME.md`.
+
