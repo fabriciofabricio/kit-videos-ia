@@ -1,6 +1,6 @@
 ---
 name: novo-formato
-description: Cria um formato de vídeo NOVO do zero, quando nenhum formato pronto da galeria serve — a partir de um vídeo de referência ou de uma ideia. Estuda a referência com a pessoa, monta a receita reaproveitando as peças do kit (imagens, vozes, lip-sync, animação, montagem), estima o custo, faz um vídeo curto de teste, registra a receita em docs/ e coloca o formato na galeria com o vídeo de exemplo. Use quando a pessoa pedir "formato novo", "criar um formato do zero", "quero um estilo diferente", "nenhum desses serve", mandar uma referência que não se parece com nenhum formato, ou "/novo-formato".
+description: Cria um formato de vídeo NOVO quando nenhum da galeria serve: estuda a referência, monta a receita com as peças do kit, faz um teste e põe o formato na galeria. Use em "formato novo", "nenhum desses serve", "quero um estilo diferente" ou "/novo-formato".
 ---
 
 # Formato novo, do zero

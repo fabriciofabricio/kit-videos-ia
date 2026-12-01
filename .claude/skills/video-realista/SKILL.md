@@ -1,11 +1,16 @@
 ---
 name: video-realista
-description: Anúncio-diálogo FOTORREALISTA (pessoas que parecem reais conversando) com imagens no ChatGPT, vozes no ElevenLabs e lip-sync 100% open source no Colab (LTX-2.5 A2V), diálogo em movimento com coberturas, app na tela verde e cartela da marca — ou, como alternativa, clipes do Omni 1.2 Flash pelo Flow com troca de voz. Use quando a pessoa escolher o formato realista, pedir "novela", "esquete com gente real", "corte de podcast", "entrevista de rua", "UGC", "parece vídeo real" ou recriar um anúncio de pessoas reais.
+description: Anúncio-diálogo FOTORREALISTA (pessoas que parecem reais) com lip-sync open source no Colab (LTX-2.5) e coberturas em movimento. Use no formato realista, "novela", "esquete com gente real", "podcast", "entrevista de rua", "UGC".
 ---
 
 # Diálogo fotorrealista (LTX-2.5)
 
-**Receita completa:** `docs/PROCESSO-VIDEO-REALISTA-DIALOGO.md` (com checklist §8 e armadilhas §9). Leia antes.
+> **Modo e estado:** `python kit/estado.py ver <pasta>` mostra o modo do vídeo, a etapa e as linhas da receita dela.
+> Economia ligada: leia só esse trecho (a lista abaixo já é o resumo da receita); desligada: a receita inteira antes.
+> Fim de etapa: `python kit/estado.py feita <pasta> <N> "<resumo>"`. Guiado: explique cada etapa e espere o ok;
+> pede: pare só nas decisões; automático: siga até o fim dentro do teto de gasto.
+
+**Receita completa:** `docs/PROCESSO-VIDEO-REALISTA-DIALOGO.md` (com checklist §8 e armadilhas §9).
 Exemplo que validou: esquete com diálogo em movimento + coberturas, aprovado (projeto `ia6e3` de origem). Meta da receita:
 1ª versão em ~2 h e ~7-9 unidades do Colab.
 

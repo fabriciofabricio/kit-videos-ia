@@ -1,14 +1,22 @@
 ---
 name: video-automatico
-description: Faz um short do começo ao fim SEM paradas a partir de um personagem (ex. "Jason do GTA 6") ou de uma ideia própria para o Brasil — coleta métricas e roteiros de um canal de referência do nicho, escolhe pelos dados o short que mais performou e se encaixa, estuda o original quadro a quadro, escreve o roteiro pt-BR adaptado, gera a narração no ElevenLabs, acha a foto do personagem na web, gera a imagem no ChatGPT com a foto anexada e monta no pipeline HTML + GSAP + HyperFrames. Use quando a pessoa pedir "vídeo automático com <personagem>", "faz sozinho", "ideias de vídeo que performariam no Brasil" ou "/video-automatico".
+description: Short pronto a partir de um personagem (ex. "Jason do GTA 6") ou de uma ideia para o Brasil, copiando a estrutura do short que mais performou num canal de referência; narração ElevenLabs, foto web + ChatGPT, montagem HTML/GSAP. Use em "vídeo automático com <personagem>", "faz sozinho", "ideias que performariam no Brasil" ou "/video-automatico".
 ---
 
 # Vídeo automático (molde de um canal que já performa)
 
+> **Modo e estado:** `python kit/estado.py ver <pasta>` mostra o modo do vídeo, a etapa e as linhas da receita dela.
+> Economia ligada: leia só esse trecho (a lista abaixo já é o resumo da receita); desligada: a receita inteira antes.
+> Fim de etapa: `python kit/estado.py feita <pasta> <N> "<resumo>"`. Guiado: explique cada etapa e espere o ok;
+> pede: pare só nas decisões; automático: siga até o fim dentro do teto de gasto.
+
 A pessoa dá **um personagem** (Modo A) ou pede **uma ideia** (Modo B) e eu entrego o mp4 pronto, sem perguntas no meio.
 
 ## 0. Regras do modo automático
-- **Sem paradas.** O pedido dispensa a pergunta do motor (imagens = **ChatGPT**; Gemini se o ChatGPT falhar 2 vezes), a
+- **Modo do kit:** em `automatico` (o normal deste formato) vale tudo abaixo. Em `pede`, pare só 2 vezes: na
+  escolha do molde (tabela de notas + plano B) e no roteiro antes da narração. Em `guiado`, explique cada etapa em 2 linhas antes.
+  Economia ligada: olhe só folhas reduzidas (quadros a cada 1 s, não 0,5 s) e no máximo 1 folha por conferência.
+- **Sem paradas** (no modo automático). O pedido dispensa a pergunta do motor (imagens = **ChatGPT**; Gemini se o ChatGPT falhar 2 vezes), a
   validação da imagem-base e a aprovação do roteiro. Registre cada decisão no `ROTEIRO.md` do projeto ("Decisões"). Só pare
   se algo **bloquear** (sessão caída, ElevenLabs sem crédito): diga o que falta e o comando para resolver.
 - Padrões: marca ativa (`marca.json`); voz `media` do `elevenlabs/config.json`; efeitos poucos e pontuais (§6); duração

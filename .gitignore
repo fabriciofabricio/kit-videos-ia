@@ -67,3 +67,6 @@ __pycache__/
 # ---------- fontes da Microsoft (copiadas do Windows pelo doutor.py; não redistribuir) ----------
 segoeui.ttf
 arialbd.ttf
+
+# ---------- modo de trabalho do Claude (cada pessoa escolhe o seu; /modo) ----------
+preferencias.json

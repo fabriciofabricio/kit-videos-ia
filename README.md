@@ -5,10 +5,17 @@ aprovados em vídeos reais. Quem conduz é o **Claude Code**: ele escreve o rote
 ChatGPT/Gemini, as vozes no ElevenLabs, prepara e roda a animação no Google Colab (ou no Google Flow) e monta o vídeo.
 
 **Primeira vez? Leia [COMECE-AQUI.md](COMECE-AQUI.md)** e, no Claude Code, digite `/configurar`.
+Perdido? Digite `/continuar` (ou rode `python proximo.py`): ele diz o próximo passo.
+
+**Três modos de trabalho** (`/modo`): **guiado** (explica cada etapa e espera o seu ok), **pede** (trabalha sozinho e para
+só nas decisões) e **automático** (vai até o vídeo pronto). E a **economia de limite** para quem usa o plano **Pro** do
+Claude: menos leitura, nada de o Claude abrir imagens, uma etapa por conversa. Veja [docs/MODOS.md](docs/MODOS.md).
 
 ## Skills (digite no Claude Code)
 | Comando | O que faz |
 |---|---|
+| `/modo` | escolhe como o Claude trabalha (guiado, pede, automático) e liga a economia de limite (plano Pro) |
+| `/continuar` | retoma um vídeo de onde parou (depois de `/clear` ou de o limite acabar) ou diz o que fazer agora |
 | `/configurar` | instala tudo e conecta as contas (ElevenLabs, Gemini, ChatGPT, Colab, Flow, Hugging Face) |
 | `/nova-marca` | lê a landing page de cada produto e salva o briefing (promessa, provas, oferta, o que pode ser dito), logo, cores, pronúncia e cartela |
 | `/novo-video` | começa um vídeo: abre a galeria com os exemplos, escolhe o formato e chama a skill dele |
@@ -46,6 +53,7 @@ kit-videos-ia/
 ## Documentos
 | Documento | Para quê |
 |---|---|
+| [docs/MODOS.md](docs/MODOS.md) | os modos guiado, pede e automático, a economia de limite e dicas para o plano Pro |
 | [docs/ACERTAR-DE-PRIMEIRA.md](docs/ACERTAR-DE-PRIMEIRA.md) | todo defeito que já deu retrabalho e a regra de prompt que o evita (leia antes de qualquer vídeo) |
 | [docs/REGRAS-DE-TRABALHO.md](docs/REGRAS-DE-TRABALHO.md) | como trabalhar com quem pede o vídeo: motor, fichas, triagem, gasto, o que já foi reprovado |
 | [docs/CONTAS-E-SEGURANCA.md](docs/CONTAS-E-SEGURANCA.md) | onde mora cada segredo, cookies, riscos e licenças |

@@ -1,9 +1,14 @@
 ---
 name: lote-criativos
-description: Produz vários criativos de estilos diferentes de uma vez (novela realista com CTA só no fim, cutscene PS2, cantado realista, UGC selfie, corte de podcast, entrevista de rua, história 3D narrada, lista educativa, especialista falando para a câmera) — um definir.py por projeto sobre a lib comum, imagens em paralelo no ChatGPT, vários projetos numa sessão só do Colab, supervisor que insiste quando falta GPU, conferência do fim de cada plano e entrega com legenda de post. Use quando a pessoa pedir "vários criativos", "lote de anúncios", "10 vídeos diferentes para testar", "criativos para tráfego pago" ou "/lote-criativos".
+description: Vários criativos de estilos diferentes de uma vez (novela, PS2, UGC, podcast, entrevista de rua, 3D narrado...), com imagens em paralelo e vários projetos numa sessão do Colab. Use em "vários criativos", "lote de anúncios", "10 vídeos para testar" ou "/lote-criativos".
 ---
 
 # Lote de criativos
+
+> **Modo e estado:** `python kit/estado.py ver <pasta>` mostra o modo do vídeo, a etapa e as linhas da receita dela.
+> Economia ligada: leia só esse trecho (a lista abaixo já é o resumo da receita); desligada: a receita inteira antes.
+> Fim de etapa: `python kit/estado.py feita <pasta> <N> "<resumo>"`. Guiado: explique cada etapa e espere o ok;
+> pede: pare só nas decisões; automático: siga até o fim dentro do teto de gasto.
 
 Base: o kit **realista** (`modelos/video-ia/realista-dialogo`, receita `docs/PROCESSO-VIDEO-REALISTA-DIALOGO.md`) para
 quase todos os estilos, e o **ps2** para cutscene de jogo. Exemplo real do lote que validou o método (10 criativos num dia,

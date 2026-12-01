@@ -1,9 +1,14 @@
 ---
 name: video-ps2
-description: Vídeo-diálogo de personagens em estilo cutscene de PlayStation 2 (low-poly), com lip-sync no Colab (InfiniteTalk), ações no Wan 2.2 (Colab), vozes por papel no ElevenLabs, celular com o app por código e cartela da marca. Use quando a pessoa escolher o formato PS2, pedir "cutscene de jogo", "estilo GTA San Andreas/PS2", "esquete de comédia com personagens 3D antigos" ou diálogo cômico entre personagens.
+description: Diálogo em cutscene de PlayStation 2 (low-poly) com lip-sync no Colab, vozes por papel e cartela da marca. Use no formato PS2, "cutscene de jogo", "estilo GTA San Andreas", "esquete com personagens 3D antigos".
 ---
 
 # Diálogo PS2 com lip-sync
+
+> **Modo e estado:** `python kit/estado.py ver <pasta>` mostra o modo do vídeo, a etapa e as linhas da receita dela.
+> Economia ligada: leia só esse trecho (a lista abaixo já é o resumo da receita); desligada: a receita inteira antes.
+> Fim de etapa: `python kit/estado.py feita <pasta> <N> "<resumo>"`. Guiado: explique cada etapa e espere o ok;
+> pede: pare só nas decisões; automático: siga até o fim dentro do teto de gasto.
 
 **Receita completa:** `docs/PROCESSO-VIDEO-PS2-DIALOGO.md` (cada decisão e o porquê, prompts que funcionaram, armadilhas).
 Exemplo que validou: esquete de ~80 s aprovado como "perfeito" na v3 (projeto `ia5` de origem).

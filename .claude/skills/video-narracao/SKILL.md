@@ -1,11 +1,16 @@
 ---
 name: video-narracao
-description: Anúncio vertical narrado com IA — roteiro com tags do Eleven v3, narração, alinhamento Whisper, cenas 3D animadas no Colab (Wan 2.2/LTX-2.5), apresentador com lip-sync (InfiniteTalk) em tela verde no rodapé, legenda TikTok palavra por palavra e cartelas de oferta. Use quando a pessoa escolher o formato narração, pedir "anúncio com narrador", "apresentador falando", "mascote contando a história", ou recriar um anúncio narrado.
+description: Anúncio narrado: narração Eleven v3, cenas 3D animadas no Colab, apresentador com lip-sync no rodapé, legenda TikTok e cartelas de oferta. Use no formato narração, "anúncio com narrador", "apresentador falando", "mascote contando a história".
 ---
 
 # Vídeo narrado + apresentador
 
-**Receita completa:** `docs/PROCESSO-VIDEO-IA.md` (12 etapas, custos medidos, estilo de legenda aprovado). Leia antes.
+> **Modo e estado:** `python kit/estado.py ver <pasta>` mostra o modo do vídeo, a etapa e as linhas da receita dela.
+> Economia ligada: leia só esse trecho (a lista abaixo já é o resumo da receita); desligada: a receita inteira antes.
+> Fim de etapa: `python kit/estado.py feita <pasta> <N> "<resumo>"`. Guiado: explique cada etapa e espere o ok;
+> pede: pare só nas decisões; automático: siga até o fim dentro do teto de gasto.
+
+**Receita completa:** `docs/PROCESSO-VIDEO-IA.md` (12 etapas, custos medidos, estilo de legenda aprovado).
 Exemplo que validou: anúncio de sabonete de 2min06s. Os JSONs de modelo vêm do projeto `ia1` de origem.
 
 ## Fluxo resumido (quem faz)

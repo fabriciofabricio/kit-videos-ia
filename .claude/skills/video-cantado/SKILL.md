@@ -1,11 +1,16 @@
 ---
 name: video-cantado
-description: Vídeo de história CANTADA — o personagem canta a própria história numa música gerada no Suno (ex. sofrência que vira piseiro no glow-up), uma cena 3D por linha da letra, telas do app por código, legenda TikTok palavra por palavra com os tempos do alinhamento do Suno. Use quando a pessoa escolher o formato cantado, pedir "clipe", "música contando a história", "jingle com história" ou adaptar um vídeo narrado para cantado.
+description: História CANTADA: o personagem canta a própria história (Suno), uma cena 3D por linha da letra, legenda TikTok. Use no formato cantado, "clipe", "música contando a história", "jingle com história".
 ---
 
 # História cantada (Suno)
 
-**Receita completa:** `docs/PROCESSO-VIDEO-CANTADO.md`. Leia antes. Exemplo que validou: história de 3min29s aprovada
+> **Modo e estado:** `python kit/estado.py ver <pasta>` mostra o modo do vídeo, a etapa e as linhas da receita dela.
+> Economia ligada: leia só esse trecho (a lista abaixo já é o resumo da receita); desligada: a receita inteira antes.
+> Fim de etapa: `python kit/estado.py feita <pasta> <N> "<resumo>"`. Guiado: explique cada etapa e espere o ok;
+> pede: pare só nas decisões; automático: siga até o fim dentro do teto de gasto.
+
+**Receita completa:** `docs/PROCESSO-VIDEO-CANTADO.md`. Exemplo que validou: história de 3min29s aprovada
 "perfeita" depois de 4 rodadas, e todas as notas viraram regra em `docs/ACERTAR-DE-PRIMEIRA.md`.
 
 ## Antes de começar

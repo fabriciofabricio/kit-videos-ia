@@ -1,9 +1,14 @@
 ---
 name: video-conspira
-description: Vídeo-diálogo no formato "Conspira" — anúncio disfarçado de conversa entre 3 personagens de desenho recortados com contorno brilhante (o conspiracionista, o cético e o cientista; packs trocáveis, inclusive South Park), por cima de 3 ganchos virais disparados pelas palavras faladas e depois de gameplay de parkour, legenda de 1-3 palavras acima da cabeça, cartelas que provam a fala e a marca só no fim; vozes por fala no ElevenLabs e render no Remotion. Use quando a pessoa pedir "formato Conspira", "South Park falando do produto", "personagens de desenho conversando", "diálogo com parkour de fundo", "Cartman/Kyle/Randy" ou "/video-conspira".
+description: Formato Conspira: 3 personagens de desenho conversando sobre o produto (pack próprio ou South Park), ganchos virais e parkour de fundo, render no Remotion. Use em "formato Conspira", "South Park falando do produto", "personagens de desenho conversando" ou "/video-conspira".
 ---
 
 # Formato Conspira (personagens de desenho + ganchos + parkour)
+
+> **Modo e estado:** `python kit/estado.py ver <pasta>` mostra o modo do vídeo, a etapa e as linhas da receita dela.
+> Economia ligada: leia só esse trecho (a lista abaixo já é o resumo da receita); desligada: a receita inteira antes.
+> Fim de etapa: `python kit/estado.py feita <pasta> <N> "<resumo>"`. Guiado: explique cada etapa e espere o ok;
+> pede: pare só nas decisões; automático: siga até o fim dentro do teto de gasto.
 
 **Receita completa:** `docs/PROCESSO-VIDEO-DIALOGO.md` (por que funciona, arco da copy em 8 passos, pipeline, riscos).
 Exemplo que validou, com todos os arquivos: `dialogo/exemplo-v1/` (94 s, pack South Park).

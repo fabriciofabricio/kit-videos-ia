@@ -1,11 +1,15 @@
 ---
 name: configurar
-description: Configura o kit do zero numa máquina nova, conversando com a pessoa passo a passo — instala pacotes, cria o .env, testa a chave do ElevenLabs e o token do Hugging Face, faz o login das contas do Gemini, ChatGPT e Google (Colab/Flow) por perfis próprios do Chrome, conecta a Colab CLI e termina com o doutor todo verde. Use quando a pessoa disser "configurar", "instalar", "primeira vez", "conectar minha conta", "colocar meus cookies", "trocar de conta", "o doutor deu erro" ou "/configurar".
+description: Configura o kit do zero numa máquina nova, guiando a pessoa passo a passo (pacotes, .env, ElevenLabs, Hugging Face, login das contas Gemini/ChatGPT/Google, Colab, modo de trabalho) até o doutor ficar verde. Use em "configurar", "instalar", "primeira vez", "conectar minha conta", "o doutor deu erro" ou "/configurar".
 ---
 
 # Configurar o kit (do zero)
 
 Guia para mim. A pessoa pode não ser técnica: um passo por vez, linguagem simples, e confirme que deu certo antes do próximo.
+A configuração é **sempre guiada**, seja qual for o modo: comece cada passo com **"Passo N de 8: <nome>"**, diga em 1-2
+linhas o que vai acontecer e **o que ela vai ver na tela**, e termine com "✅ pronto" ou com o que deu errado e o conserto.
+Quando ela precisar fazer algo fora do terminal (site, janela do Chrome), dê o caminho clicável exato
+(ex.: elevenlabs.io → Developers → API Keys) e espere ela dizer "feito".
 **Nunca peça nem aceite chaves, cookies ou senhas no chat.** Quando precisar de uma chave, peça que a pessoa cole no `.env`
 (abra o arquivo para ela) ou rode um comando que pede a chave no terminal dela.
 
@@ -19,11 +23,17 @@ feche e abra o terminal/Claude Code depois.
 Demora alguns minutos: rode em segundo plano e avise. Se o `mediapipe` ou o `rembg` falharem no pip, a causa costuma ser
 uma versão do Python nova demais: diga o erro e sugira o Python 3.12/3.13.
 
-## 2. Perguntas (uma chamada do AskUserQuestion)
+## 2. Perguntas (uma chamada do AskUserQuestion, até 4 perguntas)
+- **Plano do Claude** (Pro · Max 5x · Max 20x) e **como prefere que eu trabalhe** (guiado · pede · automático; explique
+  cada um em 1 linha, como em `docs/MODOS.md`). Grave já: `python kit/modo.py <modo> --plano <plano>`. Plano Pro liga a
+  economia: conte as 3 ajudas dela (trocar o modelo quando eu avisar: Sonnet na maioria, Opus no roteiro; `/clear`
+  quando eu sugerir; `/continuar`).
 - Quais contas de imagem ela tem: ChatGPT (Plus/Pro), Gemini (Google AI Pro), as duas, ou só grátis?
 - Tem Colab Pro? Tem Google Flow (AI Pro)? Vai usar o formato realista (precisa de Hugging Face)?
 - Vai usar música cantada (Suno)?
-Com as respostas, monte a lista do que configurar e mostre-a antes de começar.
+Com as respostas, monte a lista do que configurar e mostre-a antes de começar, como checklist numerado (só os passos que
+se aplicam a ela, com o tempo de cada um). Marque cada item com ✅ ao terminar e mostre a lista de novo a cada 2-3 passos,
+para ela ver quanto falta.
 
 ## 3. ElevenLabs
 1. Explique: elevenlabs.io → Developers → API Keys → criar chave com as permissões listadas no `.env.example`.
@@ -80,3 +90,4 @@ Depois: `cd dialogo/app && npm install`.
 2. Se não há marca: ofereça `/nova-marca`.
 3. Resuma em 4-6 linhas o que ficou configurado e o limite de cada conta.
 4. Abra a galeria de formatos (`python galeria/gerar_galeria.py --abrir`) e diga que, para começar, é só `/novo-video`.
+5. `python proximo.py` e mostre a linha do modo: lembre que `/modo` troca e `/continuar` retoma qualquer coisa.

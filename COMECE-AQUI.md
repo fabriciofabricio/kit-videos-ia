@@ -13,7 +13,7 @@ Tempo para deixar tudo pronto na primeira vez: **~1 hora** (a maior parte é esp
 | Item | Para quê | Obrigatório? | Custo aproximado (nov/2026) |
 |---|---|---|---|
 | PC com **Windows 10/11** | o kit foi feito e testado no Windows | sim | — |
-| **Claude Code** (app desktop, extensão do VS Code ou terminal) | o "diretor" que roda tudo | sim | plano **Max** recomendado (os vídeos são longos); o Pro funciona, mas o limite acaba rápido |
+| **Claude Code** (app desktop, extensão do VS Code ou terminal) | o "diretor" que roda tudo | sim | **Pro** funciona com a **economia de limite** ligada (ver §4b); **Max** dá folga para o modo automático |
 | **ChatGPT** Plus ou Pro **e/ou** **Gemini** (Google AI Pro) | gerar as imagens (fichas dos personagens e cenas) | pelo menos um | Pro do ChatGPT: ~1.000 imagens/24 h; Gemini Pro: ~95 imagens/5 h; contas grátis fazem pouquíssimo |
 | **ElevenLabs** com acesso à API | vozes, trilha e efeitos sonoros | sim | plano Creator ou acima |
 | **Google Colab Pro** | animar as imagens (vídeo open source em GPU A100/L4) | recomendado | ~US$ 10/mês; um vídeo gasta ~5-15 unidades |
@@ -79,6 +79,26 @@ Se preferir usar os cookies do seu Chrome normal:
 
 **Nunca cole cookies, chaves ou senhas no chat do Claude.** Cookies dão acesso total à conta.
 
+## 4b. Escolher como o Claude trabalha
+
+No `/configurar` o Claude pergunta, e você troca quando quiser com **`/modo`**:
+
+| Modo | Como é | Bom para |
+|---|---|---|
+| **Guiado** | antes de cada etapa explica o que vai fazer, por quê, o que você faz, tempo e gasto, e espera o seu ok | a primeira vez |
+| **Pede** (padrão) | trabalha sozinho e para só nas decisões: motor, fichas dos personagens, folhas de imagens, gastos, entrega | o dia a dia |
+| **Automático** | uma rodada de perguntas (com o teto de gasto) e entrega o vídeo pronto, refazendo sozinho o que sair ruim | quando você confia no formato |
+
+**Plano Pro do Claude (limite menor)?** Ligue a **economia de limite** (o `/modo` liga sozinho se você disser que é Pro).
+O resultado é o mesmo; o Claude lê menos, não abre imagens (você olha a folha e diz o que mudar) e trabalha uma etapa por
+conversa. A sua parte:
+1. troque o modelo quando o Claude avisar: **Sonnet** na maioria das etapas (`/model sonnet`) e **Opus** só no roteiro e nas
+   etapas em que o próprio Claude julga as imagens (`/model opus`);
+2. quando o Claude disser "Etapa salva", digite `/clear` e depois **`/continuar`** (ele retoma do ponto exato);
+3. junte as correções numa mensagem só.
+
+Se o limite acabar no meio de um vídeo, nada se perde: quando ele voltar, `/continuar`. Mais dicas: [docs/MODOS.md](docs/MODOS.md).
+
 ## 5. Cadastrar a marca
 
 Digite **`/nova-marca`** e mande **o link da landing page** de cada produto. O Claude abre a página como um visitante,
@@ -116,7 +136,7 @@ Os formatos prontos:
 | **Lote de criativos** | vários vídeos de estilos diferentes de uma vez (novela, podcast, UGC, entrevista de rua...) | 10 criativos num dia |
 | **Automático** | a partir de um personagem ou ideia, copia a estrutura de um short que já performou | shorts de 20-60 s |
 
-O que você faz em cada vídeo:
+O que você faz em cada vídeo (no modo **pede**; no **guiado** você aprova cada etapa, no **automático** só o passo 1):
 1. responde às perguntas iniciais (uma rodada só);
 2. escolhe o motor de imagem/vídeo quando o Claude perguntar (ele mostra quanto limite sobra em cada conta);
 3. **aprova as fichas dos personagens** antes das cenas (é a regra que mais economiza retrabalho);
@@ -136,7 +156,9 @@ O que você faz em cada vídeo:
 
 | Sintoma | O que fazer |
 |---|---|
+| Não sabe o que fazer agora | `/continuar` (ou `python proximo.py`) |
 | Algo não funciona e você não sabe o quê | `python doutor.py` (ou peça "roda o doutor") |
+| O limite do Claude acaba rápido | `/modo` → plano Pro (economia ligada); troque o modelo quando o Claude avisar; `/clear` + `/continuar` a cada etapa |
 | Conta do Gemini aparece `COOKIES_INVALIDOS` | `python gemini/gemini.py conta login NOME` (o perfil é reaproveitado) |
 | ChatGPT aparece `DESLOGADA` | `python chatgpt/chatgpt.py conta login NOME` |
 | Colab diz "Service Unavailable" na A100 | tente de novo ou use L4 (o script já tenta) |

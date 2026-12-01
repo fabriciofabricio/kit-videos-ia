@@ -1,11 +1,16 @@
 ---
 name: video-recriacao
-description: Recria um vídeo de referência curto que só tem imagem + música, trocando personagem, cenário e marca — análise de cortes, fichas "antes/depois" validadas, cenas fotorrealistas, tela da marca montada por código em tela verde, trilha gerada no ElevenLabs Music com cortes sincronizados nas batidas. Use quando a pessoa mandar um vídeo de referência sem narração e pedir "recriar", "fazer igual com outro personagem/cenário", "trocar a marca deste vídeo" ou escolher o formato recriação.
+description: Recria um vídeo de referência curto só com imagem + música, trocando personagem, cenário e marca, com cortes nas batidas. Use quando mandarem uma referência sem narração e pedirem "recriar", "fazer igual com outro personagem" ou "trocar a marca deste vídeo".
 ---
 
 # Recriação (só imagem + música)
 
-**Receita completa:** `docs/PROCESSO-VIDEO-RECRIACAO.md`. Leia antes. Exemplo que validou: glow-up de 22 s aprovado
+> **Modo e estado:** `python kit/estado.py ver <pasta>` mostra o modo do vídeo, a etapa e as linhas da receita dela.
+> Economia ligada: leia só esse trecho (a lista abaixo já é o resumo da receita); desligada: a receita inteira antes.
+> Fim de etapa: `python kit/estado.py feita <pasta> <N> "<resumo>"`. Guiado: explique cada etapa e espere o ok;
+> pede: pare só nas decisões; automático: siga até o fim dentro do teto de gasto.
+
+**Receita completa:** `docs/PROCESSO-VIDEO-RECRIACAO.md`. Exemplo que validou: glow-up de 22 s aprovado
 "perfeito" (projeto `ia2` de origem).
 
 > **Direitos:** recrie a **estrutura** (ritmo, tipo de cena, viradas). Não reaproveite imagem, áudio ou texto do vídeo de

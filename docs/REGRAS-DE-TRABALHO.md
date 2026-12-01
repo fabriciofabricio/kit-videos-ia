@@ -1,7 +1,8 @@
 # Regras de trabalho (o que o dono dos vídeos pediu, e por quê)
 
 Estas regras vieram de correções reais feitas ao longo de ~20 vídeos. Cada uma evitou retrabalho depois. Valem para todo
-formato, a não ser que o pedido diga o contrário (ex.: "autonomia total", "vídeo automático").
+formato no modo **pede** (o padrão). No **guiado**, some a elas "explicar e esperar o ok em cada etapa"; no **automático**
+("autonomia total", "vídeo automático"), as paradas viram decisões registradas no `ESTADO.md`. Ver `docs/MODOS.md`.
 
 ## Antes de gerar qualquer coisa
 1. **Perguntar o motor antes de cada rodada** (imagens: ChatGPT ou Gemini; vídeo: Colab ou Flow), mostrando

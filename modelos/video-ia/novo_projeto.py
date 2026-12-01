@@ -8,7 +8,8 @@ Uso (na raiz do kit):
                                                                              kit modelos/video-ia/realista-dialogo/, docs/PROCESSO-VIDEO-REALISTA-DIALOGO.md)
 Copia: ferramentas/, colab/ia1_pipeline.py, fontes/, o cenas.json modelo do formato, o lote-gemini.json modelo e o escolhas.json.
 Não copia imagens, áudio, saídas nem renders. Receitas: docs/PROCESSO-VIDEO-RECRIACAO.md, docs/PROCESSO-VIDEO-IA.md e
-docs/PROCESSO-VIDEO-CANTADO.md e docs/PROCESSO-VIDEO-PS2-DIALOGO.md (formato ps2: kit em modelos/video-ia/ps2-dialogo/). Antes de tudo: docs/ACERTAR-DE-PRIMEIRA.md.
+docs/PROCESSO-VIDEO-CANTADO.md e docs/PROCESSO-VIDEO-PS2-DIALOGO.md (formato ps2: kit em modelos/video-ia/ps2-dialogo/).
+Cria também o ESTADO.md do vídeo (etapas + modo; kit/estado.py), que o /continuar usa para retomar.
 """
 import argparse, json, shutil, sys
 from pathlib import Path
@@ -17,6 +18,7 @@ KIT = Path(__file__).resolve().parent          # modelos/video-ia/
 RAIZ = KIT.parent.parent                        # raiz do kit
 sys.path.insert(0, str(RAIZ))
 from kit.config import env, pasta_marca  # noqa: E402
+from kit import estado  # noqa: E402
 FONTES_WINDOWS = {"segoeui.ttf": "fontes", "arialbd.ttf": "fontes"}   # fontes da Microsoft: copiadas do Windows, não vêm no kit
 
 
@@ -51,20 +53,34 @@ def fontes_windows(pasta_fontes):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("nome")
     ap.add_argument("titulo", nargs="?", default="")
     ap.add_argument("--formato", choices=["recriacao", "narracao", "cantado", "ps2", "realista"], required=True)
     ap.add_argument("--marca", default=None, help="pasta em marcas/ (padrão: MARCA do .env)")
     ap.add_argument("--produto", default=None, help="id do produto em marca.json > produtos (padrão: produto_principal)")
+    ap.add_argument("--modo", default=None, help="guiado | pede | automatico (padrão: preferencias.json, ver /modo)")
+    ap.add_argument("--economia", default=None, help="sim | nao (padrão: preferencias.json)")
     a = ap.parse_args()
     dest = RAIZ / a.nome
     if dest.exists():
         sys.exit(f"{dest} já existe")
     if a.formato == "ps2":
-        return novo_ps2(dest, a)
-    if a.formato == "realista":
-        return novo_ps2(dest, a, kit_nome="realista-dialogo", exemplo="ia6e3", doc="docs/PROCESSO-VIDEO-REALISTA-DIALOGO.md")
+        novo_ps2(dest, a)
+    elif a.formato == "realista":
+        novo_ps2(dest, a, kit_nome="realista-dialogo", exemplo="ia6e3", doc="docs/PROCESSO-VIDEO-REALISTA-DIALOGO.md")
+    else:
+        novo_padrao(dest, a)
+    estado.criar(dest, a.formato, a.titulo, a.modo, a.economia)
+    criar_etapa = {"narracao": 1, "recriacao": 3}.get(a.formato)
+    if criar_etapa:
+        estado.feita(dest, criar_etapa, "pasta criada")
+    print()
+    print(estado.ver(dest))
+
+
+def novo_padrao(dest, a):
     pastas = ["imagens", "audio", "referencia", "colab", "saida/cenas", "revisao/folhas", "render"]
     for d in pastas:
         (dest / d).mkdir(parents=True)
@@ -93,7 +109,7 @@ def main():
          "_cortes": {}, "_vel_max": {}, "_encaixar": [], "_motivos": {}}, ensure_ascii=False, indent=2), encoding="utf-8")
     receita, exemplo = {"recriacao": ("docs/PROCESSO-VIDEO-RECRIACAO.md", "ia2"), "narracao": ("docs/PROCESSO-VIDEO-IA.md", "ia1"),
                         "cantado": ("docs/PROCESSO-VIDEO-CANTADO.md", "ia3")}[a.formato]
-    print(f"criado {dest}\nAntes de tudo: docs/ACERTAR-DE-PRIMEIRA.md. Depois siga {receita} (os JSONs de modelo trazem o exemplo real do {exemplo}, do projeto de origem).")
+    print(f"criado {dest}\nReceita: {receita} (os JSONs de modelo trazem o exemplo real do {exemplo}, do projeto de origem).")
 
 
 def novo_ps2(dest, a, kit_nome="ps2-dialogo", exemplo="ia5", doc="docs/PROCESSO-VIDEO-PS2-DIALOGO.md"):
@@ -118,7 +134,7 @@ def novo_ps2(dest, a, kit_nome="ps2-dialogo", exemplo="ia5", doc="docs/PROCESSO-
         pk = json.loads((kit / "modelos" / "pack.json").read_text(encoding="utf-8")); pk["nome"] = a.nome
         (pack / "pack.json").write_text(json.dumps(pk, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"criado {dest} (+ dialogo/elenco/{a.nome}/pack.json)\nOs JSONs vêm com o EXEMPLO do {exemplo}: troque pelo roteiro novo.\n"
-          f"Antes de tudo: docs/ACERTAR-DE-PRIMEIRA.md. Depois siga {doc} (os JSONs de modelo trazem o exemplo real do {exemplo}, do projeto de origem).")
+          f"Receita: {doc} (os JSONs de modelo trazem o exemplo real do {exemplo}, do projeto de origem).")
 
 
 if __name__ == "__main__":

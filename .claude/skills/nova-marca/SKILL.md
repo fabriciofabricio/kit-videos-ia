@@ -1,6 +1,6 @@
 ---
 name: nova-marca
-description: Cadastra uma marca nova ou atualiza uma existente a partir do link da landing page — lê a página como um visitante (texto, preços, provas, FAQ, cores, fontes e prints), entende e escreve o briefing de cada produto (promessa, dor, como funciona, benefícios, provas, oferta, objeções, frases fortes, promessas permitidas e proibidas, ideias de vídeo) em marcas/<slug>/marca.json e PRODUTOS.md, e completa logos, cartela e pronúncia do nome. Use quando a pessoa disser "nova marca", "cadastrar minha empresa", "lê essa landing page", "adicionar um produto", "atualizar o produto/site", mandar um link de página de vendas, ou "/nova-marca".
+description: Cadastra ou atualiza uma marca a partir do link da landing page: lê a página e escreve o briefing de cada produto (promessa, provas, oferta, o que pode e não pode dizer), logos, cartela e pronúncia. Use em "nova marca", "cadastrar minha empresa", "lê essa landing page", "adicionar produto" ou "/nova-marca".
 ---
 
 # Nova marca (a partir da landing page)

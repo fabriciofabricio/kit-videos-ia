@@ -1,13 +1,15 @@
 ---
 name: novo-video
-description: Ponto de partida de qualquer vídeo novo — confere se o kit está configurado e a marca ativa, ajuda a escolher o formato (narração, recriação, cantado, PS2, realista, lote de criativos ou automático), faz as perguntas iniciais numa rodada só e passa para a skill do formato. Use quando a pessoa pedir "fazer um vídeo", "criar um anúncio", "um criativo para a marca", "recriar este vídeo", "/novo-video", ou mandar um vídeo de referência.
+description: Começa qualquer vídeo novo — confere o kit e a marca, abre a galeria de formatos, faz as perguntas iniciais numa rodada (incluindo o modo guiado/pede/automático) e passa para a skill do formato. Use em "fazer um vídeo", "criar um anúncio", "recriar este vídeo", "/novo-video" ou quando mandarem um vídeo de referência.
 ---
 
 # Novo vídeo
 
 ## 1. Pré-requisitos (sem perguntar nada ainda)
-- `python doutor.py` em silêncio. Se houver ❌: diga o que falta em 2 linhas e ofereça `/configurar`.
-- Marca ativa: leia `marcas/<MARCA>/marca.json` (nome, tom, notas) e `PRODUTOS.md`. Sem marca → `/nova-marca`.
+- `python proximo.py` (se ainda não rodou nesta sessão). Se houver ❌: diga o que falta em 2 linhas e ofereça `/configurar`.
+  Sem marca → `/nova-marca`. Guarde o **modo** que ele mostra: ele decide quanto você pergunta e quanto lê.
+- Marca ativa: do `marca.json` leia só `nome`, `tom`, `notas` e o bloco do produto do vídeo (economia ligada: Grep, não o
+  arquivo todo; `PRODUTOS.md` só se a pessoa pedir para conferir).
 - **Produto do vídeo:** se a marca tem mais de um em `produtos`, pergunte qual (na mesma rodada das perguntas iniciais;
   o `produto_principal` vem como 1ª opção). Sem nenhum produto cadastrado → peça o link da landing page e rode o passo 3-4
   da `/nova-marca` antes de seguir.
@@ -16,7 +18,8 @@ description: Ponto de partida de qualquer vídeo novo — confere se o kit está
 - O roteiro sai do bloco do produto: gancho a partir de `dor`/`frases_da_pagina`, virada com `como_funciona`, prova com
   `provas` (exatamente como escritas), CTA e cartela com `oferta`/`cta`/`promessas_permitidas`. Nada de `promessas_proibidas`.
   As `ideias_de_video` do produto são bons pontos de partida para sugerir o ângulo.
-- Leia `docs/ACERTAR-DE-PRIMEIRA.md` e `docs/REGRAS-DE-TRABALHO.md`.
+- Economia desligada: leia `docs/ACERTAR-DE-PRIMEIRA.md` e `docs/REGRAS-DE-TRABALHO.md`. Economia ligada: só o §0 do
+  `ACERTAR-DE-PRIMEIRA.md` agora; o resto por trecho, na etapa em que ele vale (`kit/estado.py ver` aponta).
 
 ## 2. Escolher o formato
 Se a pessoa já disse o formato ou mandou uma referência que deixa claro, pule para o §3.
@@ -49,14 +52,20 @@ O que a skill do formato vai precisar logo de cara:
 - qual produto (se houver mais de um) e o ângulo (das `ideias_de_video` dele);
 - **motor** desta rodada (imagens: ChatGPT ou Gemini; vídeo: Colab ou Flow) com o limite de cada conta
   (`docs/ACERTAR-DE-PRIMEIRA.md` §0);
-- modo de trabalho: **passo a passo** (para nas fichas e nas folhas, padrão) ou **autonomia total** (vai até o fim, analisa
-  as próprias imagens e refaz o que sair ruim). Se for autonomia total, pergunte também o teto de gasto (créditos do Flow,
-  ElevenLabs, unidades do Colab).
+- **modo deste vídeo**, com o padrão do kit como 1ª opção: **guiado** (explico cada etapa e espero o ok), **pede** (paro nas
+  fichas, folhas, motor e gastos) ou **automático** (vou até o fim, analiso as folhas e refaço o que sair ruim). Se for
+  automático, pergunte também o **teto de gasto** (créditos do Flow, ElevenLabs, unidades do Colab) e os motores padrão,
+  porque depois não pergunto mais.
+- No modo **guiado**, antes das perguntas mostre em 4-6 linhas o caminho do formato escolhido (as etapas, quem faz cada uma,
+  tempo total e gasto típico) para a pessoa saber o que vem.
 
 ## 4. Criar o projeto e seguir
 Nome da pasta: próximo `iaN` livre na raiz (ou o nome que a pessoa quiser, sem espaços).
-`python modelos/video-ia/novo_projeto.py iaN "Título" --formato <formato> --produto <id>` (o lote e o automático têm caminhos próprios:
-veja a skill). Depois, carregue a skill do formato e siga a receita dela.
+`python modelos/video-ia/novo_projeto.py iaN "Título" --formato <formato> --produto <id> --modo <modo>` (cria também o
+`ESTADO.md` com as etapas). Lote, automático e Conspira têm pastas próprias (veja a skill): crie o estado com
+`python kit/estado.py criar <pasta> --formato lote|automatico|conspira --modo <modo>`. Grave as respostas da rodada inicial
+com `python kit/estado.py nota <pasta> "..."` (protagonista, duração, motor, teto). Depois, carregue a skill do formato e
+siga: `python kit/estado.py ver <pasta>` diz a etapa e o trecho da receita.
 
 ## 5. Ao terminar qualquer vídeo
 - Entregue o caminho do `render/final.mp4` e abra o vídeo (`cmd //c start "" "<caminho>"`).
