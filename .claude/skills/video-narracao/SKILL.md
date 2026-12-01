@@ -24,7 +24,7 @@ Exemplo que validou: anúncio de sabonete de 2min06s. Os JSONs de modelo vêm do
    (pessoa roda, ou Claude pela Colab CLI se autorizado) *(Colab)*
 8. `drive_sync.py` (pasta `saida` pública) ou a pessoa baixa `saida/` *(automático)*
 9. `python ferramentas/revisao.py` → "quer avaliar ou eu analiso?" → `escolhas.json` (`_cortes` quando a ação se desfaz)
-10. Cenas ruins: refazer no Colab (`empacotar.py --so C05`), ou Flow/Veo com ok de gasto
+10. Cenas ruins: refazer no Colab (`empacotar.py --so C05`), com outro modelo (`cenas --so C05 --modelo wan22_hq --refazer`) ou no Flow (Omni) com ok de gasto
 11. `python ferramentas/montar.py cenas` → `legenda` → `video` *(Claude)*
 12. Entrega + lições na receita
 

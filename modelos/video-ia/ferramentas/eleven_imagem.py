@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from eleven_video import chave, saldo, API  # noqa: E402
+from eleven_api import chave, saldo, API  # noqa: E402
 
 BASE = Path(__file__).resolve().parent.parent
 EXTS = (".png", ".jpg", ".jpeg", ".webp")

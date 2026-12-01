@@ -89,7 +89,7 @@ def main():
     (dest / "lote-gemini.json").write_text(json.dumps(lote, ensure_ascii=False, indent=2), encoding="utf-8")
     (dest / "escolhas.json").write_text(json.dumps(
         {"_nota": "take escolhido de cada cena; _cortes = usar só até N s; _vel_max = desacelerar no máximo N×; "
-                  "_encaixar = cenas cujo clipe cabe INTEIRO na cena (Veo com 1º e último quadro)",
+                  "_encaixar = cenas cujo clipe cabe INTEIRO na cena (Wan 2.2 com 1º e último quadro)",
          "_cortes": {}, "_vel_max": {}, "_encaixar": [], "_motivos": {}}, ensure_ascii=False, indent=2), encoding="utf-8")
     receita, exemplo = {"recriacao": ("docs/PROCESSO-VIDEO-RECRIACAO.md", "ia2"), "narracao": ("docs/PROCESSO-VIDEO-IA.md", "ia1"),
                         "cantado": ("docs/PROCESSO-VIDEO-CANTADO.md", "ia3")}[a.formato]
@@ -106,7 +106,7 @@ def novo_ps2(dest, a, kit_nome="ps2-dialogo", exemplo="ia5", doc="docs/PROCESSO-
     fontes_windows(dest / "fontes")
     copiar_marca(dest, a.marca, a.produto)
     shutil.copy2(kit / "colab" / "ia1_pipeline.py", dest / "colab" / "ia1_pipeline.py")
-    for f in ("planos.json", "imagens.json", "veo_acao.json"):
+    for f in ("planos.json", "imagens.json"):
         if (kit / "modelos" / f).exists():
             shutil.copy2(kit / "modelos" / f, dest / f)
     rot = json.loads((kit / "modelos" / "roteiro.json").read_text(encoding="utf-8"))

@@ -1,6 +1,6 @@
 {
  "_como_ler": {
-  "tipo": "fala = alguém fala (InfiniteTalk); reacao = ninguém fala, plano curto de reação (InfiniteTalk com silêncio, precisa 'dur'); acao = sem fala (Veo/Wan, precisa 'dur' e 'movimento'); cod = imagem parada com zoom (evitar: treme; prefira acao)",
+  "tipo": "fala = alguém fala (InfiniteTalk); reacao = ninguém fala, plano curto de reação (InfiniteTalk com silêncio, precisa 'dur'); acao = sem fala (Wan 2.2 no Colab, precisa 'dur' e 'movimento'); cod = imagem parada com zoom (evitar: treme; prefira acao)",
   "fala": "número da fala no roteiro.json (1 = primeira). 'palavras': [ini, fim] divide uma fala longa entre planos (índices de palavra; null = até o fim)",
   "quem": "quem fala, em inglês, como aparece na imagem (vai no prompt do InfiniteTalk)",
   "ouvintes": "índices (bocas.json, da esquerda p/ direita) de quem aparece e NÃO fala -> modo dois falantes; 'falantes' força quem fala (ignora detecções falsas: mão, ventilador); 'rostos_extra' = rosto que o MediaPipe não achou [cx,cy,rx,ry]",

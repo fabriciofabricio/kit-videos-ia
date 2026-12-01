@@ -60,7 +60,7 @@ def seg_clipe(c, esc):
     usa = min(L, corte) if corte else L
     D = c["n"] / FPS
     k = max(1.0, D / usa)                       # desacelera se o clipe for curto
-    if c["id"] in esc.get("_encaixar", []):   # clipe com 1º e último quadro definidos (Veo): cabe inteiro na cena
+    if c["id"] in esc.get("_encaixar", []):   # clipe com 1º e último quadro definidos (Wan 2.2 FLF): cabe inteiro na cena
         k = D / usa
     k = min(k, esc.get("_vel_max", {}).get(c["id"], k))   # limite; o resto fica no último quadro (tpad)
     fps_src = eval(probe(src, "stream=r_frame_rate").splitlines()[0])

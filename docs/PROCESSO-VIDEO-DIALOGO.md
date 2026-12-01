@@ -35,7 +35,7 @@ solução genérica → **marca** → benefício racional → cupom → fecho de
 | Banco | Conteúdo | Como fazer |
 |---|---|---|
 | `dialogo/elenco/<nome>/` | ~8 poses PNG sem fundo (neutro, explicando, braços cruzados, mão no queixo, mãos pra cima, dedo levantado, mãos juntas "maquiavélico", rindo), `ficha.json` (cor do contorno, voice_id, função, apelidos, jeito de falar) | ChatGPT/Gemini: 1 ficha → poses com a ficha anexada, fundo chapado → `rembg`. ~24 imagens no total, **uma vez só** |
-| `dialogo/ganchos/` | clipes de 2–6 s com `indice.json` de tags (`masculino:velocidade`, `masculino:academia`, `banheiro:pegar-sabonete`, `satisfatorio:cortar-sabonete`, `satisfatorio:espuma`...) | baixar (yt-dlp) ou gerar no Veo; recortar em 9:16 |
+| `dialogo/ganchos/` | clipes de 2–6 s com `indice.json` de tags (`masculino:velocidade`, `masculino:academia`, `banheiro:pegar-sabonete`, `satisfatorio:cortar-sabonete`, `satisfatorio:espuma`...) | baixar (yt-dlp) ou gerar no Colab; recortar em 9:16 |
 | `dialogo/fundos/` | 2–3 gameplays de parkour longos, 1080×1920 | baixar uma vez; o render sorteia um trecho |
 | `dialogo/trilhas/` | 2–3 trilhas neutras | ElevenLabs Music ou Suno; −24 dB sob as vozes |
 | Vozes | 1 voz por personagem | ElevenLabs **Voice Design** (descrição do timbre), voice_id na ficha |
@@ -118,7 +118,7 @@ O filtro do ChatGPT recusa parte das edições "só a boca" (11 de 18 no 1º lot
   da marca, a Meta pode reprovar ou derrubar por propriedade intelectual e isso pesa na conta de anúncios. Recomendado: **elenco
   próprio com os mesmos arquétipos** (vira ativo da marca). Imitar a voz de dublador por clonagem fere os termos do ElevenLabs;
   Voice Design "no estilo" (gordão bonachão, voz rouca de cientista) é permitido.
-- **Ganchos virais de outras pessoas** (o fisiculturista) também têm dono: para anúncio pago, prefira banco livre (Pexels) ou Veo.
+- **Ganchos virais de outras pessoas** (o fisiculturista) também têm dono: para anúncio pago, prefira banco livre (Pexels) ou clipe gerado no Colab.
 - **Gameplay de Minecraft**: comum no formato; para anúncio pago, dá para trocar por parkour/corrida genérica gerada ou gravada.
 
 ### No kit: o que vem pronto e o que usar com outra empresa
@@ -126,7 +126,7 @@ O filtro do ChatGPT recusa parte das edições "só a boca" (11 de 18 no 1º lot
 |---|---|---|
 | Packs de série (South Park, Rick and Morty) | `dialogo/elenco/south-park/`, `dialogo/elenco/series/` | **só uso pessoal/orgânico e por conta e risco de quem usa**; para anúncio de empresa, crie um pack próprio |
 | Pack próprio de exemplo (Tonhão, Kaique, Dr. Otávio) | `dialogo/elenco/faciality/` (fichas + `lote-fichas.json`) | modelo de como gerar um elenco próprio da marca no ChatGPT/Gemini |
-| Ganchos virais | `dialogo/ganchos/` + `indice.json` | clipes de terceiros (YouTube): em anúncio pago, troque por banco livre (Pexels), Veo/Flow ou gravação própria |
+| Ganchos virais | `dialogo/ganchos/` + `indice.json` | clipes de terceiros (YouTube): em anúncio pago, troque por banco livre (Pexels), clipe do Colab/Flow ou gravação própria |
 | Fundos de parkour (Minecraft) | `dialogo/fundos/` + `indice.json` | idem; dá para gerar/gravar um parkour genérico |
 | Exemplo completo | `dialogo/exemplo-v1/` (roteiro, tempos, áudio, props e o vídeo entregue) | ver como cada arquivo fica; o vídeo é da marca de origem |
 

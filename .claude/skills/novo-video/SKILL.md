@@ -47,7 +47,7 @@ O que a skill do formato vai precisar logo de cara:
 - duração-alvo e estilo visual (3D Pixar × fotorrealista × PS2);
 - se há referência: o que manter igual e o que muda;
 - qual produto (se houver mais de um) e o ângulo (das `ideias_de_video` dele);
-- **motor** desta rodada (imagens: ChatGPT ou Gemini; vídeo: Colab, Flow ou Veo pelo Gemini) com o limite de cada conta
+- **motor** desta rodada (imagens: ChatGPT ou Gemini; vídeo: Colab ou Flow) com o limite de cada conta
   (`docs/ACERTAR-DE-PRIMEIRA.md` §0);
 - modo de trabalho: **passo a passo** (para nas fichas e nas folhas, padrão) ou **autonomia total** (vai até o fim, analisa
   as próprias imagens e refaz o que sair ruim). Se for autonomia total, pergunte também o teto de gasto (créditos do Flow,

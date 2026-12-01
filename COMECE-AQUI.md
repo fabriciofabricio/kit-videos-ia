@@ -18,7 +18,7 @@ Tempo para deixar tudo pronto na primeira vez: **~1 hora** (a maior parte é esp
 | **ElevenLabs** com acesso à API | vozes, trilha e efeitos sonoros | sim | plano Creator ou acima |
 | **Google Colab Pro** | animar as imagens (vídeo open source em GPU A100/L4) | recomendado | ~US$ 10/mês; um vídeo gasta ~5-15 unidades |
 | **Hugging Face** (conta grátis) | liberar o modelo LTX-2.5 (lip-sync fotorrealista) | só no formato realista | grátis |
-| **Google Flow** (vem no Google AI Pro) | vídeo pelo Veo/Omni no navegador, alternativa ao Colab | opcional | créditos do plano (Pro: 1.050/mês) |
+| **Google Flow** (vem no Google AI Pro) | vídeo pelo Omni no navegador, alternativa ao Colab | opcional | créditos do plano (Pro: 1.050/mês) |
 | **Suno** (conector no claude.ai) | música cantada (formato "cantado") | só nesse formato | plano do Suno |
 
 > **Importante:** as imagens do ChatGPT/Gemini e o vídeo do Flow são gerados **pela sua conta, no navegador**, sem API.

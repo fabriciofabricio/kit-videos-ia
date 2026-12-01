@@ -4,7 +4,7 @@
 > marcas como Faciality e Alma da Roça). Esses projetos **não vêm no kit**: os nomes mostram de onde veio cada regra.
 > Onde se lê "o usuário", leia "quem pede o vídeo". Marca, site, logos e pronúncia vêm de `marcas/<marca>/marca.json`.
 
-Receita do **ia6** ("Mesma idade", Faciality, 26/11/2026): recriação de um anúncio feito no **Veo 3**
+Receita do **ia6** ("Mesma idade", Faciality, 26/11/2026): recriação de um anúncio feito com IA de vídeo comercial
 (`m1883748532985562_twfjTIhtHfU.mp4`, 3 esquetes, 2:24) com **imagens no ChatGPT, vozes no ElevenLabs e vídeo 100% open source
 no Colab** (LTX-2.5 A2V). **Exemplo padrão (aprovado): `ia6e3/`** — esquete com diálogo em movimento + coberturas,
 `entregas/2026-11-26_faciality-mesma-idade-esquete3_v2.mp4`. O `ia6/` (diálogo parado, v1) fica como referência do que evitar.
@@ -15,12 +15,12 @@ no Colab** (LTX-2.5 A2V). **Exemplo padrão (aprovado): `ia6e3/`** — esquete c
 
 ---
 
-## 0. Dá para chegar no nível do Veo 3? (resposta do ia6)
+## 0. Dá para chegar no nível da referência só com open source? (resposta do ia6)
 - **Imagem: sim.** ChatGPT com o bloco de estilo da seção 3 sai com cara de foto real (pele, poros, idade) de primeira.
 - **Movimento/fala: perto, com processo.** O LTX-2.5 A2V é expressivo e rápido, mas tem 2 vícios: (1) com vários rostos ele às
   vezes faz o rosto ERRADO falar; (2) tende a VIRAR o rosto/olhos para a câmera no meio da fala. Os dois são tratados com
-  imagem certa (seção 3), prompt certo (seção 5), vários takes e escolha automática (seção 6). O Veo continua melhor em
-  atuação "de ator" e em mãos/objetos interagindo.
+  imagem certa (seção 3), prompt certo (seção 5), vários takes e escolha automática (seção 6). Os pontos mais difíceis continuam sendo
+  atuação "de ator" e mãos/objetos interagindo.
 
 ## 1. Tempos e custos de referência (ia6, 41 planos, ~2:26)
 | Etapa | Tempo | Custo |

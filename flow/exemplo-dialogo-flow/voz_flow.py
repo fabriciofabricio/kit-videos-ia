@@ -1,6 +1,6 @@
-"""cr01 v2: troca a voz que o Veo inventou em cada clipe pela voz do personagem (pack dialogo/elenco/cr01), SEM mudar o tempo.
+"""cr01 v2: troca a voz que o gerador de vídeo inventou em cada clipe pela voz do personagem (pack dialogo/elenco/cr01), SEM mudar o tempo.
 Clipe videos/Dxx.mp4 -> áudio -> ElevenLabs audio-isolation (só a voz) -> speech-to-speech na voz do papel -> voz/Dxx.wav
-(mesma duração do clipe; a boca do Veo continua batendo). Também transcreve a fala do Veo (faster-whisper) para conferir o texto.
+(mesma duração do clipe; a boca do clipe continua batendo). Também transcreve a fala do clipe (faster-whisper) para conferir o texto.
 python cr01/flow-v2/voz_flow.py [D06,D07]   (sem lista = todos os clipes com fala que já têm vídeo; pula os prontos, --refazer)
 """
 import io, json, subprocess, sys
@@ -67,22 +67,22 @@ def main():
         out = pasta / f"{cod}.wav"
         if out.exists() and not refazer:
             continue
-        bruto = pasta / f"{cod}_veo.wav"
+        bruto = pasta / f"{cod}_orig.wav"
         # audio-isolation exige >= 4,6 s (clipe do Omni pode ter 3-4 s): completa com silêncio NO FIM (o tempo não muda)
         ff("-i", mp4, "-vn", "-ac", "1", "-ar", "44100", "-af", "apad=whole_dur=5", bruto)
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
                                    capture_output=True, text=True).stdout)          # duração do CLIPE (sem o silêncio extra)
         limpa = isolar(bruto, k)
-        (pasta / f"{cod}_veo_isolada.mp3").write_bytes(limpa)
+        (pasta / f"{cod}_orig_isolada.mp3").write_bytes(limpa)
         nova = trocar(limpa, pack[papel], k)
         tmp = pasta / f"{cod}_sts.mp3"; tmp.write_bytes(nova)
         ff("-i", tmp, "-af", f"apad,atrim=0:{dur:.3f}", "-ac", "1", "-ar", "48000", out)   # mesma duração do clipe
-        pal = transcrever(pasta / f"{cod}_veo_isolada.mp3")
+        pal = transcrever(pasta / f"{cod}_orig_isolada.mp3")
         dito = " ".join(w for _, _, w in pal)
-        rel[cod] = {"papel": papel, "pedido": v["fala"], "veo_disse": dito,
+        rel[cod] = {"papel": papel, "pedido": v["fala"], "clipe_disse": dito,
                     "palavras": [[round(a, 2), round(b, 2), w] for a, b, w in pal]}
-        print(f"{cod} ({papel}): pedido: {v['fala']!r}\n      Veo disse: {dito!r}  ({pal[0][0]:.2f}-{pal[-1][1]:.2f} s)" if pal
-              else f"{cod}: Veo não falou nada!", flush=True)
+        print(f"{cod} ({papel}): pedido: {v['fala']!r}\n      clipe disse: {dito!r}  ({pal[0][0]:.2f}-{pal[-1][1]:.2f} s)" if pal
+              else f"{cod}: o clipe não falou nada!", flush=True)
     (pasta / "transcricoes.json").write_text(json.dumps(rel, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

@@ -4,7 +4,7 @@ Estas regras vieram de correções reais feitas ao longo de ~20 vídeos. Cada um
 formato, a não ser que o pedido diga o contrário (ex.: "autonomia total", "vídeo automático").
 
 ## Antes de gerar qualquer coisa
-1. **Perguntar o motor antes de cada rodada** (imagens: ChatGPT ou Gemini; vídeo: Colab, Flow, Veo pelo Gemini), mostrando
+1. **Perguntar o motor antes de cada rodada** (imagens: ChatGPT ou Gemini; vídeo: Colab ou Flow), mostrando
    quanto limite sobra em cada conta (`gemini.py contas`, `chatgpt.py contas`, `flow.py contas --rapido`) e se a rodada
    cabe. A última escolha vem como 1ª opção. Fichas e cenas do **mesmo motor**: os dois desenham rostos de jeitos diferentes.
    *Por quê:* o dono tem limites diferentes em cada conta e quer decidir onde gastar.
@@ -26,13 +26,13 @@ formato, a não ser que o pedido diga o contrário (ex.: "autonomia total", "ví
 8. Toda correção vem com uma **folha "antes | depois"** (imagem com rótulos), aberta na tela.
 
 ## Vídeo
-9. **API paga de vídeo só com pedido explícito** (Veo pelo ElevenLabs etc.), confirmando cenas e gasto antes.
+9. **Vídeo só open source no Colab ou Omni no Flow**: o kit não usa API paga de vídeo.
 10. **Colab: escolher o melhor modelo por cena antes** (`escolher_modelo.py` + revisão; `docs/MODELOS-POR-CENA.md`).
 11. **Flow:** `--orcar` antes (não gasta), mostrar o custo total, gerar só com ok, relatar o gasto de cada vídeo. Duração
     consciente por cena, nunca "sempre o máximo". **Detectar falhas sozinho e refazer** (cartão de reembolso, 1º quadro ≠
     imagem, agente sem confirmação), sem esperar o dono mandar print.
 12. **Conferir o FIM de cada plano** (`lote/folha_final.py --fim`): o LTX faz zoom forte e às vezes põe gente entrando no
-    quadro no fim; o Veo tende a "desfazer" a ação nos últimos 2 s.
+    quadro no fim; a ação tende a se "desfazer" nos últimos 2 s.
 13. **Diálogo precisa de movimento:** corte a cada ~3 s, ninguém parado conversando na cadeira, coberturas que mostram o
     que a fala diz, payoff visual no fim. *Por quê:* um esquete parado foi reprovado.
 
@@ -55,7 +55,7 @@ formato, a não ser que o pedido diga o contrário (ex.: "autonomia total", "ví
 - Formato inventado com foto parada + zoom + "análises" genéricas e render próprio em Python: **horrível**. Copie a
   estrutura de um vídeo que já performou.
 - "Depois" imponente/sério/magro: o público quer "depois" **simpático e bonito**.
-- Ouvinte de boca aberta em plano de fala; pessoa falando olhando para a câmera em diálogo; foto em TV no plano do Veo (a foto
-  "fala"); dois rostos de frente + fala no Veo (os dois falam).
+- Ouvinte de boca aberta em plano de fala; pessoa falando olhando para a câmera em diálogo; foto em TV num plano gerado com fala (a foto
+  "fala"); dois rostos de frente + fala gerada no clipe (os dois falam).
 - Cartela de resultado mostrando o "antes" feio: mostre só o depois bonito.
 - Promessa que o produto não faz.

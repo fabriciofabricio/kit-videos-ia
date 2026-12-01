@@ -1,6 +1,6 @@
 {
   "nome": "ia6",
-  "estilo": "Fotorrealista, conversa natural (anúncio Veo-like). Vozes escolhidas pelo Claude com autonomia (26/11); trocar com <projeto>/ferramentas/trocar_voz.py ou refazendo as falas.",
+  "estilo": "Fotorrealista, conversa natural (anúncio com cara de vídeo real). Vozes escolhidas pelo Claude com autonomia (26/11); trocar com <projeto>/ferramentas/trocar_voz.py ou refazendo as falas.",
   "papeis": {
     "rafael": {
       "nome": "Rafael",

@@ -1,5 +1,5 @@
 """Confere se o áudio do vídeo FINAL está no lugar certo em cada plano de fala: compara o contorno do áudio final com o da
-voz original do Veo (voz/<cod>_veo_isolada.mp3) nos mesmos instantes do clipe. Defasagem ≈ 0 = sincronizado.
+voz original do clipe (voz/<cod>_orig_isolada.mp3) nos mesmos instantes do clipe. Defasagem ≈ 0 = sincronizado.
 python flow/conferir_montagem.py <pasta flow-v2> <video final> [velocidade]
 """
 import json, subprocess, sys
@@ -24,7 +24,7 @@ for p in json.loads((pasta / "render" / "planos.json").read_text(encoding="utf-8
         continue
     cod, t, d, ini = p["c"], p["t"], p["dur"], p["ini_clip"]
     f = env(final, t / vel, d / vel, tempo=1 / vel if vel != 1 else None)     # trecho do final, de volta à velocidade 1
-    o = env(pasta / "voz" / f"{cod}_veo_isolada.mp3", ini, d)
+    o = env(pasta / "voz" / f"{cod}_orig_isolada.mp3", ini, d)
     m = min(len(f), len(o))
     if m < 30:
         continue

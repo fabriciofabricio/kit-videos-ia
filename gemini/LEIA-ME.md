@@ -96,7 +96,6 @@ dessa imagem em `anexos`. Ao trocar de conta, a conversa anterior não vai junto
 - Para corrigir várias cenas sem reescrever o lote à mão, o ia3 usou um gerador (`<projeto>/ferramentas/gerar_lote_cenas.py`) com um
   dicionário `FIX` (prompt novo + anexos da própria imagem) — copie a ideia.
 
-- **Vídeo (Veo) pelo mesmo chat — testado em 2026-11-21 (conta Pro):** funciona com a `gemini-webapi` 2.1.1 (`out.videos[0].save(...)`). Imagem da cena anexada + "Create a short video from this image ...": ~80 s por vídeo, sai **10 s, 720×1280, 24 fps, com som**, mantendo o 1º quadro e os personagens. Gasto: ~470 créditos internos por vídeo = **~20% da janela de 5 h** (Pro tem ~2.410/5 h e ~48 mil/semana) → ~5 vídeos por 5 h e ~100 por semana por conta Pro (as imagens dividem a mesma cota, ~8 créditos cada). Não há escolha de modelo de vídeo nem último quadro pelo site (isso só pelo ElevenLabs). Contas grátis: não testadas (estavam desconectadas). Ainda não há modo `video` no `gemini.py`. Achados completos: `docs/VEO-PELO-GEMINI.md`; script do teste: `gemini/video_teste.py`.
 
 ## Cuidados
 - `.gemini-lote/contas.json` guarda os cookies, que dão **acesso total** às contas Google. Não compartilhe essa pasta.

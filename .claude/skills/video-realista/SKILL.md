@@ -1,6 +1,6 @@
 ---
 name: video-realista
-description: Anúncio-diálogo FOTORREALISTA (pessoas que parecem reais conversando) com imagens no ChatGPT, vozes no ElevenLabs e lip-sync 100% open source no Colab (LTX-2.5 A2V), diálogo em movimento com coberturas, app na tela verde e cartela da marca — ou, como alternativa, clipes do Veo 3.1 Lite pelo Flow com troca de voz. Use quando a pessoa escolher o formato realista, pedir "novela", "esquete com gente real", "corte de podcast", "entrevista de rua", "UGC", "parecido com Veo 3" ou recriar um anúncio de pessoas reais.
+description: Anúncio-diálogo FOTORREALISTA (pessoas que parecem reais conversando) com imagens no ChatGPT, vozes no ElevenLabs e lip-sync 100% open source no Colab (LTX-2.5 A2V), diálogo em movimento com coberturas, app na tela verde e cartela da marca — ou, como alternativa, clipes do Omni 1.2 Flash pelo Flow com troca de voz. Use quando a pessoa escolher o formato realista, pedir "novela", "esquete com gente real", "corte de podcast", "entrevista de rua", "UGC", "parece vídeo real" ou recriar um anúncio de pessoas reais.
 ---
 
 # Diálogo fotorrealista (LTX-2.5)
@@ -27,8 +27,8 @@ Exemplo que validou: esquete com diálogo em movimento + coberturas, aprovado (p
    → `--mais-takes` só nos reprovados. Confira o **fim** de cada plano (`lote/folha_final.py --fim`).
 8. `audio_extra.py` → `montar.py` (24 fps, legenda caixa, −14 LUFS, cartela do `marca.json`) → entrega.
 
-## Alternativa: Flow (Veo 3.1 - Lite, 10 créditos/clipe de 8 s)
-Para quem tem Google AI Pro e prefere o Veo: imagens iguais, clipes pelo `flow/flow.py` (sempre `--orcar` antes e ok de gasto),
-voz do Veo trocada pela do personagem (`flow/exemplo-dialogo-flow/voz_flow.py`) e montagem que acha cada fala na transcrição
-(`montar_flow.py`, conferindo a sincronia no fim). Regras do Veo: nada de 2 rostos de frente + fala (os dois falam); foto em
+## Alternativa: Flow (Omni 1.2 Flash, 3 créditos/s)
+Para quem tem Google AI Pro: imagens iguais, clipes pelo `flow/flow.py` (sempre `--orcar` antes e ok de gasto),
+voz gerada no clipe trocada pela do personagem (`flow/exemplo-dialogo-flow/voz_flow.py`) e montagem que acha cada fala na transcrição
+(`montar_flow.py`, conferindo a sincronia no fim). Regras: nada de 2 rostos de frente + fala (os dois falam); foto em
 TV vira imagem parada. Guia: `flow/LEIA-ME.md`.

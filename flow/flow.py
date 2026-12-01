@@ -48,14 +48,14 @@ TENTATIVAS = 4                         # por vídeo, nas falhas sem gasto/reembo
 
 
 def prompt_simples(f):
-    """Depois de 'Falha ao gerar áudio' (o Veo recusa o som de prompts com emoção forte, choro, gritos, várias instruções):
+    """Depois de 'Falha ao gerar áudio' (o gerador recusa o som de prompts com emoção forte, choro, gritos, várias instruções):
     o pedido vira só a pessoa + a fala. Usa "prompt_simples" do lote, se houver; senão monta a partir de "fala"."""
     if f.get("prompt_simples"):
         return f["prompt_simples"]
     if f.get("fala"):
         return (f'The person in the image talks naturally and says in Brazilian Portuguese: "{f["fala"]}" '
                 "Natural lip-sync, static camera.")
-    # clipe SEM fala: não corta o prompt (cr06 F01: cortado, perdeu "nobody speaks" e o Veo inventou uma conversa)
+    # clipe SEM fala: não corta o prompt (cr06 F01: cortado, perdeu "nobody speaks" e o modelo inventou uma conversa)
     return f["prompt"]
 FALHAS = ("não foi possível", "nao foi possivel", "falhou", "failed", "couldn't", "could not", "unable to", "violat",
           "política", "policy", "não posso", "can't generate", "cannot generate")
@@ -493,6 +493,8 @@ async def rodar(a, lote, base):
     from playwright.async_api import async_playwright
     nome = lote.get("nome") or base.name
     modelo = lote.get("modelo", "Omni 1.2 Flash")
+    if not modelo.startswith("Omni"):
+        sys.exit(f"modelo '{modelo}' não é usado neste kit: no Flow, só os modelos Omni (padrão: Omni 1.2 Flash).")
     formato = lote.get("formato", "9:16")
     saida = base / lote.get("saida", "videos")
     pasta_img = base / lote.get("imagens", "imagens")

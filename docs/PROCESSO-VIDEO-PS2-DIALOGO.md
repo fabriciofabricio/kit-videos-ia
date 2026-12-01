@@ -17,10 +17,9 @@ e cartela "link na bio". Exemplo completo de cada arquivo: a pasta `ia5/`. Custo
 ## 0. Regras combinadas com o usuário
 | Assunto | Regra |
 |---|---|
-| Motor | Perguntar antes de cada rodada (imagens: ChatGPT ou Gemini; ação: Veo do Gemini ou Veo do ElevenLabs), mostrando o limite. No ia5 o usuário deu **autonomia total** (memória `ia5-autonomia-total`); confirmar se vale para o projeto novo. |
+| Motor | Perguntar antes de cada rodada (imagens: ChatGPT ou Gemini; ação: Wan 2.2 no Colab ou Omni no Flow), mostrando o limite. No ia5 o usuário deu **autonomia total** (memória `ia5-autonomia-total`); confirmar se vale para o projeto novo. |
 | Fichas | Gerar **só as fichas** dos personagens e **parar** para o usuário aprovar. Cenas só depois. |
 | Vozes | Escolha de voz é gosto: gerar **4 amostras com a mesma fala** e perguntar. Voz aprovada vira permanente para o personagem (ex.: memória `voz-gabriel`). |
-| API paga de vídeo | Veo do ElevenLabs só como plano B do Gemini e dentro do teto combinado (ia5: 30 mil créditos). |
 | Análise | Perguntar antes de analisar takes, salvo autonomia dada. |
 
 ---
@@ -36,9 +35,9 @@ e cartela "link na bio". Exemplo completo de cada arquivo: a pasta `ia5/`. Custo
 | **Copiar a decupagem da referência plano a plano** (35 cortes medidos quadro a quadro → 42 planos) | A 1ª versão juntava vários planos num clipe longo e ficava lenta. Cortar a cada fala dá o ritmo do original. |
 | **Vozes no ElevenLabs, 1 chamada por fala, com tempo por letra** (`vozes.py`) | Voz fixa e consistente por personagem; o tempo de cada palavra dá legenda exata sem Whisper e a linha do tempo do vídeo. |
 | **Ritmo 1,18× e pausa 0,2 s entre falas** | Comédia rápida como a referência (~194 palavras/min). O `--ritmo` acelera sem mudar o tom. |
-| **Lip-sync no InfiniteTalk** (Colab), não o Veo falando | O Veo inventa a própria voz e a fala varia de clipe a clipe; o InfiniteTalk anima a imagem com a voz fixa do ElevenLabs. |
+| **Lip-sync no InfiniteTalk** (Colab), não um gerador que fala sozinho | Gerador de vídeo com fala inventa a própria voz e ela varia de clipe a clipe; o InfiniteTalk anima a imagem com a voz fixa do ElevenLabs. |
 | **Modo dois falantes com máscaras** (`mascaras.py`) em todo plano com mais de um rosto | O InfiniteTalk de 1 falante mexia a boca de todo mundo. A 1ª correção ("congelar a boca" de quem ouve na montagem) **partiu o rosto no nariz**: a cabeça mexia e a boca ficava parada. Com máscaras, quem ouve recebe silêncio e se mexe naturalmente, de boca fechada. |
-| **Ações sem fala no Veo** (Gemini; plano B ElevenLabs Veo 3.1 Fast) | Movimento de corpo e de câmera (andar, sentar, câmera lenta) sai muito melhor no Veo do que no InfiniteTalk. |
+| **Ações sem fala no Wan 2.2** (mesmo Colab) | Movimento de corpo e de câmera (andar, sentar, câmera lenta) sai muito melhor num modelo de imagem → vídeo do que no InfiniteTalk. |
 | **Nada de imagem parada com zoom** (`tipo: cod`) | O zoom por FFmpeg treme (o usuário reclamou). Até o plano de estabelecimento vira vídeo (`acao` com `camera` de avanço lento + luzes piscando). |
 | **Transição "invade o quadro" com Wan 2.2 primeiro/último quadro** (`ultimo` no planos.json) | Um personagem entrando no plano do outro tem que ser contínuo, não um corte nem um deslize. Primeiro quadro = último quadro do plano anterior; último = imagem do plano seguinte. O clipe é acelerado para caber no tempo. |
 | **Trilha com deixas da história** (entra no boteco, fica lenta na "aura", para com arranhão em "a música parou", volta) | Piadas do roteiro viram som; configurado no bloco `montagem` do planos.json. |
@@ -92,11 +91,11 @@ e cartela "link na bio". Exemplo completo de cada arquivo: a pasta `ia5/`. Custo
    desliga a máquina no fim. Login da Colab CLI: `docs/COLAB-CLI.md`.
    Tempo: setup ~10 min. Cada bloco de 3,2 s leva ~2 min na A100 e ~4-6 min na L4.
 
-### 2.5 Ações *(Veo)*
-1. `veo_acao.json`: prefixo/sufixo PS2 validados + 1 prompt por plano de ação (o movimento, com direção clara).
-2. `cd iaN && python ferramentas/veo_lote.py --arquivo veo_acao.json --so S05,S06` (Gemini; a janela de 5 h dá ~4 clipes).
-   Sem cota: `python ferramentas/acao.py --so S05` (Veo 3.1 Fast ElevenLabs, 2.424 créditos/4 s; `camera` no plano
-   troca o "Static camera."). Sessão do Gemini caída: `python gemini/gemini.py conta login NOME`.
+### 2.5 Ações *(Wan 2.2 no Colab)*
+1. No `planos.json`, cada plano `acao` tem `movimento` (com direção clara), `dur` e, se quiser, `camera` (troca o "Static camera.").
+2. O `empacotar.py` já põe todos os planos `acao` no `cenas.json` do mesmo zip; rode as cenas junto com as falas
+   (`colab_rodar.sh "falas ..." "cenas --takes 2 ..."`). Cena difícil: `cenas --so S05 --modelo wan22_hq --refazer`.
+   Alternativa: Flow (Omni 1.2 Flash) com `--orcar` e ok de gasto.
 3. Conferir 5 quadros de cada clipe: direção do movimento, rosto, estilo. Ajustar `dur` / `ini_clip`.
 
 ### 2.5b Celular mostrando o app (CTA) *(ChatGPT + código)*
@@ -130,8 +129,7 @@ e cartela "link na bio". Exemplo completo de cada arquivo: a pasta `ia5/`. Custo
 
 ## 3. Prompts que funcionaram
 - **Estilo PS2 (cena e ficha):** `modelos/video-ia/ps2-dialogo/modelos/imagens.json` (`estilo_cena`, `estilo_ficha`).
-- **Veo:** prefixo "Animate it as a PlayStation 2-era IN-ENGINE GAME CUTSCENE, keeping EXACTLY the same low-poly game
-  graphics…" + sufixo "Static camera. Nobody else appears. No dialogue… No subtitles… Vertical 9:16." (`veo_acao.json`).
+- **Ações (Wan 2.2):** estilo PS2 do `empacotar.py` (`ESTILO`) + "Static camera. Nobody else appears." no fim.
   Movimento sempre com direção explícita ("walks BACK TOWARD the table and the camera… never turns away").
 - **InfiniteTalk:** "<quem> talks with clear, natural lip movement, an expressive face and small head movements. Nobody
   else talks; everyone else in the frame listens with the mouth closed…" + estilo PS2 (`empacotar.py`).
@@ -139,7 +137,7 @@ e cartela "link na bio". Exemplo completo de cada arquivo: a pasta `ia5/`. Custo
   the camera, nudging the blond young man back to the left, quick playful motion, handheld close-up". Gerar 2 takes e escolher.
 
 ## 4. Custos e tempo de referência (ia5 v3, ~80 s, 42 planos)
-Colab 17,5 unidades · ElevenLabs 8.802 créditos (3 clipes Veo + vozes) · Gemini 8 clipes Veo · ChatGPT ~85 imagens.
+Colab 17,5 unidades · ElevenLabs (vozes) · ChatGPT ~85 imagens. Planos de ação no Wan 2.2 entram no mesmo Colab.
 Num projeto novo, acertando de primeira: ~8-10 unidades de Colab e ~2-5 mil créditos do ElevenLabs. Detalhe em `ia5/RELATORIO.md`.
 
 ## 5. Armadilhas (todas aconteceram no ia5)
@@ -147,12 +145,11 @@ Num projeto novo, acertando de primeira: ~8-10 unidades de Colab e ~2-5 mil cré
 |---|---|
 | Rosto "partido no nariz", cabeça de quem ouve tremendo | Modo dois falantes; nunca congelar a boca na montagem. |
 | Pessoa que não fala mexendo a boca | Marcar `ouvintes` no plano (e conferir `revisao_mascaras.jpg`). |
-| Imagem parada tremendo | Não usar `cod`; transformar em `acao` no Veo. |
+| Imagem parada tremendo | Não usar `cod`; transformar em `acao` (Wan 2.2). |
 | Sessão do Colab caiu e perdeu os clipes | `colab_rodar.sh` (célula ocupada + download imediato). |
 | "Service Unavailable" na A100 | Falta de máquina no Google; o script cai para L4. |
 | ChatGPT não enviava o prompt (anexos subindo) | Corrigido no `chatgpt/lote_chatgpt.py` (confere se enviou e repete). |
 | Gemini "UNAUTHENTICATED" | `python gemini/gemini.py conta login NOME`. |
-| Gemini sem cota de vídeo | Volta em 5 h; plano B `acao.py` (ElevenLabs). |
 | Voz nova soou "catatônica" | stability menor (0.28) e style maior (0.6); gerar amostras antes. |
 | Ritmo errado na remontagem de vozes | O `ritmo` real fica no `roteiro.json`; conferir as falas dos outros personagens antes de aplicar. |
 | `colab_rodar.sh` só baixava clipes com id "S…" e desligava a máquina com os outros dentro (aconteceu no ia6e3) | Corrigido no kit (26/11): aceita qualquer id e só desliga depois de baixar TODOS os clipes; se faltar, deixa ligada e avisa. |

@@ -2,7 +2,7 @@
 Tudo o que muda de um roteiro para outro fica no bloco "montagem" do planos.json (ver MONTAGEM_PADRAO abaixo = valores do ia5):
 cor quente por plano, deixas da trilha (entra / fica lenta / para / volta), efeitos sonoros por plano e texto da cartela.
 Uso (na raiz do kit):  python <projeto>/ferramentas/montar.py [--refazer S03,S12] [--sem-legenda] [--saida nome.mp4]
-Entra: planos.json + tempos.json + audio/voz.wav, saida/falas/<S>.mp4 (InfiniteTalk), saida/cenas/<S>_t1.mp4 (Veo/ação),
+Entra: planos.json + tempos.json + audio/voz.wav, saida/falas/<S>.mp4 (InfiniteTalk), saida/cenas/<S>_t1.mp4 (ação, Wan no Colab),
 audio/trilha.mp3 e sfx_*. Plano sem vídeo ainda = imagem do plano com zoom lento (prévia).
 Trilha só no boteco: entra no S13a, fica lenta no S23 ("a música fica lenta"), para com arranhão de disco no S27
 ("A música parou") e volta no S29. Legenda amarela por frase, como a referência.

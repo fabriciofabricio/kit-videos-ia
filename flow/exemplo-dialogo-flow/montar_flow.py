@@ -1,4 +1,4 @@
-"""cr06 v2: montagem do corte de podcast a partir dos clipes do Flow (Veo 3.1 Fast nos abertos, Lite nos closes) com a voz
+"""cr06 v2: montagem do corte de podcast a partir dos clipes do Flow (Omni 1.2 Flash) com a voz
 trocada (voz_flow.py). Cada fala é achada na transcrição (voz/transcricoes.json) e cortada com respiro; a explicação do "plano"
 ganha inserts (barbearia, banheiro) por cima da voz (J-cut). Legenda "caixa", trilha lo-fi, efeitos e cartela do kit
 (cr06/ferramentas/montar.py). Saída: cr06/flow-v2/render/final.mp4 (1080x1920, 24 fps, -14 LUFS).
@@ -24,11 +24,11 @@ CARTELA = M.CARTELA
 # texto = só esse pedaço da fala; ate/de = índice de palavra para partir a fala; sobre = vídeo de outro clipe por cima da voz
 # (J-cut); zoom = punch-in; tela = app na tela verde do celular.
 EDL = [
-    dict(c="F01", ini=0.8, dur=1.6, veo=0.8),                                        # aberto SEM fala: os dois rindo
+    dict(c="F01", ini=0.8, dur=1.6, som=0.8),                                        # aberto SEM fala: os dois rindo
     dict(c="E01", fala=1, pre=0.10, pos=0.30),                                       # Diogo sozinho (Q10)
     dict(c="E02", fala=1, pre=0.10, pos=0.35),
     dict(c="E03", fala=1, pre=0.10, pos=0.25),                                       # aberto 3/4
-    # a foto antiga na TV: IMAGEM PARADA com zoom lento (no clipe do Veo a foto mexia a boca)
+    # a foto antiga na TV: IMAGEM PARADA com zoom lento (no clipe gerado a foto mexia a boca)
     dict(c="Q04", img=1, dur=1.5, sfx=("sfx_whoosh.mp3", 0, -0.08, 0.22)),
     dict(c="E05", fala=1, pre=0.60, pos=0.30, sfx=("sfx_risada.mp3", 0, 0.05, 0.25)),  # aberto com a TV: risada da equipe
     dict(c="E06", fala=1, pre=0.10, pos=0.25),
@@ -43,7 +43,7 @@ EDL = [
     dict(c="E13", fala=1, pre=0.10, pos=0.60),                                       # CTA, aponta para baixo
 ]
 VELOCIDADE = 1.10       # ritmo de corte de podcast (atempo: a voz não muda de tom; o lip-sync continua)
-# o que o Veo REALMENTE disse (legenda = o que se ouve); a fala é procurada na transcrição por este texto
+# o que o clipe REALMENTE disse (legenda = o que se ouve); a fala é procurada na transcrição por este texto
 FALA_REAL = {
     "E02": "Cara, um ano atrás eu era o feio do grupo. Literalmente.",          # repetiu "literalmente": fica fora
     "E06": "Nada disso. Eu fiz uma análise facial na Faciality.",
@@ -89,7 +89,7 @@ def inicio_voz(arq, ate):
 
 
 def achar_fala(cod, pedido, trans):
-    """Palavras do pedido com tempo, casadas com a transcrição do Veo. Devolve [(palavra_pedida, ini, fim)]."""
+    """Palavras do pedido com tempo, casadas com a transcrição do clipe. Devolve [(palavra_pedida, ini, fim)]."""
     pal = trans[cod]["palavras"]
     ped = pedido.split()
     a, b = [norm(w) for w in ped], [norm(w[2]) for w in pal]
@@ -99,20 +99,20 @@ def achar_fala(cod, pedido, trans):
     sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
     blocos = [m for m in sm.get_matching_blocks() if m.size]
     if not blocos:
-        sys.exit(f"{cod}: não achei a fala pedida na transcrição ({trans[cod]['veo_disse']!r}). Refaça o clipe.")
+        sys.exit(f"{cod}: não achei a fala pedida na transcrição ({trans[cod]['clipe_disse']!r}). Refaça o clipe.")
     casados = sum(m.size for m in blocos)
     if casados < max(1, len(a) * 0.5):
-        print(f"AVISO {cod}: só {casados}/{len(a)} palavras batem ({trans[cod]['veo_disse']!r})")
+        print(f"AVISO {cod}: só {casados}/{len(a)} palavras batem ({trans[cod]['clipe_disse']!r})")
     mapa = {}
     for m in blocos:
         for k in range(m.size):
             mapa[m.a + k] = (pal[m.b + k][0], pal[m.b + k][1])
     # o whisper costuma dar 0,0 s à 1ª palavra do clipe: o início real vem da energia da voz isolada
     if blocos[0].b == 0 and pal[0][0] < 0.1:
-        on = inicio_voz(VOZ / f"{cod}_veo_isolada.mp3", pal[0][1])
+        on = inicio_voz(VOZ / f"{cod}_orig_isolada.mp3", pal[0][1])
         if on is not None and m_ini(mapa) in mapa:
             k0 = m_ini(mapa); mapa[k0] = (on, max(on + 0.08, mapa[k0][1]))
-    # limites: não invadir palavras ditas a mais pelo Veo antes/depois da fala ("Lucas! Lucas!", "diferente, diferente")
+    # limites: não invadir palavras ditas a mais pelo gerador antes/depois da fala ("Lucas! Lucas!", "diferente, diferente")
     # (só palavra separada por pausa real > 0,15 s; grudada costuma ser erro do whisper, ex. "Sem cena nenhuma")
     jb = [m.b + k for m in blocos for k in range(m.size)]
     a0, a1 = min(jb), max(jb)
@@ -137,9 +137,9 @@ SIL_MIN, SIL_FOLGA, SIL_DB = 0.30, 0.08, -33     # silêncio >= 0,4 s abaixo de 
 
 
 def cortar_silencios(cod, ini, fim):
-    """Pedaços [(a, b)] de [ini, fim] sem as pausas longas da voz isolada do Veo (o whisper esconde pausa dentro da palavra)."""
+    """Pedaços [(a, b)] de [ini, fim] sem as pausas longas da voz isolada do clipe (o whisper esconde pausa dentro da palavra)."""
     import numpy as np
-    arq = VOZ / f"{cod}_veo_isolada.mp3"
+    arq = VOZ / f"{cod}_orig_isolada.mp3"
     if not arq.exists():
         return [(ini, fim)]
     raw = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(arq), "-ac", "1", "-ar", "16000", "-f", "s16le",
@@ -184,7 +184,7 @@ def main():
     SEG.mkdir(parents=True, exist_ok=True)
     planos, t, pal_leg = [], 0.0, []
     for j, e in enumerate(EDL):
-        if e.get("img"):                                 # imagem parada com zoom lento (sem Veo)
+        if e.get("img"):                                 # imagem parada com zoom lento (sem clipe gerado)
             d = round(e["dur"] * FPS) / FPS
             dst = SEG / f"{j:02d}_{e['c']}.mp4"
             nf = round(d * FPS)
@@ -251,11 +251,11 @@ def main():
                         f"afade=in:d=0.02,afade=out:st={max(0, p['dur'] - 0.03):.3f}:d=0.03,aresample=44100,"
                         f"pan=stereo|c0=c0|c1=c0,adelay={ms(p['t'])}:all=1[v{k}]")
             mix.append(f"[v{k}]")
-        if p.get("veo"):                  # som do próprio Veo nos planos sem fala (passos, lágrima)
+        if p.get("som"):                  # som do próprio clipe nos planos sem fala (passos, lágrima)
             i = entrada(VID / f"{p['c']}.mp4")
             filt.append(f"[{i}:a]atrim={p['ini_clip']:.3f}:{p['ini_clip'] + p['dur']:.3f},asetpts=PTS-STARTPTS,"
                         f"afade=in:d=0.1,afade=out:st={max(0, p['dur'] - 0.2):.3f}:d=0.2,aresample=44100,"
-                        f"aformat=channel_layouts=stereo,volume={p['veo']},adelay={ms(p['t'])}:all=1[o{k}]")
+                        f"aformat=channel_layouts=stereo,volume={p['som']},adelay={ms(p['t'])}:all=1[o{k}]")
             mix.append(f"[o{k}]")
         if p.get("sfx"):
             arq, quando, desloc, vol = p["sfx"]

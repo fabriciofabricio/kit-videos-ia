@@ -8,33 +8,30 @@ em `%USERPROFILE%\.gemini-lote\perfis\NOME`, já logados). Validado em 26/11/202
 - A geração passa pelo **agente** do projeto (chat à direita). O script sobe a imagem da cena, manda o pedido, e o agente
   responde **"Quer que eu inicie essa 1 geração de vídeo, que custa N créditos?"** com Aprovar / Rejeitar.
   O script lê o custo, **só aprova se couber no teto** e depois confere o saldo antes/depois (gasto real).
-- Modelos de vídeo (Configurações do agente > Padrões de vídeo): **Omni 1.2 Flash** (padrão, escolhido pelo usuário),
-  Omni 1.1 Flash, Veo 3.1 Lite, Veo 3.1 Fast e Veo 3.1 Quality. Os três marcados "disponível até 5 de dez." (Omni 1.1, Veo Fast,
-  Veo Quality) somem depois de 05/12/2026.
+- Modelo de vídeo (Configurações do agente > Padrões de vídeo): **Omni 1.2 Flash** (padrão do kit). O `flow.py` só
+  aceita modelos **Omni**; os outros modelos que o menu mostrar não são usados neste kit.
 - Custo medido: **Omni 1.2 Flash = 3 créditos por segundo** (3 s = 9 créditos). Mínimo de 3 s para imagem → vídeo.
-- Custo medido (27/11/2026, `--orcar`): **Veo 3.1 - Lite = 10 créditos por clipe** (só aceita 8 s; 1,25/s, o mais barato) e
-  Veo 3.1 - Fast = 20 por clipe de 8 s. O nome no menu tem hífen: `"Veo 3.1 - Lite"`. **Para diálogo, use o Veo 3.1 - Lite**:
-  ele gera fala com lip-sync em pt-BR (cr01 v2, aprovado pelo usuário). A voz do Veo muda a cada clipe: troque pela voz do
+- **Diálogo:** o Omni 1.2 Flash gera fala com lip-sync em pt-BR. A voz gerada muda a cada clipe: troque pela voz do
   personagem com o voice changer do ElevenLabs (`flow/exemplo-dialogo-flow/voz_flow.py`: audio-isolation + speech-to-speech, mesmo tempo).
 - Prompt de diálogo curto e no formato `ele faz X e diz em Brazilian Portuguese: "..."`. Uma lista de regras de áudio
   ("Audio: only the spoken words, no music, no subtitles...") deu "Falha ao gerar áudio".
 
-## Diálogo no Veo: regras de enquadramento (cr06 v2, reprovado pelo usuário no começo)
-- **Dois rostos de frente no quadro + fala = o Veo faz OS DOIS falarem** (mesmo com "the other man keeps his mouth closed").
+## Diálogo gerado no Flow: regras de enquadramento (cr06 v2, reprovado pelo usuário no começo)
+- **Dois rostos de frente no quadro + fala = o modelo faz OS DOIS falarem** (mesmo com "the other man keeps his mouth closed").
   A troca de voz junta as duas falas na voz de um só: áudio sobreposto e falas desconexas. Plano aberto com duas pessoas
   de frente: use **só sem fala** (ambientação, reação). Para falar: close de uma pessoa ou por cima do ombro (o outro de
   costas/desfocado) — esses funcionaram.
-- **Foto/rosto em TV, quadro ou celular no plano = o Veo anima a boca da foto** (às vezes é a foto que "fala"). Mostre a
-  foto como imagem parada com zoom lento na montagem, não como clipe do Veo.
+- **Foto/rosto em TV, quadro ou celular no plano = o modelo anima a boca da foto** (às vezes é a foto que "fala"). Mostre a
+  foto como imagem parada com zoom lento na montagem, não como clipe gerado.
 
 ## Montagem: conferir a sincronia ANTES de entregar (cr06 v2: o usuário pegou "legenda e áudio desconexos")
 - O passo final num comando ÚNICO do ffmpeg (legenda + setpts + atempo + loudnorm + `-shortest`) **descartou 6 s de áudio**
   no meio do vídeo (provável gatilho: segmento de imagem parada `yuvj420p` no concat). Tudo depois ficou 6 s adiantado.
   Faça em passos separados (áudio → vídeo → juntar com `-c:v copy`), como em `flow/exemplo-dialogo-flow/montar_flow.py`, que já confere
   no fim (`conferir_final`: áudio do mp4 = referência em janelas de 5 s; senão, para).
-- `python flow/conferir_montagem.py <pasta flow-v2> <final.mp4> <velocidade>`: defasagem do áudio final x voz do Veo em cada
+- `python flow/conferir_montagem.py <pasta flow-v2> <final.mp4> <velocidade>`: defasagem do áudio final x voz original do clipe em cada
   plano de fala (precisa de `render/planos.json`). Tudo em 0,000 s = sincronizado.
-- Medir boca (MediaPipe) x energia da voz NÃO serve para isso: acusa defasagem até nos clipes originais do Veo.
+- Medir boca (MediaPipe) x energia da voz NÃO serve para isso: acusa defasagem até nos clipes originais.
 
 ## Falhas que o script já reconhece e refaz sozinho (até 3 tentativas por vídeo)
 - **Cartão de falha na grade** ("Falha ao gerar áudio...", "Não foi possível gerar o vídeo..."): todos dizem "Você vai
@@ -48,7 +45,7 @@ em `%USERPROFILE%\.gemini-lote\perfis\NOME`, já logados). Validado em 26/11/202
 - **"A geração expirou"**: também é cartão de reembolso → refaz.
 - **"Falha ao gerar áudio" repetida**: a tentativa seguinte usa um **prompt simplificado** (só a pessoa + a fala, a partir do
   campo `fala` do lote, ou `prompt_simples` se houver). Emoção forte, choro, grito e listas de instruções derrubam o áudio.
-- **Frase que o áudio do Veo recusa SEMPRE** (com qualquer imagem e prompt): cr06 "E funcionou rápido assim?" e "Para,
+- **Frase que o áudio do gerador recusa SEMPRE** (com qualquer imagem e prompt): cr06 "E funcionou rápido assim?" e "Para,
   mentira! Coloca a foto dele aí na tela." (mais de 10 tentativas reembolsadas). Conserto: reescrever a fala com o mesmo
   sentido. Deixe uma 2ª variação da fala em `"prompt_simples"` no lote: o script troca sozinho depois da 1ª falha de áudio.
   Se suspeitar da imagem, `"imagem_alternativa"` faz a repescagem trocar a imagem.

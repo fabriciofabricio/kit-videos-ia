@@ -17,7 +17,7 @@ Pergunte qual elenco usar e mostre o risco em 1 linha cada:
   orgânico** no projeto de origem. Personagens são propriedade de terceiros: em anúncio pago a plataforma pode reprovar e a marca
   fica exposta. Uso por conta e risco de quem pede. As vozes do Cartman/Kyle eram clones da conta de origem (`COLE_O_SEU_CLONE`
   no pack): use Voice Design "no estilo" em vez de clonar dublador. Family Guy é recusado pelos dois motores de imagem.
-- Ganchos virais e parkour de Minecraft do banco também são de terceiros: para anúncio pago, troque por banco livre/Veo/gravação.
+- Ganchos virais e parkour de Minecraft do banco também são de terceiros: para anúncio pago, troque por banco livre/gravação própria/clipe gerado no Colab.
 
 ## 1. Pré-requisitos
 - Bancos presentes (`python doutor.py` → linhas "Conspira": ganchos, fundos, poses). Faltando: `python dialogo/ferramentas/bancos.py baixar` (release do GitHub) ou `extrair <zip>`.

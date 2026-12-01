@@ -55,8 +55,8 @@ bash lote/supervisor.sh loteA "cr01:falas --seed 5000" "cr02:falas --seed 5000" 
 - Cantado realista: lip-sync no stem da voz do Suno (`audio/voz_lipsync.wav`), prompt de CANTO, montagem com a música estéreo.
 - Cutscene PS2 / história 3D: planos `motor: "wan"` vão como cenas Wan 2.2.
 - Fala direto para a câmera (UGC, especialista): o `empacotar.py` usa "speaks directly to the camera" quando o `quem` diz "camera".
-- Versão 100% Flow de um criativo (mais dinâmica): clipes Veo 3.1 - Lite das mesmas imagens + troca de voz + montagem pela
-  transcrição (`flow/exemplo-dialogo-flow/`). Pausas longas do Veo viram reação ou punch-in; frases inventadas ficam fora.
+- Versão 100% Flow de um criativo (mais dinâmica): clipes Omni 1.2 Flash das mesmas imagens + troca de voz + montagem pela
+  transcrição (`flow/exemplo-dialogo-flow/`). Pausas longas do clipe viram reação ou punch-in; frases inventadas ficam fora.
 
 ## 6. Ao fim
 Atualize o `PLANO.md` com o gasto real (ChatGPT imagens, ElevenLabs caracteres, Suno, unidades do Colab, Flow) e as lições.

@@ -12,7 +12,7 @@ Quando usar este ou o Gemini: o usuário escolhe antes de cada rodada (`docs/ACE
 | Login da conta | **Pronto.** Conta `principal`, plano Pro (`promax`), sessão até 19/02/2027 |
 | Ler limite e registrar gasto | **Pronto** (`contas`). Pro: **1.000 imagens por janela de 24 h**; deep research 250/mês |
 | Imagens em lote (`lote`) | **Pronto e testado (ia4, 21/11/2026).** ~3 min por imagem com anexos; sai 1024×1536 e é recortada para 9:16 |
-| Vídeo pelo Sora | **Encerrado pela OpenAI** (sora.chatgpt.com/sunset, nov/2026). Vídeo: Veo pelo Gemini (`docs/VEO-PELO-GEMINI.md`) |
+| Vídeo pelo Sora | **Encerrado pela OpenAI** (sora.chatgpt.com/sunset, nov/2026). Vídeo: Colab (open source) ou Flow (`flow/LEIA-ME.md`) |
 
 ## 1. Cadastrar a conta (uma vez)
 Dois jeitos:

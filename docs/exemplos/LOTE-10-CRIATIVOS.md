@@ -56,21 +56,20 @@ Saldo no início: Colab 128,31 un. · ChatGPT 1000 img · ElevenLabs 1.099.241 c
 - cr06 K01: alguém entra pela esquerda no fim (2 takes) -> câmera parada, sozinho no quadro, novos takes.
 
 ## cr01 v2 — 100% Google Flow, mais dinâmico (27/11/2026 tarde)
-`cr01/flow-v2/`: 18 clipes **Veo 3.1 - Lite** (10 créditos/8 s; fala com lip-sync em pt-BR) das MESMAS imagens N02-N20 (0 ChatGPT).
-Voz do Veo trocada pela do personagem (`voz_flow.py`: ElevenLabs audio-isolation + speech-to-speech, mesmo tempo).
-`montar_flow.py` acha cada fala na transcrição e corta; pausas longas do Veo viram reação de outro personagem ou punch-in;
-frases sem sentido que o Veo inventa (D05, D13) ficam fora do corte; flashback por cima da fala; tudo 8% mais rápido.
+`cr01/flow-v2/`: 18 clipes gerados no Flow (fala com lip-sync em pt-BR) das MESMAS imagens N02-N20 (0 ChatGPT). No kit, use o **Omni 1.2 Flash**.
+Voz gerada no clipe trocada pela do personagem (`voz_flow.py`: ElevenLabs audio-isolation + speech-to-speech, mesmo tempo).
+`montar_flow.py` acha cada fala na transcrição e corta; pausas longas do clipe viram reação de outro personagem ou punch-in;
+frases sem sentido que o gerador inventa (D05, D13) ficam fora do corte; flashback por cima da fala; tudo 8% mais rápido.
 Entrega `entregas/2026-11-27_cr01_novela-o-noivado_v2-flow.mp4`: 55,7 s, 29 planos + cartela (v1: 59 s, 20 planos).
 Gasto Flow: 200 créditos (18 clipes + D02/D07/D11 refeitos por anexo errado; falhas de áudio reembolsadas). Saldo 822.
-Lições: ver `flow/LEIA-ME.md` (anexo ativo, cartões de falha, Veo Lite para diálogo).
+Lições: ver `flow/LEIA-ME.md` (anexo ativo, cartões de falha, diálogo no Flow).
 
 ## cr06 v2 — podcast 100% Google Flow, mais real (27/11/2026 noite)
 `cr06/flow-v2/`: 4 imagens NOVAS de planos abertos no ChatGPT (P01 mesa de frente, P02/P03 3/4 por cima do ombro, P04 os dois
-olhando a foto na TV) + closes do cr06. **Veo 3.1 - Fast** nos abertos com os dois (E01, E05, E07, E09), **Lite** nos closes e
-inserts, **Omni 1.2 Flash** no E03/E08: o áudio do Veo recusou essas falas do Diogo em >15 tentativas (reembolsadas), mesmo
-reescritas. Montagem: pausas cortadas pela energia da voz isolada com punch-in alternado; barbearia/banheiro por cima da
+olhando a foto na TV) + closes do cr06, todos os clipes gerados no Flow (no kit: **Omni 1.2 Flash**). Algumas falas do Diogo foram recusadas
+pelo áudio do gerador em >15 tentativas (reembolsadas) e tiveram de ser reescritas. Montagem: pausas cortadas pela energia da voz isolada com punch-in alternado; barbearia/banheiro por cima da
 explicação do plano; 10% mais rápido. Entrega `entregas/2026-11-27_cr06_podcast-irreconhecivel_v2-flow.mp4`: 49,7 s, 19 planos
-+ cartela, -14,6 LUFS. Falas trocadas pelo Veo (legenda segue o que é dito): "Não, é sério? Bota a foto dele aí na tela!",
++ cartela, -14,6 LUFS. Falas trocadas pelo gerador (legenda segue o que é dito): "Não, é sério? Bota a foto dele aí na tela!",
 "E deu resultado rápido?", "160 marcadores". Gasto Flow: 203 créditos (822 → 619; 22 deles em 2 gerações presas que podem
 voltar como reembolso). ChatGPT: 4 imagens.
 **Correção do começo (reprovado pelo usuário até o "Nada disso"):** E01/E05 abertos com 2 rostos = os dois falavam juntos

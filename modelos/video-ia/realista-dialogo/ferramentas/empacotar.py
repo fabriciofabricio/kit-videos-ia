@@ -1,7 +1,7 @@
 """Vídeo-diálogo PS2 (receita do ia5): gera colab/ia1_entrada.zip (falas.json + áudio de cada plano + imagens) e colab/ia1_colab.ipynb.
 Uso (na raiz do kit):  python <projeto>/ferramentas/empacotar.py [--so S03,S12]
 Vai para o Colab (InfiniteTalk) todo plano de FALA e de REAÇÃO (personagem ouvindo, áudio em silêncio).
-Os planos de AÇÃO vão pelo Veo 3.1 do ElevenLabs (ferramentas/acao.py). Áudio de cada plano = 0,2 s de silêncio (PRE) +
+Os planos de AÇÃO (sem fala) vão para o Wan 2.2 no mesmo Colab (cenas.json). Áudio de cada plano = 0,2 s de silêncio (PRE) +
 o trecho da voz que o plano cobre (linha.py) + 0,4 s. Na montagem, o vídeo do plano começa a valer em 0,2 s.
 Depois suba para  Meu Drive/<projeto>/ :  colab/ia1_entrada.zip, colab/ia1_pipeline.py e colab/ia1_colab.ipynb
 """
@@ -119,11 +119,28 @@ def main():
     faltam = []
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_STORED) as z:
         z.writestr("falas.json", json.dumps({"falas": jobs}, ensure_ascii=False, indent=1))
-        # cenas com primeiro + último quadro (Wan 2.2 no Colab): planos de ação com "ultimo"
-        cenas = [{"id": p["id"], "tipo": "i2v", "movimento": p["movimento"], "ultimo": p["ultimo"], "inicio": 0, "fim": 1.5}
-                 for p in planos if p.get("ultimo") and (not so or p["id"] in so)]
+        # planos de AÇÃO sem fala (Wan 2.2 no Colab); com "ultimo" = primeiro + último quadro (acelerado na montagem)
+        cenas = []
+        for p in planos:
+            if p["tipo"] != "acao" or (so and p["id"] not in so) and p.get("motor") != "ltx":
+                continue
+            c = {"id": p["id"], "tipo": "i2v", "movimento": p["movimento"] + " " + p.get("camera", "Static camera."),
+                 "inicio": 0, "fim": 1.5 if p.get("ultimo") else p.get("dur", 4)}
+            if p.get("ultimo"):
+                c["ultimo"] = p["ultimo"]
+            cenas.append(c)
         z.writestr("cenas.json", json.dumps({"cenas": cenas, "estilo": ESTILO}, ensure_ascii=False))
-        imgs = sorted(set(imgs) | {c["id"] for c in cenas} | {c["ultimo"] for c in cenas})
+        imgs = sorted(set(imgs) | {c["ultimo"] for c in cenas if c.get("ultimo")})
+        # o Colab procura a imagem inicial da cena pelo id (imagens/<id>.*): copia a imagem do plano com esse nome
+        img_de = {p["id"]: p.get("img", p["id"]) for p in planos}
+        for c in cenas:
+            if c["id"] in imgs:
+                continue
+            achou = sorted((BASE / "imagens").glob(img_de[c["id"]] + ".*"))
+            if achou:
+                z.write(achou[0], f"imagens/{c['id']}{achou[0].suffix}")
+            else:
+                faltam.append(img_de[c["id"]])
         for a in sorted({j["audio"] for j in jobs}):     # o job LTX do piloto usa o mesmo áudio do InfiniteTalk
             z.write(pasta / Path(a).name, a)
         for j in jobs:

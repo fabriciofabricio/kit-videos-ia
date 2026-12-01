@@ -17,11 +17,10 @@ duas perguntas na mesma chamada. Nunca gere sem essa resposta, nem "porque da ú
 
 | | Imagens | Vídeos (animação) |
 |---|---|---|
-| **Gemini** (conta, sem API) | `gemini/gemini.py lote` — **validado** (ia2, ia3). Nano Banana Pro, 1536×2752. Conta Pro ~95 imagens/5 h com folga; rodízio de contas. Guia: `gemini/LEIA-ME.md` | Veo pelo chat — **validado no ia4** (10 s, 720×1280, com fala sincronizada; ~470 créditos, **4 clipes/5 h por conta Pro**; contas **grátis não têm Veo**). Lote: `<projeto>/ferramentas/veo_lote.py`. Achados: `docs/VEO-PELO-GEMINI.md` |
+| **Gemini** (conta, sem API) | `gemini/gemini.py lote` — **validado** (ia2, ia3). Nano Banana Pro, 1536×2752. Conta Pro ~95 imagens/5 h com folga; rodízio de contas. Guia: `gemini/LEIA-ME.md` | — (o kit não gera vídeo pelo Gemini) |
 | **ChatGPT** (conta Pro, sem API) | `chatgpt/chatgpt.py` — login e **medição do limite prontos** (1.000 imagens/24 h). Modo `lote` **pronto** (ia4): mesmo arquivo de lote do Gemini, ~3 min/imagem, 1024×1536 recortada para 9:16. Guia: `chatgpt/LEIA-ME.md` | **Sora foi encerrado** (sora.chatgpt.com/sunset, nov/2026): não há vídeo pelo ChatGPT |
 | **Colab** (open source) | — | Padrão; **o usuário roda** (Claude prepara o zip e a célula). **Cada cena no melhor modelo para ela** (Wan 2.2 rápido / Wan 2.2 HQ / LTX-2.5), escolhido antes pelo `escolher_modelo.py`: `docs/MODELOS-POR-CENA.md`. **Lip-sync fotorrealista: LTX-2.5 A2V, validado no ia6** (`docs/PROCESSO-VIDEO-REALISTA-DIALOGO.md`; Claude roda pela Colab CLI quando o usuário dá autonomia) |
-| **Flow** (conta, sem API, no navegador) | — | `flow/flow.py lote` — **validado em 26/11** (conta Pro): imagem → vídeo pelo agente do flow.google.com, **Omni 1.2 Flash** (padrão do usuário; também Veo 3.1 Lite/Fast/Quality), 720×1280 com som. **3 créditos/s** (mín. 3 s); Pro tem 1.050 créditos/mês. **Duração consciente por cena** e `--orcar` antes (não gasta). Guia: `flow/LEIA-ME.md` |
-| **ElevenLabs** (API, paga) | Só com pedido explícito | Veo 3.1 com 1º e último quadro; só com pedido e gasto confirmado |
+| **Flow** (conta, sem API, no navegador) | — | `flow/flow.py lote` — **validado em 26/11** (conta Pro): imagem → vídeo pelo agente do flow.google.com, **Omni 1.2 Flash** (o único modelo usado pelo kit; o `flow.py` recusa os outros), 720×1280 com som. **3 créditos/s** (mín. 3 s); Pro tem 1.050 créditos/mês. **Duração consciente por cena** e `--orcar` antes (não gasta). Guia: `flow/LEIA-ME.md` |
 
 Regras:
 - **Mostre o limite antes de perguntar** (não gasta nada): `python gemini/gemini.py contas`, `python chatgpt/chatgpt.py contas`
@@ -79,10 +78,10 @@ Regras gerais de prompt:
   Se o usuário mandar uma imagem como referência de posição, **use a imagem dele** como anexo.
 - Ficha intermediária quando a história tiver estágios (ex.: R1H = rosto antigo com o cabelo novo, semana 1).
 
-## 3. Movimento (Colab/Veo)
+## 3. Movimento (Colab)
 - Uma ação simples + o que não pode mudar ("the phone stays in the same place, its screen stays flat green"; "the greasy fringe stays the same").
 - Cenas com celular **também animam** (o usuário quer tudo animado, não só zoom); o app é encaixado quadro a quadro depois.
-- Transformação (A → B): Veo com **1º e último quadro** (quando o usuário autorizar a API) ou transição por código.
+- Transformação (A → B): Wan 2.2 com **1º e último quadro** no Colab (`"ultimo": "B"` na cena + `_encaixar`) ou transição por código.
 
 ## 4. Telas do produto
 - Copie a identidade do **frontend real** (cores, fonte, textos). Rostos **inteiros** nas fotos dentro das telas.
@@ -114,7 +113,7 @@ Receita completa e exemplo: `docs/PROCESSO-VIDEO-REALISTA-DIALOGO.md` §7b, `ia6
 
 ---
 
-## Checklist antes de mandar para o Colab (ou para o Veo/Sora)
+## Checklist antes de mandar para o Colab (ou para o Flow)
 - [ ] O usuário escolheu o motor desta rodada (seção 0) e viu quanto sobra do limite?
 - [ ] Cada personagem de cada cena está na imagem com a ficha anexada (nenhum lugar "vazio" que a IA vá preencher)?
 - [ ] Celulares: tela verde de frente para a câmera, uma mão só, pegada natural, a mão é do personagem certo?

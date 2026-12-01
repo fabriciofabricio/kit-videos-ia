@@ -126,7 +126,7 @@
       {"id": "lote-novela", "video": "lote-novela", "nome": "Novela realista", "frase": "drama com reviravolta; a marca só no fim", "motor": "LTX no Colab"},
       {"id": "lote-novela-2", "video": "lote-novela-2", "nome": "Novela no escritório", "frase": "a promoção que ninguém esperava", "motor": "LTX no Colab"},
       {"id": "lote-ugc", "video": "lote-ugc", "nome": "UGC storytime", "frase": "selfie no carro contando uma história", "motor": "LTX no Colab"},
-      {"id": "lote-podcast", "video": "lote-podcast", "nome": "Corte de podcast", "frase": "convidado contando a virada no estúdio", "motor": "Veo 3.1 Lite no Flow"},
+      {"id": "lote-podcast", "video": "lote-podcast", "nome": "Corte de podcast", "frase": "convidado contando a virada no estúdio", "motor": "Omni 1.2 Flash no Flow"},
       {"id": "lote-entrevista", "video": "lote-entrevista", "nome": "Entrevista de rua", "frase": "pergunta rápida para pessoas na rua", "motor": "LTX no Colab"},
       {"id": "lote-especialista", "video": "lote-especialista", "nome": "Especialista para a câmera", "frase": "autoridade explicando (barbeiro visagista)", "motor": "LTX no Colab"},
       {"id": "lote-lista", "video": "lote-lista", "nome": "Lista educativa", "frase": "\"3 coisas que...\" narrado com coberturas", "motor": "LTX no Colab"},

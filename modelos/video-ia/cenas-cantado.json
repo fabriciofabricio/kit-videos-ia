@@ -6,7 +6,7 @@
     "fps": 30,
     "geracao": "480x864"
   },
-  "obs": "Vídeo CANTADO (Suno). inicio/fim FIXOS: uma cena por linha da letra, cortes nos ataques da música (gerar_cenas_musica.py do ia3 é o modelo). tipo: i2v = Colab/Veo anima; still = zoom; tela = montada por código (ferramentas/tela.py ou tela_<id>.py). Receita: docs/PROCESSO-VIDEO-CANTADO.md",
+  "obs": "Vídeo CANTADO (Suno). inicio/fim FIXOS: uma cena por linha da letra, cortes nos ataques da música (gerar_cenas_musica.py do ia3 é o modelo). tipo: i2v = Colab anima; still = zoom; tela = montada por código (ferramentas/tela.py ou tela_<id>.py). Receita: docs/PROCESSO-VIDEO-CANTADO.md",
   "estilo": ", premium 3D animated feature film style, smooth natural motion, consistent character design, high detail",
   "apresentador": null,
   "trilha": "audio/musica.mp3",

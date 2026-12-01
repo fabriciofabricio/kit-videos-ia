@@ -37,8 +37,8 @@ Escolha uma peça por etapa (quase tudo já existe; diga qual formato pronto é 
 | Imagens das cenas | mesmos motores; `lote_imagens.py` dos kits `modelos/video-ia/*` |
 | Voz | ElevenLabs (`elevenlabs/eleven.py`, `dialogo/ferramentas/vozes.py` para diálogo), pronúncia da marca automática |
 | Música | ElevenLabs (trilha/efeitos) ou Suno (canto) |
-| Animação sem fala | Wan 2.2 / LTX-2.5 no Colab (`ferramentas/escolher_modelo.py`), Veo/Omni no Flow (`flow/flow.py`) |
-| Fala com boca | LTX-2.5 A2V (realista), InfiniteTalk (desenho/PS2), Veo 3.1 Lite no Flow |
+| Animação sem fala | Wan 2.2 / LTX-2.5 no Colab (`ferramentas/escolher_modelo.py`), Omni 1.2 Flash no Flow (`flow/flow.py`) |
+| Fala com boca | LTX-2.5 A2V (realista), InfiniteTalk (desenho/PS2), Omni 1.2 Flash no Flow |
 | Montagem | FFmpeg (`montar.py` dos kits ps2/realista/video-ia) ou Remotion (`dialogo/app`) |
 | Legenda e cartela | `montar.py` (legenda por frase, cartela da marca por código) |
 

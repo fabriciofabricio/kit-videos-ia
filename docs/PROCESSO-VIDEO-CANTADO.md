@@ -22,8 +22,8 @@ Exemplo completo de cada arquivo: a pasta `ia3/`. Kit: `python modelos/video-ia/
 | Análise da referência, roteiro adaptado, letra | Claude | ffmpeg, faster-whisper |
 | Música cantada | Claude, com **ok do usuário para os créditos de download** | MCP do Suno (`claude_ai_suno_musica`) |
 | Fichas e cenas (imagens) | Claude gera, **usuário valida**; **motor escolhido pelo usuário antes de gerar** (`docs/ACERTAR-DE-PRIMEIRA.md`, seção 0) | `gemini/gemini.py` ou `chatgpt/chatgpt.py` |
-| Animação em lote | **Usuário escolhe antes**: Colab (usuário roda; Claude prepara o zip e a célula), Gemini (Veo) ou ChatGPT (Sora) pela conta (Claude roda) | Colab (Wan 2.2) / Veo / Sora |
-| Animação de cenas pontuais/transformações | Claude, **só quando o usuário pedir** e aprovar o gasto | ElevenLabs Veo 3.1 (`eleven_video.py`) |
+| Animação em lote | **Usuário escolhe antes**: Colab (usuário roda; Claude prepara o zip e a célula) ou Flow (Omni, Claude roda com `--orcar` e ok) | Colab (Wan 2.2) / Flow |
+| Animação de cenas pontuais/transformações | Claude prepara; usuário roda no Colab | Wan 2.2 com 1º e último quadro (`"ultimo"` na cena) |
 | Download do Colab, telas do app, montagem, legenda | Claude, sozinho | `drive_sync.py`, `tela.py`, `montar.py` |
 
 ---
@@ -95,7 +95,7 @@ Modelo: `<projeto>/ferramentas/gerar_cenas_musica.py` (gera `cenas.json`, `audio
 - Corte = ataque forte mais próximo de 0,1 s antes da linha (janela −0,35/+0,12 s). Resultado no ia3: 79 cenas de 0,9 a 6 s.
 - **Comece já cantando:** corte a introdução instrumental com `trilha_inicio` = 0,1 s antes da 1ª palavra, arredondado para um
   **número inteiro de quadros** (224/30 = 7,4667 s), e `fade_in` 0,05. Inteiro de quadros = nenhum segmento já renderizado muda de tamanho.
-- Cada cena tem `visual` (pt, para o usuário revisar) e `movimento` (inglês, para o Colab/Veo).
+- Cada cena tem `visual` (pt, para o usuário revisar) e `movimento` (inglês, para o Colab).
 - Tipos: `i2v` (anima), `still` (zoom), `tela` (montada por código: celular com o app, telas da marca, transições).
 
 ## 5. Fichas e imagens  *(Claude gera; usuário valida as fichas antes das cenas)*
@@ -112,7 +112,7 @@ Modelo: `<projeto>/ferramentas/gerar_cenas_musica.py` (gera `cenas.json`, `audio
 - Folhas de revisão: `python ferramentas/folhas_cenas.py` (10 por folha, com código e trecho da letra). Correções: folha
   "antes | depois" só das refeitas.
 
-## 6. Animar  *(usuário no Colab; Veo só quando pedido)*
+## 6. Animar  *(usuário no Colab)*
 - `python ferramentas/empacotar.py` (todas as i2v) ou `--so C03,C04` (só as refeitas; no zip elas viram i2v).
 - Sempre a **célula única** (monta o Drive, acha o script com glob, confere o zip, roda e desliga). Nunca mande linha com `{P}`
   para colar em célula do notebook gerado (o `P` só existe na célula única). Padrão: `--takes 1`.
@@ -120,10 +120,10 @@ Modelo: `<projeto>/ferramentas/gerar_cenas_musica.py` (gera `cenas.json`, `audio
   `python ferramentas/drive_sync.py [--so ...]` baixa sozinho (lista pelo embeddedfolderview, baixa com gdown, descarta arquivo
   ainda subindo e **recusa a versão antiga** se houver `saida/cenas/_substituidas/<ID>_t1_v1.mp4` com o mesmo md5).
   Deixe em segundo plano encadeado com a montagem: `drive_sync && montar cenas --refazer ... && montar legenda && montar video`.
-- **Transformações** (holograma → rosto, antes → depois): o melhor resultado foi o **Veo 3.1 Fast pelo ElevenLabs com 1º e último
-  quadro** (`eleven_video.py C43 --take 3 --dur 4 --inicio imagens/A.jpg --fim imagens/B.jpg --prompt ...`): ele interpola até a
-  imagem final aprovada. 4 s = 2.424 créditos. No `escolhas.json`: take 3 + `_encaixar` (o clipe cabe inteiro na cena).
-  **Só com pedido explícito do usuário e confirmando o gasto.**
+- **Transformações** (holograma → rosto, antes → depois): **Wan 2.2 com 1º e último quadro** no Colab (na cena,
+  `"ultimo": "<código da imagem final>"`; o `empacotar.py` leva as duas imagens): ele interpola até a imagem final aprovada.
+  Gere 2 takes; no `escolhas.json`, o take escolhido + `_encaixar` (o clipe cabe inteiro na cena). Alternativa sem IA:
+  `transicao_holograma.py` (seção 7).
 
 ## 7. Telas do app e da marca  *(Claude)*
 - Baseie no **frontend real** do produto (código do site/app da sua marca, se você tiver acesso; senão, prints do site):
@@ -135,7 +135,7 @@ Modelo: `<projeto>/ferramentas/gerar_cenas_musica.py` (gera `cenas.json`, `audio
   Tira o verde da borda (despill), dos dedos (`luz_da_tela`) e do rosto (`despill` por caixas em `TELAS`).
 - Rostos nas telas: **inteiros** (retrato vertical da cabeça ao pescoço). Telas da marca com entrada animada (logo sobe com
   quique, textos em sequência, flutuação).
-- Transição por código "A → linha de luz → B": `transicao_holograma.py` (alternativa grátis ao Veo). Para o rosto final ficar
+- Transição por código "A → linha de luz → B": `transicao_holograma.py` (alternativa por código, sem gerar vídeo). Para o rosto final ficar
   **idêntico à ficha**, monte as imagens A/B recortando a cabeça da ficha (`cabeca_ficha.py`, rembg) sobre a **sala vazia**
   (gere a cena sem o objeto/holograma e use como fundo, senão sobra o "molde").
 

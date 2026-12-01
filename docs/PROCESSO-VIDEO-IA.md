@@ -13,7 +13,7 @@
 > - `drive_sync.py`: com a pasta `saida` do Colab pública (`cenas.json` → `drive_saida`), baixa os clipes sozinho e recusa a versão antiga.
 > - `montar.py video`: normaliza o áudio antes (o loudnorm no filter_complex perdia trechos de 3 s) e confere a duração; `fade_in`; `_encaixar`.
 > - Legenda TikTok pode vir de tempos de palavra prontos (`audio/palavras.json`), sem `alinhar.py`.
-> - Etapa 10 (Veo pela API): **só quando o usuário pedir**, confirmando o gasto; use `--inicio/--fim` para transformações.
+> - Etapa 10 (refazer cenas): no Colab, com o modelo mais forte para a cena (`--modelo wan22_hq`); transformações com `"ultimo"` (1º e último quadro).
 > - Telas de celular animadas com o app encaixado quadro a quadro: `tela.py` + `tela_app.py`.
 
 Receita validada no **ia1 (Alma da Roça / O Aristocrata, 2min06s, aprovado em 2026-11-19)**.
@@ -34,7 +34,6 @@ Exemplo completo de cada arquivo: a pasta `ia1/`.
 | ElevenLabs (texto para fala, Eleven v3) | Narração | **Usuário, à mão no site** |
 | Gemini (Nano Banana Pro) | Imagens-chave de cada cena e do apresentador | **Usuário, à mão no chat** |
 | Google Colab Pro (A100) + ComfyUI | Anima as cenas (Wan 2.2 I2V) e o apresentador (InfiniteTalk) | Usuário roda as células; o script é do Claude |
-| API de vídeo do ElevenLabs (Veo 3.1 Fast) | Refazer as cenas que saíram ruins no Colab | Claude, pela API (chave em `.env (raiz do kit)`) |
 | FFmpeg + libass (no PC) | Montagem, chroma key, legenda, cartelas, áudio | Claude |
 
 **Regras de trabalho combinadas com o usuário:**
@@ -51,7 +50,6 @@ Exemplo completo de cada arquivo: a pasta `ia1/`.
 | Alinhamento Whisper (CPU) | ~10-15 min | 0 |
 | ~30 imagens no Gemini | algumas horas do usuário | plano Gemini |
 | Colab A100: setup + 48 clipes + apresentador | algumas horas (aba aberta) | estimado ~15 unidades (*anotar o valor real no próximo*) |
-| Refazer 1 cena no ElevenLabs (Veo 3.1 Fast) | ~70 s | ~600 créditos por segundo de vídeo (8 s = 4.848, 4 s = 2.424) |
 | Render das cenas (`montar.py cenas`) | ~18 min | 0 |
 | Render final, com e sem legenda (`montar.py video`) | ~8,5 min | 0 |
 
@@ -157,20 +155,17 @@ Como o Claude analisa (se pedido):
 - Grava `escolhas.json`: `{"C01": 2, …, "_cortes": {"C03": 4.3}}`. O corte faz usar o clipe só até N segundos; o resto do tempo da cena é preenchido desacelerando.
 - Para o apresentador, olhe ~12 quadros espalhados pelo vídeo: o rosto não pode mudar e o fundo verde tem que ser uniforme. O usuário confere a boca assistindo.
 
-## Etapa 10 — Refazer cenas ruins  *(Claude, pela API do ElevenLabs)*
-> **Mudou em 2026-11-20:** o usuário gera os vídeos por conta própria. O Claude NÃO chama a API de vídeo: entrega a imagem inicial, o prompt de movimento e a duração, e diz onde salvar (`saida/cenas/<ID>_t<N>.mp4`).
-É mais barato e rápido do que abrir o Colab de novo, e o Veo respeita melhor a física.
+## Etapa 10 — Refazer cenas ruins  *(usuário no Colab; Claude prepara)*
+Refaça só as cenas reprovadas, no Colab, com um modelo mais forte para elas (regras em `docs/MODELOS-POR-CENA.md`):
 ```
-cd iaN && python ferramentas/eleven_video.py C14 --take 3 --dur 8 --prompt "..." --neg "..."
-python ferramentas/eleven_video.py --saldo
+cd iaN && python ferramentas/empacotar.py --so C14            # zip só com as cenas a refazer
+# no Colab: cenas --so C14 --modelo wan22_hq --takes 2 --refazer   (ou --modelo ltx25)
 ```
-- Requisitos: plano **Pro ou acima** e chave com permissão Image & Video / Flows em `.env (raiz do kit)` (`ELEVENLABS_API_KEY=…`).
-- Configuração: Veo 3.1 Fast, 9:16, 720p, `duration_secs` só pode ser **4, 6 ou 8**, sem áudio. A imagem da cena vai como primeiro quadro (base64).
-  - O Veo **não aceita** `enhance_prompt=false`.
-  - O Seedance precisa de liberação de acesso antes de usar.
-- O script salva em `saida/cenas/{id}_t3.mp4` e imprime o gasto (saldo antes e depois). Depois, aponte `escolhas.json` para o take 3.
-- Prompt que funcionou: descreva o estilo, **uma** ação lenta e o que fica parado ("the skin layers stay perfectly still and solid, no deformation"). Coloque no `--neg` o defeito que apareceu no Wan.
-- **Confira o fim:** o Veo tende a "desfazer" a ação nos últimos segundos. Corte com `_cortes` (no ia1, a C14 foi usada só até 5,6 s).
+- Prompt que funcionou: descreva o estilo, **uma** ação lenta e o que fica parado ("the skin layers stay perfectly still and solid, no deformation"). Coloque no negativo o defeito que apareceu no take anterior.
+- Transformação (A → B): cena com `"ultimo": "<imagem final>"` (Wan 2.2 com 1º e último quadro) + `_encaixar` no `escolhas.json`.
+- Alternativa: Flow (Omni 1.2 Flash) com `--orcar` antes e ok de gasto (`flow/LEIA-ME.md`).
+- Aponte `escolhas.json` para o take novo.
+- **Confira o fim:** a ação tende a "desfazer" nos últimos segundos. Corte com `_cortes` (no ia1, a C14 foi usada só até 5,6 s).
 
 ## Etapa 11 — Montagem e legenda  *(Claude)*
 ```
@@ -231,9 +226,9 @@ O que acontece em cada parte:
 1. **Cor e forma reais do produto em todos os prompts**, com fotos reais anexadas. Um "brown bar" genérico gerou a cor errada em 3 imagens.
 2. **Produto com texto = `still`.** O texto das caixas na C25 saiu embaralhado nas de baixo. Solução: um zoom que começa nas caixas legíveis, mais as cartelas por cima. Plano B: compor a foto real da caixa recortada (rembg).
 3. **Produto no terço de baixo some atrás do apresentador.** Nas cenas de produto, use `"doutor": false`.
-4. **O Wan 2.2 rápido (4 passos) erra física fina:** camadas, líquidos, objetos que entram e saem. Gere 2 takes; o que falhar nos dois vai para o Veo (Etapa 10).
+4. **O Wan 2.2 rápido (4 passos) erra física fina:** camadas, líquidos, objetos que entram e saem. Gere 2 takes; o que falhar nos dois é refeito no Wan 2.2 HQ ou LTX-2.5 (Etapa 10).
 5. **Defeitos típicos do Wan:** mãos extras, olhos que viram buraco, ação que se desfaz no final, câmera que vira no fim. Quase sempre há um take aproveitável, às vezes com corte.
-6. **O Veo desfaz a ação no fim:** confira os últimos 2 s e use `_cortes`.
+6. **A ação se desfaz no fim** (em qualquer modelo): confira os últimos 2 s e use `_cortes`.
 7. **Interpolar 16→30 fps** (`minterpolate`) deixa o Wan bem mais fluido; vale os ~18 min de render.
 8. **Desacelerar até 1,2x não aparece.** Cenas acima de 7,5 s ficam em 1,1-1,2x.
 9. **Alinhar a narração antes de gerar as cenas:** o número de quadros vem dela.
@@ -244,7 +239,7 @@ O que acontece em cada parte:
 ## Próximas melhorias (ainda não testadas)
 - **Trilha e efeitos sonoros** pela API do ElevenLabs (Music e Sound Effects): trilha baixa com ducking sob a voz, whoosh nos cortes, "pop" nas cartelas.
 - Anotar as unidades do Colab gastas por vídeo.
-- Gerar as cenas difíceis (infográficos, líquidos) direto no Veo e deixar no Wan só as de personagem.
+- Gerar as cenas difíceis (infográficos, líquidos) direto no Wan 2.2 HQ e deixar no rápido só as de personagem.
 
 ## Checklist rápido para um vídeo novo
 - [ ] 1. `novo_projeto.py iaN` (Claude)
@@ -256,6 +251,6 @@ O que acontece em cada parte:
 - [ ] 7. `empacotar.py` → Drive → Colab A100 (usuário roda)
 - [ ] 8. `saida/` baixada (usuário)
 - [ ] 9. `revisao.py` → perguntar quem avalia → `escolhas.json`
-- [ ] 10. Cenas ruins → `eleven_video.py` (Claude)
+- [ ] 10. Cenas ruins → `empacotar.py --so` + Colab com modelo mais forte (usuário roda)
 - [ ] 11. `montar.py` → `render/final.mp4` (Claude)
 - [ ] 12. Notas do usuário (máx. 2 rodadas) → entrega → limpeza → `PROGRESSO.md`

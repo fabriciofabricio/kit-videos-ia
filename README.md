@@ -50,7 +50,7 @@ kit-videos-ia/
 | [docs/REGRAS-DE-TRABALHO.md](docs/REGRAS-DE-TRABALHO.md) | como trabalhar com quem pede o vídeo: motor, fichas, triagem, gasto, o que já foi reprovado |
 | [docs/CONTAS-E-SEGURANCA.md](docs/CONTAS-E-SEGURANCA.md) | onde mora cada segredo, cookies, riscos e licenças |
 | [docs/MODELOS-POR-CENA.md](docs/MODELOS-POR-CENA.md) | qual modelo open source anima melhor cada cena (Wan 2.2, Wan HQ, LTX-2.5) |
-| [docs/COLAB-CLI.md](docs/COLAB-CLI.md) · [docs/VEO-PELO-GEMINI.md](docs/VEO-PELO-GEMINI.md) | Colab pela linha de comando · Veo pelo chat do Gemini |
+| [docs/COLAB-CLI.md](docs/COLAB-CLI.md) | Colab pela linha de comando |
 | `docs/PROCESSO-VIDEO-*.md` | a receita completa de cada formato, com custos medidos e armadilhas |
 | [docs/exemplos/LOTE-10-CRIATIVOS.md](docs/exemplos/LOTE-10-CRIATIVOS.md) | diário real de um lote de 10 criativos (plano, gastos, correções) |
 

@@ -15,7 +15,7 @@ Este arquivo complementa o `docs/PROCESSO-VIDEO-IA.md` (formato ia1, com narraç
 > **Antes de tudo:** `docs/ACERTAR-DE-PRIMEIRA.md`. Se a recriação for de um vídeo **narrado** e a ideia for o personagem
 > **cantar** a história, use `docs/PROCESSO-VIDEO-CANTADO.md` (ia3). Do ia3 valem aqui: download automático do Colab
 > (`drive_sync.py`), `empacotar.py --so`, tela verde encaixada em perspectiva e quadro a quadro (`tela.py`, substitui o
-> `tela_c03.py`), áudio normalizado antes no `montar.py`, e o Veo com 1º/último quadro só quando o usuário pedir.
+> `tela_c03.py`), áudio normalizado antes no `montar.py`, e o Wan 2.2 com 1º/último quadro para transformações.
 
 ---
 
@@ -23,9 +23,9 @@ Este arquivo complementa o `docs/PROCESSO-VIDEO-IA.md` (formato ia1, com narraç
 
 | Assunto | Regra |
 |---|---|
-| Motor | **Antes de cada rodada, pergunte**: imagens pelo Gemini ou pelo ChatGPT; vídeos pelo Colab, Gemini (Veo) ou ChatGPT (Sora). Ver `docs/ACERTAR-DE-PRIMEIRA.md`, seção 0. |
+| Motor | **Antes de cada rodada, pergunte**: imagens pelo Gemini ou pelo ChatGPT; vídeos pelo Colab ou pelo Flow (Omni). Ver `docs/ACERTAR-DE-PRIMEIRA.md`, seção 0. |
 | Imagens | Pelo chat (conta, sem API) do motor escolhido: `gemini/gemini.py` ou `chatgpt/chatgpt.py` (automático). Não usar a API de imagem do ElevenLabs (`eleven_imagem.py` existe, mas só com pedido explícito). |
-| Vídeo (animação) | Padrão: **o usuário gera** no Colab (Wan 2.2); o Claude prepara o pacote e a célula. Se o usuário escolher Gemini (Veo) ou ChatGPT (Sora) pela conta, o Claude gera. API paga de vídeo (Veo/ElevenLabs): **nunca** sem pedido explícito. |
+| Vídeo (animação) | Padrão: **o usuário gera** no Colab (Wan 2.2); o Claude prepara o pacote e a célula. Se o usuário escolher o Flow (Omni), o Claude gera com `--orcar` e ok de gasto. |
 | Imagens-base dos personagens | Gerar **só as fichas** (R1 "antes", R2 "depois"…) e **parar** para o usuário validar. As cenas só são geradas depois do ok. |
 | Análise visual | Perguntar "quer avaliar sozinho ou quer que eu analise?" antes de abrir imagens ou takes. No ia2 ele pediu a análise do Claude. |
 | Interrupções | Se o usuário interromper uma ação, **pare e pergunte**. Não refaça uma imagem que ele não pediu para refazer (no ia2 ele interrompeu duas vezes: C02 e a R2). |
