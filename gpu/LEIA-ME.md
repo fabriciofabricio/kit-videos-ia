@@ -85,4 +85,5 @@ Um vídeo usa de 30 min a 1h40 de máquina ligada (geração + ~5 min de setup).
 - O pod vem sem ffmpeg, aria2, unzip e libgl1: o `roda.sh` instala tudo isso antes do setup.
 - A pasta do projeto fica em `/workspace/<projeto>`, que sobrevive a uma parada. O ComfyUI e os modelos continuam em `/content`.
 - A comunicação é por SSH/scp (IP público do pod), não pela Colab CLI. O Git Bash do Windows já traz `ssh` e `scp`.
-- Ainda não cobertos: `lote/` com vários projetos numa sessão só (só Colab por enquanto).
+- Vários projetos numa máquina só: `bash lote/supervisor.sh [--motor ...] NOME "proj:cmds" ...` segue a mesma regra
+  (Colab primeiro, RunPod de reserva). Ainda sem teste real no RunPod (o projeto único, `colab_rodar.sh`, foi validado).

@@ -47,6 +47,8 @@ A conta só aceita 1 sessão de GPU e o setup leva ~10 min, então rode todos ju
 bash lote/supervisor.sh loteA "cr01:falas --seed 5000" "cr02:falas --seed 5000" "cr03:falas --seed 5000;cenas --takes 1 --seed 4000"
 ```
 (insiste quando o Google responde "Service Unavailable"; baixa cada clipe assim que sai e só desliga com tudo baixado).
+Sem GPU no Colab e com `RUNPOD_API_KEY` no `.env`, o mesmo lote vai para o RunPod sozinho (`--motor colab` antes do NOME
+impede; `--motor runpod` força). Guia: `gpu/LEIA-ME.md`.
 
 ## 4. Conferir e montar
 - `python cr01/ferramentas/escolher_takes.py` → **`python lote/folha_final.py cr01 --fim`** (o LTX faz zoom forte e às vezes
